@@ -1,0 +1,553 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "ed6b9125-209a-4907-b221-49f27828b974",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ed6b9125-209a-4907-b221-49f27828b974"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Christopher_Herwig_8_1_-1000_dqjh2b.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **فوائد الإرشاد**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1bf68f80-555b-4c65-a29a-1a73fff38d89",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1bf68f80-555b-4c65-a29a-1a73fff38d89"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "<h2>لنبدأ بالاستماع إلى بعض موجهي فرصة ثانية للتعليم في برنامج \"Tu Oportunidad\" التابع لفرصة ثانية في تشيلي. <strong>استمعي</strong> لما يقولونه عن كونك مرشدةً.</h2>"
+					}
+				],
+				"doneText": "<p>مشاهدة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9896b38c-808f-4bac-af8f-0286bb45a81a",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9896b38c-808f-4bac-af8f-0286bb45a81a"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/LE_Mod3_VID03_AR_Compressed_gvj3tn.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 170.067982,
+				"doneText": "متابعة",
+				"title": "مرشدو SCE",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7554d2c3-8181-4be2-8d47-ab88f1fb96e2",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7554d2c3-8181-4be2-8d47-ab88f1fb96e2"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p style=\";\">عقب الانتهاء من برنامج \"هذه فرصتك Tu Oportunidad – فرصة ثانية للتعليم\" المنعقد في تشيلي، يمكنك أن تصبحي مرشدة وعنصر عامل للتغيير، ومشاركة ما تعلمتيه والمساهمة في تشكيل قدرات النساء الأخريات. \"التوجيه والإرشاد يمتازان بالقدرة على توحيد النساء لتحويل العالم.\" - لينا كوردوفا، مرشدة.</p><p style=\";\"></p><p style=\";\"> [شيري] لقد عثرت على برنامج \"هذه فرصتك\". من خلال قناة اتصال لبرنامج \"رب الأسرة - Jefa de Hogar\" المنعقد هنا في منطقة لو برادو. </p><p style=\";\"></p><p style=\";\">[لينا] تحررن من منطقة الراحة الخاصة بكن، فأنتن تحرزن تقدمًا، وتتواصلن مع أنماط أخرى من الناس، وتتطور أموركن على مدار الطريق. فمن الرائع أن تقررن المضي بحياتكن قدمًا. </p><p style=\";\"></p><p style=\";\">[شيري] ثم سنحت الفرصة للقاء أشخاص آخرين ومواصلة الازدياد في العدد. وتنفيذ الكثير الآن بعد أن أُتيحت لي الفرصة لأصبح مرشدة وأقدم المساعدة للنساء الأخريات. </p><p style=\";\"></p><p style=\";\">[لينا] لقد جذب الإرشاد انتباهي لأنني رأيت أن بإمكاني تشكيل عامل للتغيير في حياة الآخرين. </p><p style=\";\"></p><p style=\";\">[باولا] عملي كمرشدة يعمل على مساعدة الشابات حتى لا يختبرن المتاعب التي واجهتها في الماضي. كما نحاول فتح نافذة الأمل لكل من فقدن الأمل في هذا الوقت، حتى لا تصبن بالاكتئاب ولا تشعرن بالوحدة. </p><p style=\";\"></p><p style=\";\">[لينا] ليس هناك جدوى من التعلم أو الدراسة والعمل إن لم نشاركهم مع الآخرين. يجب أن نتبادل المعرفة ونحرز التقدم بكل الأشكال، وفي كل الاتجاهات، بهدف تحقيق المنفعة للجميع. </p><p style=\";\"></p><p style=\";\">[شيري] أكثر ما يمنحني الشعور بالرضا هو معرفة أن الشخص الآخر يفهم الأمر، وأستطيع أن أرى انعكاس بداياتي في تجربة هذا الشخص فلمَ لا أشارك معه ما لم أحظَ به من قبل وما أمتلكه الآن؟ الدعم، والتعليم والمعرفة التي قدمتها هيئة الأمم المتحدة للمرأة لي. </p><p style=\";\"></p><p style=\";\"></p><p style=\";\">[لينا] يسعدني أن ألهم النساء للتحرر والانطلاق، للتعرف على بعضنا البعض والازدهار لأننا قادرات على ذلك. يمكننا تحقيق هذا دائمًا وسنحققه معًا. </p><p style=\";\"></p><p style=\";\">[باولا] أود أن أحث جميع النساء على التحلي بالجرأة والمشاركة في برامج الإرشاد هذه لأنها متميزة للغاية. فهي تحرركن من سجن الانغلاق على ذاتكن، ومن الاستسلام للاكتئاب. </p><p style=\";\"></p><p style=\";\">[شيري] سنحظى بفرصة للازدهار بوصفنا نساء، وستنفتح عقولنا لترى آفاقًا جديدة. سيرون أن حدود عالمنا ليست مربعة، ولا تتمثل في حدود المنزل فقط. </p><p style=\";\"></p><p style=\";\">[لينا] أود أن أشجع كل هؤلاء النساء على الجرأة وخوض المخاطرة والتحدي، لأننا رائعات ويمكننا تحقيق أي شيء. فنحن دائمًا قادرات على التعامل مع أي أمر. فلا يهم إن أتيتِ من تشيلي، أو كولومبيا، أو فنزويليا، أو أيًا ما كانت بلادك، فأنتِ امرأة، وهذا هو المهم.</p><p style=\";\"></p><p style=\";\"> [باولا] شكرًا جزيلاً لكنّ على كل شيء، شكرًا على صبركن، وعلى المعرفة التي اكتسبتها منكن. </p><p style=\";\"></p><p style=\";\">[شيري] كان برنامج \"Tu Oportunidad\" هو فرصتي الحقيقية.</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_VID03_AR_bpk5zc.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b3e9505a-e852-49b9-9d53-958e631e4564",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b3e9505a-e852-49b9-9d53-958e631e4564"
+			},
+			"data": {
+				"prompt": "حددي كل صورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">\"عملي كمرشدة يسعى إلى مساعدة الشابات حتى لا يواجهن المصاعب التي مررت بها في الماضي. ولمنح نافذة أمل لأولئك اللواتي فقدن الأمل في هذا الوقت.\"<br>-\"باولا أستوديلو\"</h2>",
+						"image": "fit_content_assets/Leadership-LE_Mod4_Paula_cc9shv.jpg",
+						"narration": null
+					},
+					{
+						"content": "<h2 style=\";\">\"ليس هناك فائدة من التعلم والدراسة والعمل إذا لم تشاركيها مع شخص آخر. يجب أن يتشارك ذلك ويجب أن يمضي قدمًا بجميع الأشكال وفي جميع الاتجاهات ولجميع الناس.\"<br>-\" لينا كوردوفا\"</h2>",
+						"image": "fit_content_assets/Leadership-LE_Mod4_Lina_ghvnfs.jpg",
+						"narration": null
+					},
+					{
+						"content": "<h2 style=\";\">\"أكثر ما يسعدني هو أن أرى أن الشخص الآخر يفهم وأستطيع أن أرى نفسي منعكستًا في ذلك الشخص عندما بدأت.\"<br>-\"شيري دياز\"</h2>",
+						"image": "fit_content_assets/Leadership-LE_Mod4_Cherie_yytiyl.jpg",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<p><br>وهنا بعض الأشياء التي قيلت.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e6627a7b-5373-4a72-9a76-e9a289b68454",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e6627a7b-5373-4a72-9a76-e9a289b68454"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/JOR_Classroom_UN_Women-Christopher_Herwig_1_-500_zk8lni.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## دعونا نلخص بعض الأفكار من الجلسة المباشرة.",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b48c1c3d-2c3c-474b-a7a4-c5e553c8113a",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>ماذا تفعل المرشدة؟</p>",
+							"questionId": "4bd00fce-8ed9-4a4f-a50a-523b4a5f7a76",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تقدم الاستشارة المهنية.</p>",
+								"correct": false,
+								"answerId": "9d49d4e2-339d-43b8-b52a-3a2c8c4240ce",
+								"type": "text"
+							},
+							{
+								"content": "<p>تتحمل مسؤولية اختيارات حياة شخص آخر.</p>",
+								"correct": false,
+								"answerId": "32247d91-ccfd-47fe-9e75-ffaccc6a334d",
+								"type": "text"
+							},
+							{
+								"content": "<p>تتحمل مسؤولية رفاهية شخص آخر.</p>",
+								"correct": false,
+								"answerId": "5560dc75-6a4f-4df3-b465-162faa4d8e5e",
+								"type": "text"
+							},
+							{
+								"content": "<p>تدعم وتشجع.</p>",
+								"correct": true,
+								"answerId": "ed9d3b80-d919-43bd-ad92-1ceab756bd89",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b48c1c3d-2c3c-474b-a7a4-c5e553c8113a"
+			},
+			"data": {
+				"answers": {
+					"correct": "<p>تدعم وتشجع.</p>",
+					"incorrect": [
+						"<p>تقدم الاستشارة المهنية.</p>",
+						"<p>تتحمل مسؤولية اختيارات حياة شخص آخر.</p>",
+						"<p>تتحمل مسؤولية رفاهية شخص آخر.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تقوم المرشدة بدعم وتشجيع الآخرين، بالاعتماد على تجربتها الخاصة.<br><br>المرشدة ليست مستشارةً محترفةً مدربةً ويجب ألا تحاول أن تكون كذلك.<br><br>كما أن المرشدة ليست مسؤولةً عن رفاهية المتدربات أو خيارات حياتهن.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p>ماذا تفعل المرشدة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c08ad92b-9a24-4ca6-99eb-c3bad99ce125",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p><br>ما هي فوائد وجود مرشدة في فرصة ثانية للتعليم؟</p>",
+							"questionId": "cd5eda65-a72e-42b5-99ab-6910d1f13cbe",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "جميع الاحتمالات صحيحة.",
+								"correct": true,
+								"answerId": "c39e099a-81ec-4db9-a171-c4ff2a0a0bce",
+								"type": "text"
+							},
+							{
+								"content": "<p>لديك صديقة ترافقك في كل خطوة.</p>",
+								"correct": false,
+								"answerId": "89cf888b-d92f-4dd5-b7ed-e9382b396fbd",
+								"type": "text"
+							},
+							{
+								"content": "<p>تحصلين على الدعم من شخص يتمتع بالخبرة - والذي يفهم موقفك، والمكان الذي تحاولين الوصول إليه، والتحديات التي تواجهينها.</p>",
+								"correct": false,
+								"answerId": "04406973-a659-4d15-8570-86ba2e2eb17a",
+								"type": "text"
+							},
+							{
+								"content": "لديك لوحة صوتية شخصية خاصة بك لاختبار الأفكار عليها.",
+								"correct": false,
+								"answerId": "85845a07-b08b-49b5-b784-e07fd2de2273",
+								"type": "text"
+							},
+							{
+								"content": "<p>عندما تكون الأوقات صعبة، يكون لديك شخص تلجئين إليه ويستمع إليك ويساعدك على الاستمرار.</p>",
+								"correct": false,
+								"answerId": "9a9c0449-c65e-46ea-8cce-784aaff58a50",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c08ad92b-9a24-4ca6-99eb-c3bad99ce125"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "3904a3c5-6840-4f7d-96cf-a997c8e703f4",
+						"content": "جميع الاحتمالات صحيحة.",
+						"correct": true
+					},
+					{
+						"id": "e6303313-86db-4c9b-8750-8e3f6bdc6c19",
+						"content": "<p>لديك صديقة ترافقك في كل خطوة.</p>",
+						"correct": false
+					},
+					{
+						"id": "ffe3e467-5a2a-40a6-94af-5b2fe4d4d66b",
+						"content": "<p>تحصلين على الدعم من شخص يتمتع بالخبرة - والذي يفهم موقفك، والمكان الذي تحاولين الوصول إليه، والتحديات التي تواجهينها.</p>",
+						"correct": false
+					},
+					{
+						"id": "82ddaf85-eb40-4c1e-8e50-b912a67ac7cd",
+						"content": "لديك لوحة صوتية شخصية خاصة بك لاختبار الأفكار عليها.",
+						"correct": false
+					},
+					{
+						"id": "2abd4de0-fafa-426c-95da-d3af41158614",
+						"content": "<p>عندما تكون الأوقات صعبة، يكون لديك شخص تلجئين إليه ويستمع إليك ويساعدك على الاستمرار.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "كل ما سبق صحيح!",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p><br>ما هي فوائد وجود مرشدة في فرصة ثانية للتعليم؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e27ea7dd-a1a4-4cbe-b1f1-66d5bf2331db",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e27ea7dd-a1a4-4cbe-b1f1-66d5bf2331db"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"## يمكنك تطوير مهارات التعامل مع الآخرين، مثل الاستماع النشط والتواصل التعاطفي.",
+					"## لديك العديد من الفرص للتأمل الذاتي، وبالتالي تحسين الذات.",
+					"<h2>يمكنك وضعها على سيرتك الذاتية!</h2>",
+					"<h2>تستخدمين وتتعلمين كيفية تقييم خبرتك ومعرفتك.</h2>",
+					"<h2>أنت عاملة للتغيير وقائدة - ونتيجة لذلك، يجب أن تنمو ثقتك بنفسك.</h2>",
+					"<h2>أنت تصنعين فرقًا كبيرًا في حياة شخص ما!</h2>"
+				],
+				"title": "<p>ما هي فوائد كونك مرشدةً؟ <br><br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ea2e11c7-81ae-4143-a46c-ccd26db0d454",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "ea2e11c7-81ae-4143-a46c-ccd26db0d454"
+			},
+			"data": {
+				"content": "<h2>سنتعرف على ما لا يجب عليك فعله كمرشدة بعد ذلك.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "بداية عظيمة!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "فوائد الإرشاد",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b92"
+}

@@ -1,0 +1,772 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "f7d0c3d9-d259-4f6e-9a57-496a46847556",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f7d0c3d9-d259-4f6e-9a57-496a46847556"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/leadership-LE_Mod4_Alice01_p6afet.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>ما لا ينبغي عليك فعله كمرشدة</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "51953e62-4318-48bd-99f7-978f84353170",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "51953e62-4318-48bd-99f7-978f84353170"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>\"منى\" هي مرشدة \"فرح\" لكنها لا تفهم كل شيء بشكل صحيح.</h2>",
+					"content": "fit_content_assets/Leadership-LE_NEW_Mod3_Eva-mentor_zen86u.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2>اقرئي السيناريوهات الثلاثة التالية واكتشفي أين تتجه \"منى\" نحو الخطأ.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "<p>\"منى\" و \"فرح\"</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2322b2b9-5824-4d6d-ac73-6416a5ae03a9",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2322b2b9-5824-4d6d-ac73-6416a5ae03a9"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/Leadership-Scenario1-LE_Mod4_Alice-02_py9kn6.jpg",
+					"label": "<h3>\"فرح\" تحب الرسم وتحلم ببيع بعض صورها لكسب المال. \"منى\" لا تعتقد أن هذا سينجح. طلبت من \"فرح\" التخلي عن هذه الفكرة والبحث عن وظيفة.</h3><p><br><strong>هل يمكنك أن تري أين تسير \"منى\" على نحو خاطئ؟</strong></p>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## لا ينبغي للمرشدة أبدًا اتخاذ قرارات نيابةً عن المتدربة، حتى لو كانت تعتقد أنها تعرف الأفضل.",
+					"label": "<h3>يتعين على \"منى\" أن تتذكر أنها بمثابة لوحة صوتية ــ شخص تستطيع \"فرح\" معه طرح الأسئلة وتبادل الأفكار ــ ولكن \"فرح\" هي التي ينبغي لها أن تتخذ قراراتها بنفسها، سواء كان ذلك فيما يتعلق بعملها أو بحياتها الشخصية.</h3>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي لرؤية المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "cef62b27-d421-400f-b6ad-1bd747126771",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cef62b27-d421-400f-b6ad-1bd747126771"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/LeadershipScenario2-LE_Mod4_Alice-03_vvsuoj.jpg",
+					"label": "<h3>عاشت \"فرح\" حياة صعبة وتعاني من الاكتئاب. وتشعر \"منى\" بالمسؤولية والذنب عندما تقع \"فرح\" في حالة اكتئاب.</h3><p><br><strong>هل يمكنك أن تري أين تسير \"منى\" على نحو خاطئ؟</strong></p>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2 style=\";\">يعد التعاطف أمرًا ضروريًا في المرشدة، ولكنه قد يجعل من الصعب عليها أن تبقي مشاعرها منفصلة عن مشاعر المتدربة.</h2>",
+					"label": "<h3>ويجب على \"منى\" أن تتذكر أنها ليست مسؤولة عن سلامة \"فرح\" الشخصية. فإنها ليست مستشارة محترفة. وبدلاً من تحمل عبء مخاوفها بشأن \"فرح\" بمفردها، يجب عليها التحدث مع مشرفتها لمعرفة ما إذا كان بإمكان \"فرح\" الحصول على دعم متخصص في مجال الصحة العقلية.</h3>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي لرؤية المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d2bbd454-f2d0-49e9-b3e8-f654989b6027",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d2bbd454-f2d0-49e9-b3e8-f654989b6027"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/leadershipLE_NEW_Mod3_kids_kjo6cy.jpg",
+					"label": "<h3>توافق \"منى\" على رعاية أطفال \"فرح\" كل يوم أحد، على الرغم من أنها تشعر بعدم الارتياح قليلاً حيال ذلك. فليس لديها الوقت ولديها أطفالها لتعتني بهم.</h3><p><br><strong>هل يمكنك أن تري أين تسير \"منى\" على نحو خاطئ؟</strong></p>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2>يجب ألا توافق \"منى\" على القيام بشيء لا تشعر بالارتياح للقيام به، خاصة إذا كان له تأثير سلبي على حياتها الشخصية أو التجارية.</h2>",
+					"label": "<h3>فينبغي عليها تشجيع أليس على العثور على رعاية أطفال من خلال جهات الاتصال والشبكات الخاصة بها (فرح).</h3>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي لرؤية المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5e59078e-9d14-4ca3-af7e-c38397358e69",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5e59078e-9d14-4ca3-af7e-c38397358e69"
+			},
+			"data": {
+				"content": null,
+				"prompt": "حددي عنصرًا لرؤية المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"list": [
+					{
+						"content": "<h2 style=\";\">إذا لم تكن المرشدة جديرةً بالثقة وصادقةً، فسيكون من الصعب علياه دعم المتدربة بشكل فعال.<br><br>إذا خذلت المرشد متدربته بطريقة ما، فقد تبدأ المتدربة في الشك في أنها تعني ما تقوله أو أنها ستفعل ما قالت إنها ستفعله.<br></h2>",
+						"title": "<h2 style=\";\">الثقة</h2>"
+					},
+					{
+						"content": "<h2 style=\";\">وظيفة المرشدة ليست الحكم على اختيارات المتدربة أو سلوكها.<br><br>إنها تحترم وتدعم رغبات المتدرب.<br><br>إذا بدت هذه الرغبات غير حكيمة، فيمكن للمرشدة طرح الأسئلة، ولكن القرار يعود بالكامل إلى المتدربة. <br></h2>",
+						"title": "<h2 style=\";\">الاحترام</h2>"
+					},
+					{
+						"content": "<h2 style=\";\">أي شيء يُقال بين المرشدة والمتدربة يكون خاصًا وسريًا تمامًا، ما لم يكن هناك خطر إلحاق الأذى بالمتدربة أو الآخرين. <br></h2>",
+						"title": "<h2 style=\";\">السرية</h2>"
+					}
+				],
+				"title": "<p>دعونا نذكر أنفسنا بالأشياء الضرورية لعلاقة إرشادية جيدة.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "fe597994-84b8-44e6-acd5-98b9b1365b63",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p>أي مما يلي مطلوب لكي تكوني مرشدًا جيدًا؟</p>",
+							"questionId": "de72084e-1e07-44bc-a668-848315f9cff5",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>التعاطف</p>",
+								"correct": true,
+								"answerId": "2beaaafb-f5b3-4e48-849f-45d68e650b48",
+								"type": "text"
+							},
+							{
+								"content": "<p>الانفتاح</p>",
+								"correct": false,
+								"answerId": "07bd0c61-31ca-4b17-9b93-41aa9b362a22",
+								"type": "text"
+							},
+							{
+								"content": "مهارات الاستماع النشط",
+								"correct": true,
+								"answerId": "87c39045-3cc8-4a3b-aa7c-82bf9fdac8cb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "fe597994-84b8-44e6-acd5-98b9b1365b63"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "ef241be8-8838-4c71-b740-1e43534fe244",
+						"content": "<p>التعاطف</p>",
+						"correct": true
+					},
+					{
+						"id": "de214fa6-71cd-4c26-b8f0-969eefe696a1",
+						"content": "<p>الانفتاح</p>",
+						"correct": false
+					},
+					{
+						"id": "e2e17cfc-53b3-4b32-bc75-2314465f0d02",
+						"content": "مهارات الاستماع النشط",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لا تحتاجي إلى أن تكوني منفتحةً لتكوني مرشدةً جيدةً.<br><br>يمكن للانطوائيين أن يكونوا مرشدين جيدين جدًا.<br><br>ما يهم هو التعاطف وأن تكوني مستمعةً جيدةً حقًا.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p>أي مما يلي مطلوب لكي تكوني مرشدًا جيدًا؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "97c73b62-8236-44eb-9044-76c236093ac6",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p>أي من هذه الصفات تعتبر صفات مرشدةً عظيمةً؟</p>",
+							"questionId": "908b744a-c191-4518-b9fe-fdf61ac34270",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "الثقة بالنفس",
+								"correct": true,
+								"answerId": "87186617-614e-4b8d-a7a0-d887e3ca8014",
+								"type": "text"
+							},
+							{
+								"content": "استيعاب الذات",
+								"correct": false,
+								"answerId": "70835709-7db2-4638-b401-5cd1d465312d",
+								"type": "text"
+							},
+							{
+								"content": "نظرة إيجابية",
+								"correct": true,
+								"answerId": "2dc1b5b6-d8b3-46eb-95db-90de073bcfe6",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "97c73b62-8236-44eb-9044-76c236093ac6"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "21153eb0-b374-4b5c-b068-1f18d603e4ec",
+						"content": "الثقة بالنفس",
+						"correct": true
+					},
+					{
+						"id": "9be745a8-07f2-432d-b33e-c9444049a33c",
+						"content": "استيعاب الذات",
+						"correct": false
+					},
+					{
+						"id": "4374ccef-85d0-4e4c-8a59-3fe2f0350efd",
+						"content": "نظرة إيجابية",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>يميل الأشخاص الواثقون من أنفسهم إلى جعل الآخرين يشعرون بالثقة تجاههم والاسترخاء في وجودهم.<br><br>يمكن أن يكون هذا مفيدًا للمرشدة، وكذلك النظرة الإيجابية، مما يعني أنك تبحثين عن الأفضل في الأشخاص وتكوني متفائلةً بشأن المستقبل.<br><br>إن الانشغال بالذات – أي الاهتمام بنفسك فقط – ليس سمة مفيدة في المرشدة!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p>أي من هذه الصفات تعتبر صفات مرشدةً عظيمةً؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "089f41c8-21f7-4194-a429-a22e4ff5b258",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p>يجب أن يكون لدى المرشدة…</p>",
+							"questionId": "3e7b9edc-cab3-4dc2-b709-6e5034d5a493",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "الاهتمام بالشخص كله، وليس جانب واحد منه فقط",
+								"correct": true,
+								"answerId": "0b84859d-4efc-4f0a-8c70-0a95328f4b6f",
+								"type": "text"
+							},
+							{
+								"content": "زوج وسيم",
+								"correct": false,
+								"answerId": "e0e26d8f-c1f9-43f9-aba5-bc7d43f1f9d8",
+								"type": "text"
+							},
+							{
+								"content": "روح الدعابة",
+								"correct": true,
+								"answerId": "70b4efb9-3437-497d-af20-0451e4e3b508",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "089f41c8-21f7-4194-a429-a22e4ff5b258"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "29e57a7c-385f-4a52-acc7-bc6571257b4c",
+						"content": "الاهتمام بالشخص كله، وليس جانب واحد منه فقط",
+						"correct": true
+					},
+					{
+						"id": "c37d8f2b-f0ec-4499-9f76-0934f5208061",
+						"content": "زوج وسيم",
+						"correct": false
+					},
+					{
+						"id": "f3741593-7ea2-4a80-a82a-3572775aa44d",
+						"content": "روح الدعابة",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لا تحتاج المرشدة إلى زوج من أي نوع لتكون فعّالة!<br><br>ومع ذلك، فإن التحلي بروح الدعابة يساعد بالتأكيد، فضلاً عن الاهتمام بجميع جوانب الشخص.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p>يجب أن يكون لدى المرشدة…</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "61c797c4-98cf-4550-9fea-aa1d559c1f94",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "61c797c4-98cf-4550-9fea-aa1d559c1f94"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**الممارسة الجيدة**",
+						"description": "انظري إلى نفسك كشخص يطرح الأسئلة بدلاً من تقديم الإجابات."
+					},
+					{
+						"title": "**سوء الممارسة**",
+						"description": "<p>تحدثي عن تجربتك الخاصة طوال الوقت لأن هذا هو الشيء الرئيسي الذي عليك المساهمة به.</p>"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "<p>الإرشاد الجيد أو السيئ؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "66c14ae8-c4ae-4717-92c0-be8af9e054cb",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "66c14ae8-c4ae-4717-92c0-be8af9e054cb"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**الممارسة الجيدة**",
+						"description": "<p>احترمي حق متدربتك في اتخاذ قراراتها بنفسها، حتى لو كنت لا توافقي على ذلك.</p>"
+					},
+					{
+						"title": "**سوء الممارسة**",
+						"description": "<p>أخبري متدربتك بالقرارات التي يجب اتخاذها لتجنب ارتكاب أي أخطاء.</p>"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "<p>الإرشاد الجيد أو السيئ؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e5a74c20-c5eb-479b-b800-d54853eeb9ae",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e5a74c20-c5eb-479b-b800-d54853eeb9ae"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**الممارسة الجيدة**",
+						"description": "<p>شجعي متدربتك على التفكير في الاستراتيجيات الناجحة التي استخدمتها في الماضي والتي يمكنها البناء عليها.</p>"
+					},
+					{
+						"title": "**سوء الممارسة**",
+						"description": "<p>انظري إلى نفسك كمسؤولة عن رفاهية وتطور متدربك.</p>"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "<p>الإرشاد الجيد أو السيئ؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "03cb3b32-89ae-4059-b7f6-cba5657cbf71",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "03cb3b32-89ae-4059-b7f6-cba5657cbf71"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg\">جميع الأعمال الفنية: هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي وسينتيا داود \n<br><strong>الدرس 1</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور<br><br><strong> الدرس 2 </strong><br>هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي <br><br><strong>الدرس 3</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة / إيف</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة / إيف</p><p class=\"text-lg\"></p><p class=\"text-lg\"><strong>الدرس 4</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\"></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة / إيف هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\"></p><p class=\"text-lg\"><strong>الدرس 5</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</p><p class=\"text-lg\"></p><p class=\"text-lg\"><strong>الدرس 6</strong></p><p class=\"text-lg\">-</p><p class=\"text-lg\">اختبار هيئة الأمم المتحدة للمرأة / منظمة المرأة العربية، صهيب خميسة</p>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>اعتمادات الصور: الوحدة 3 <br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f7ab8a6d-5925-46d1-b43f-b3c13ef17887",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "f7ab8a6d-5925-46d1-b43f-b3c13ef17887"
+			},
+			"data": {
+				"content": "<h2>لقد أكملت الوحدة!</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل جيد!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "ما لا يجب فعله كمرشدة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b99"
+}

@@ -1,0 +1,709 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "203344c4-ed7b-48ec-8d61-8d3d6fe62c51",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "203344c4-ed7b-48ec-8d61-8d3d6fe62c51"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_AS2a-fatimacenter_qzoud4.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "",
+						"caption": "# **يمكن للفتيات اللعب!**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "cc178cd3-138e-4026-9256-0d8cf8723bb8",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cc178cd3-138e-4026-9256-0d8cf8723bb8"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_ART14_ym7ai9.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<h2>\"فاطمة\" ابنة \"أسما\" البالغة من العمر 7 سنوات تحب لعب كرة القدم.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod4_AS2a-grnder-crop-cover_gq7oa3.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>تحب \"أسما\" مشاهدتها وهي تلعب لأنها تستطيع أن ترى مدى حب الفتيات لذلك.</h2><h2>تمنح الفتيات الكثير من الثقة بالنفس.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ce5ad42a-9683-430c-a01a-ef493eddf85e",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ce5ad42a-9683-430c-a01a-ef493eddf85e"
+			},
+			"data": {
+				"prompt": "حددي الصورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2>في نشاط \"الأسلاف\" سابقًا في الدورات التدريبية المباشرة، فكرتي في كيفية تغير الأشياء من جيل إلى جيل.</h2><h2>عندما كانت أمهاتنا أو جداتنا فتيات، لم يكن يُسمح لهن في كثير من الأحيان بالقيام بأنشطة معينة أو التصرف بطريقة معينة - وهي الأشياء التي غالبًا ما يتم تشجيعها لدى الأولاد أو الرجال.</h2>",
+						"image": "fit_content_assets/GE_Mod4_ART15_zujs1a.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<p><br>هناك سبب آخر يجعل \"أسما\" تستمتع بمشاهدة \"فاطمة\" وهي تلعب.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "acb8dd1a-2f5f-4e5d-b9a3-95a4bb0a14db",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "acb8dd1a-2f5f-4e5d-b9a3-95a4bb0a14db"
+			},
+			"data": {
+				"before": {
+					"contentType": "text",
+					"content": "<h1>خمّني ما كانت \"أسما\" تحب فعله عندما كانت أصغر سناً!</h1>",
+					"label": "\n"
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/GE_Mod4_AS2b-gender_tcxle7.jpg",
+					"label": "<h2>كانت \"أسما\" تحب لعب كرة القدم. لقد كانت جيدة حقًا.</h2><h2>كان حلم طفولتها هو اللعب كشخص بالغ. ولكن قيل لها وأصدقاؤها أن كرة القدم مخصصة للأولاد فقط. وكان عليها أن تتوقف عن اللعب.</h2><h2>وتريد التأكد من حصول \"فاطمة\" على الفرصة التي لم تتح لها.</h2><h2>حتى الآن، ينتقد العديد من الأشخاص في المخيم \"فاطمة\" وأصدقائها.</h2>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "اسحبي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "27b30668-34b0-498c-b29a-37a0e7a3b311",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "27b30668-34b0-498c-b29a-37a0e7a3b311"
+			},
+			"data": {
+				"prompt": "حددي الصورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">&quot;الفتيات لا يلعبن كرة القدم&quot;\n<br> &quot;كرة القدم للصبيان&quot;<br>\n &quot;الفتيات لن يلعبن أبدًا مثل الأولاد&quot;",
+						"image": "fit_content_assets/GE_Mod4_ART17_cfrm57.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4feee5ab-b447-45b9-97c4-91163a2c1b82",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4feee5ab-b447-45b9-97c4-91163a2c1b82"
+			},
+			"data": {
+				"prompt": "حددي الصورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">\"أخرجوا تلك الفتيات من الملعب\" <br>\"كرة القدم هي لعبة الأولاد\"<br>\"يجب على الفتيات القيام بالأشياء في المنزل\"</h2>",
+						"image": "fit_content_assets/GE_Mod4_ART18_fnxorw.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "27955798-2891-4483-b5b1-1c1856d63b17",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "27955798-2891-4483-b5b1-1c1856d63b17"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "<p><strong>تلك الانتقادات<br>منطقية.</strong></p>",
+						"description": "<p>الفتيات لم يتم خلقهن للعب كرة القدم. فإنها ليست لائقة. ويجب أن تكون الفتيات حساسات للمشاعر المحلية. وإذا كان الأمر يتعارض مع العادات المحلية، فيجب عليهن التوقف لأنه قد يزعج الناس.</p>"
+					},
+					{
+						"title": "<p><strong>ليس عادلًا</strong></p>",
+						"description": "<p>… أن الفتيات يُمنعن من فعل نفس الأشياء التي يفعلها الفتيان. فينبغي السماح للفتيات بفعل ما يفعله الفتيان، والعكس صحيح. ولا ينبغي أن يعوق التنميط  الجنسانية الفتيان أو الفتيات.</p>"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "<p>ما وجهة نظرك؟</p><h2 style=\";\"><em>ستتاح لك الفرصة لتسجيل رأيك في الشريحة التالية.</em></h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b3d458e1-30f6-44ab-82a4-293be927b8a2",
+			"type": "slider-survey",
+			"subtype": "slider",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Slider",
+			"templateDescription": "Gather numerical feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b3d458e1-30f6-44ab-82a4-293be927b8a2"
+			},
+			"data": {
+				"slider": {
+					"min": 0,
+					"max": 5,
+					"prefix": "",
+					"suffix": "",
+					"increment": 1,
+					"decimals": 0,
+					"labels": 5,
+					"minLabel": "<p>لا، لا ينبغي لهم أن يزعجوا الآخرين</p>",
+					"maxLabel": "<p>!نعم بالتأكيد</p>"
+				},
+				"prompt": "اسحبي لتحديد الرد",
+				"question": {
+					"min": null,
+					"content": "<p><strong>هل تعتقدين أنه يجب السماح لـ\"فاطمة\" وأصدقائها بلعب كرة القدم؟</strong></p><h2 style=\";\">قد تشارك الميسرة أو الميسر آراء المجموعة من دون الكشف عن هوية الفرد في الجلسة المباشرة التالية.</h2>",
+					"contentType": "html",
+					"id": "61ad72c8-d449-abe9-7184-46df7f65187d"
+				},
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "3ffe016a-0444-456d-9cfd-7fb31ad8d2ab",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3ffe016a-0444-456d-9cfd-7fb31ad8d2ab"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_AS2e-gender-fatimacrying_efasjc.jpg",
+						"caption": "<h2>في أحد الأيام، تعود \"فاطمة\" إلى المنزل وهي تبكي لأن الأولاد كانوا يضحكون عليها وعلى أصدقائها الذين يلعبون كرة القدم.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "980ec4ff-0f03-47d9-9ac8-ea21c7057c82",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>ماذا يجب أن تفعل \"أسما\"؟</p>",
+							"questionId": "be984637-6415-4f9c-a381-6e07c7243c50",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تشجيع \"فاطمة\" على مواصلة اللعب وإخبارها أنها ستدعمها.</p>",
+								"correct": true,
+								"answerId": "93adc888-24ba-4e65-ba39-c62fda1a53d6",
+								"type": "text"
+							},
+							{
+								"content": "<p>القول لـ\"فاطمة\" أن تتوقف عن اللعب.</p>",
+								"correct": false,
+								"answerId": "2cbc3e46-6862-4998-9590-2603371fc49f",
+								"type": "text"
+							},
+							{
+								"content": "<p>تجاهل دموع \"فاطمة\" وتغيير الموضوع.</p>",
+								"correct": false,
+								"answerId": "3b66612a-489e-4434-934c-8c9f2b3f6ddb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "980ec4ff-0f03-47d9-9ac8-ea21c7057c82"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "1d3c1d1a-ea3b-4ba9-ace5-7f5825eb5349",
+						"content": "<p>تشجيع \"فاطمة\" على مواصلة اللعب وإخبارها أنها ستدعمها.</p>",
+						"correct": true
+					},
+					{
+						"id": "f2557083-7306-4a42-8451-ed2848832497",
+						"content": "<p>القول لـ\"فاطمة\" أن تتوقف عن اللعب.</p>",
+						"correct": false
+					},
+					{
+						"id": "73dd2beb-335c-4aaa-85d4-95733505b680",
+						"content": "<p>تجاهل دموع \"فاطمة\" وتغيير الموضوع.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>يجب على \"أسما\" أن تشجع \"فاطمة\" على الاستمرار. إنها تعرف مدى حب \"فاطمة\" للّعب ومدى الثقة التي يمنحها إياها ذلك. سيكون من الظلم أن تتوقف \"فاطمة\" وصديقاتها عن اللعب!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>ماذا يجب أن تفعل \"أسما\"؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c4a80cb2-daf9-4610-9046-12701a65938e",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c4a80cb2-daf9-4610-9046-12701a65938e"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership-LE_Mod4_Asta-question_marks_facbmd.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<h2>تتساءل \"أسما\" عما يمكنها فعله لتشجيع وإلهام \"فاطمة\".</h2><h2>لقد شاهدت مقطعين فيديو على YouTube على هاتف أحد الأصدقاء. يمكنها أن تظهر ذلك لـ\"فاطمة\".</h2>",
+						"imagePosition": "Bottom",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod4_ART20_ij29yz.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>لكن العائلة لديها هاتف واحد فقط. غالبًا ما يكون \"آدم\" هو من يمتلكها.</h2><h2>تطلب \"أسما\" استخدام الهاتف.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>\"آدم\" لا يريد مشاركة الهاتف. يقول إنه يحتاجه للعمل والتواصل الاجتماعي.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod4_ART21_tk7nv1.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>بقيت \"أسما\" متسائلةً. <strong>كيف يمكنها الوصول إلى الإنترنت؟</strong></h2><h3>لا تمتلك أي من صديقاتها أجهزة خاصة بهن أيضًا.</h3>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d2d22d50-2162-4270-bb95-a80b08e3c449",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d2d22d50-2162-4270-bb95-a80b08e3c449"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART08_oxe3xb.jpg",
+						"caption": "<h2>ثم تذكرت \"أسما\" أن المركز النسائي المحلي التابع لفرصة ثانية للتعليم لديه أجهزة كمبيوتر.</h2>"
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_ART22_wuw6zw.jpg",
+						"caption": "## كما تقدم فرصة ثانية للتعليم دورات تدريبية للنساء حول كيفية استخدام الإنترنت وكيفية البحث عن المعلومات ومقاطع الفيديو."
+					},
+					{
+						"image": "",
+						"caption": "<h2>بعد حضور إحدى هذه الجلسات، تستخدم كمبيوتر فرصة ثانية للتعليم للعثور على مقاطع فيديو ملهمة للاعبات كرة القدم مثل \"مارتا فييرا دا سيلفا\" وتقرر إحضار فاطمة إلى هنا يومًا ما لتعرضها لها.</h2><h3><em>يمكنك العثور على بعض مقاطع الفيديو التي عثرت عليها \"أسما\" في درس \"المزيد من مقاطع الفيديو\" في نهاية هذه الدورة التدريبية.</em></h3>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ae444830-883b-47a9-b1c5-4965c630457f",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ae444830-883b-47a9-b1c5-4965c630457f"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">أكثر ما تحبه \"أسما\" في مركز فرصة ثانية للتعليم هو أنها تتمكن من التحدث إلى العديد من النساء الأخريات.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod4_IMG13gender-cropped-edge_sspwfi.jpg",
+						"contentType": "image"
+					},
+					{
+						"content": "<h2 style=\";\"><center style=\";\">لقد أدركت أنه حتى ذلك الحين، لم يكن لدى النساء مساحة للالتقاء والتعبير عن أنفسهن. لقد أدركت مدى عزلتها هي والنساء الأخريات.",
+						"contentType": "text"
+					},
+					{
+						"content": "<h2 style=\";\">وهذا شعور شائع بين المشاركات في فرصة ثانية للتعليم.<br><br><strong>هل تشعرين بما تشعر به؟</strong> <br></h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": true,
+				"title": "<p style=\";\"><br>\"أسما\" ومركز فرصة ثانية للتعليم</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7ecd1292-dcbf-4bad-9863-1b3ec479ed39",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "7ecd1292-dcbf-4bad-9863-1b3ec479ed39"
+			},
+			"data": {
+				"content": "<h2>التالي: \"الفتيان والبنات والألعاب والمدرسة\".</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "تقدم ممتاز حتى الآن!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "يمكن للفتيات اللعب!",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61220824dadf227d061d6"
+}

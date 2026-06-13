@@ -1,0 +1,594 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "3baea5f6-bc38-4072-adec-bcdb89d76186",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3baea5f6-bc38-4072-adec-bcdb89d76186"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Empowerment_UN_Women_Ruhani_Kaur_1_-1000v2_m7nykz.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>نحتاج إلى اتخاذ إجراء!</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "270ee834-491b-4788-9dfb-444168080b77",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "270ee834-491b-4788-9dfb-444168080b77"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/LE_Mod3_ART01_qiuuur.jpg",
+				"prompt": "<p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">انقري فوق كل منطقة من الصورة للمزيد</p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSa_c5tg1y.jpg",
+						"caption": "<h2 style=\";\">وكما رأينا في الجلسات المباشرة والدورات السابقة حول النمو الشخصي والجنسانية، فإن النساء قويات وقادرات ويمكنهن تغيير ليس فقط حياتهن، بل أيضًا حياة الآخرين.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.268791318359375,
+							"yMin": 0,
+							"xMin": 0.013694574042426225
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSB_h2nvtk.jpg",
+						"caption": "<h2 style=\";\">يمكن لامرأة واحدة أن تفعل أشياء مذهلة بمفردها، ولكن عندما تتحد مع نساء أخريات، يصبح من الصعب إيقافهن.</h2><h2 style=\";\">إن المجموعات النسائية، أياً كان الشكل الذي تتخذه، سواء أكانت صغيرة أو ذاتية القيادة أو تم إنشاؤها بشكل عفوي أو غير رسمي، أو سواء تحولت إلى منظمات نسائية كبيرة تتولى تنفيذ أنشطة واسعة النطاق ـ تخلف تأثيراً إيجابياً عميقاً في عالمنا.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.9981742069639009,
+							"xMax": 0.5456766742621528,
+							"yMin": 0,
+							"xMin": 0.2820073952907986
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSC_zprrey.jpg",
+						"caption": "<h2 style=\";\">كما يوحي الاسم، يرتكز التنظيم النسوي على المبادئ والمثل النسوية مثل المساواة، والشمول، والرعاية الذاتية، والتعاطف، والتقاطعية، من بين أشياء أخرى كثيرة.</h2><h2 style=\";\"> التنظيم النسوي هو الطريقة الأكثر فعالية لتمكين النساء بشكل جماعي لإحداث تغيير تحويلي، بغض النظر عن السياق.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.7721770979817711,
+							"yMin": 0,
+							"xMin": 0.5521801643880208
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSD_bidjc9.jpg",
+						"caption": "<h2 style=\";\">إن المنظمات النسائية الأقوى والأكثر إلهاماً هي في أغلب الأحيان تلك التي تضم أعضائها الأكثر تنوعاً.</h2><h2 style=\";\">إنها تعزز التنوع والشمول، وخاصة الترحيب والعمل مع النساء الأكثر تهميشًا في المجتمع ومن أجلهن.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0.7737362495930991
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01_uxkolq.jpg",
+						"caption": "<h2 style=\";\">يتخذ التنظيم النسوي عدة أشكال في سياقات مختلفة. يمكن أن يشمل ناديًا صغيرًا للكتب يضم ثلاثة أعضاء يجتمعون شهريًا لمناقشة الكتب التي قرأوها والتحدث عن الطرق التي يمكنهم من خلالها التعلم من تلك الكتب.</h2><h2 style=\";\">يمكن أن يشمل التنظيم النسائي أيضًا مجموعة من المراهقين يجتمعون معًا لدعم أحد أصدقائهم الذي يمر بأوقات عصيبة.</h2><h2 style=\";\">ويمكن أن تشمل أيضًا رابطة للأمهات اللواتي يوحدن قواهن لإحداث تغيير في مدرسة أطفالهن.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0.626391917261584,
+							"xMin": 0.0046614990234375
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "81cc75c7-f7d0-4ae9-aa96-d81973dfd32a",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "81cc75c7-f7d0-4ae9-aa96-d81973dfd32a"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p style=\"text-align: center;   ;\">يمكنك الاستماع إلى الإصدارات الصوتية لما قرأتينه للتو هنا (اختياري):</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD01_AR_hu0wfs.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD02_AR_vfkkra.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD03_AR_gyzelf.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD04_AR_yulzpi.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD05_AR_gixxa0.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ed0a9d00-5283-497f-a5d6-ddfa3d1d8fc3",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ed0a9d00-5283-497f-a5d6-ddfa3d1d8fc3"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">والآن سنطبق بعض هذه الأفكار على مثال آخر.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d6dd156a-76ec-4873-b97f-bd7792fe85a3",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d6dd156a-76ec-4873-b97f-bd7792fe85a3"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_NEW_Mod3_laila-lucy_1_1_bbdzuf.jpg",
+						"caption": "<h2>ليلى وليان امرأتان في الأربعينيات من العمر، لاحظتا أنه مع اقتراب فصل الشتاء، أصبح أحد الشوارع الرئيسية في الحي الذي تعيشان فيه مظلمًا مبكرًا جدًا.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>يبدو أن مصابيح الطاقة الشمسية التي كانت تستخدم للإضاءة في المساء معطلة. إنهما تعلمان أن الظلام يخلق بيئة غير آمنة للغاية، خاصة بالنسبة للنساء والفتيات اللواتي يعدن إلى المنزل بعد المدرسة أو العمل.</h2>"
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART02_lnv3uf.jpg",
+						"caption": "<h2>قررت ليلى وليان البدء بمسيرة لتوعية جيرانهما وحشد دعمهم للذهاب إلى سلطاتهم والمطالبة بإصلاح مصابيح الطاقة الشمسية أو استبدالها.</h2>"
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART03_z3rjcx.jpg",
+						"caption": "<h2 style=\";\">لقد نشأتا بعض الملصقات وتجولتا في الحي وهما تهتفان \"أصلحوا المصابيح، حافظوا على سلامتنا\"</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "330aaf85-5ef9-4dd5-a76a-3f5c58bce738",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>ما الذي دفعهما إلى الاجتماع معًا في رأيك؟</h2>",
+							"questionId": "4fb11fee-ea4b-4d9e-86ba-e1a080ed18cd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p> تشعران بالملل ويبحثان عن شيء لقضاء وقتهما فيه.</p>",
+								"correct": false,
+								"answerId": "f8cf2aa7-9ca2-4010-84ea-4e6af016430f",
+								"type": "text"
+							},
+							{
+								"content": "<p>تريدان تنظيم حفلة حي في الشارع المظلم.</p>",
+								"correct": false,
+								"answerId": "08422d66-d00c-4a06-b4ff-bdbd69275889",
+								"type": "text"
+							},
+							{
+								"content": "<p>تريدان الحفاظ على سلامة الجميع، وخاصة النساء والفتيات العائدات إلى المنزل.</p>",
+								"correct": true,
+								"answerId": "a1c34a50-5be0-42c7-9500-d5b4aacc3a8d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "330aaf85-5ef9-4dd5-a76a-3f5c58bce738"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "<h2>ما الذي دفعهما إلى الاجتماع معًا في رأيك؟</h2>"
+				},
+				"answers": {
+					"correct": "<p>تريدان الحفاظ على سلامة الجميع، وخاصة النساء والفتيات العائدات إلى المنزل.</p>",
+					"incorrect": [
+						"<p> تشعران بالملل ويبحثان عن شيء لقضاء وقتهما فيه.</p>",
+						"<p>تريدان تنظيم حفلة حي في الشارع المظلم.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إنهما قلقتان على سلامة الجميع في الحي، وخاصة النساء والفتيات اللواتي يعدن إلى منازلهن في نهاية أيامهن. <br><br>كما تعلمتي في دورة الجنسانية، فإن النساء والفتيات أكثر عرضة للتعرض للعنف في الأماكن العامة، وخاصة تلك ذات الإضاءة الضعيفة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f3cf9401-40b9-4af4-96bd-941a5d1ac72e",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p><br>ما هي المُثُل النسوية التي تعرفها فيما يخططان له؟</p>",
+							"questionId": "1062b166-8f21-4f05-b60d-8262752577cd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "خلق مساحة آمنة وتعزيز السلامة",
+								"correct": true,
+								"answerId": "9022c7c9-dfff-4a03-85eb-be20d9c795be",
+								"type": "text"
+							},
+							{
+								"content": "تعزيز حقوق المرأة",
+								"correct": true,
+								"answerId": "85c30324-29c2-40c3-9691-dee7fe038d38",
+								"type": "text"
+							},
+							{
+								"content": "المحافظة على نظافة النوافذ",
+								"correct": false,
+								"answerId": "f4433aed-b003-49ff-86fb-0aab2d2749c3",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f3cf9401-40b9-4af4-96bd-941a5d1ac72e"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 5,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "fe24e468-aba8-42e7-aed3-5f6c6401d3ef",
+						"content": "خلق مساحة آمنة وتعزيز السلامة",
+						"correct": true
+					},
+					{
+						"id": "74259ca5-c721-4a50-bfb1-4524dd770a84",
+						"content": "تعزيز حقوق المرأة",
+						"correct": true
+					},
+					{
+						"id": "a22bba3e-fa0a-459f-ac7d-5344fe4fd2fe",
+						"content": "المحافظة على نظافة النوافذ",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>يمكننا أن نفترض أنهما تحاولان خلق بيئة آمنة ومأمونة للجميع في الحي. ولذلك فإنهما تعملان على تعزيز حق المرأة في عيش حياة خالية من العنف وفي التمتع بحرية الحركة في الأماكن العامة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p><br>ما هي المُثُل النسوية التي تعرفها فيما يخططان له؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "8877c787-3ca4-4075-afb5-65375fec1bc2",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p style=\";\">هل هذا مثال جيد للتنظيم النسوي؟</p>",
+							"questionId": "eb34e734-fb84-47e5-9e9f-16c0edbafefa",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## لا",
+								"correct": false,
+								"answerId": "90401b26-3d70-46c4-889b-dd65b75572e5",
+								"type": "text"
+							},
+							{
+								"content": "## نعم",
+								"correct": true,
+								"answerId": "bbdb85fb-473f-41b4-8f2d-167c939f92b2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "8877c787-3ca4-4075-afb5-65375fec1bc2"
+			},
+			"data": {
+				"answers": {
+					"correct": "## نعم",
+					"incorrect": [
+						"## لا"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "نعم! وهذا بالفعل مثال جيد على التنظيم النسوي.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p style=\";\">هل هذا مثال جيد للتنظيم النسوي؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "70978c0f-78b3-49c0-a70a-9f3a2c7c5779",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "70978c0f-78b3-49c0-a70a-9f3a2c7c5779"
+			},
+			"data": {
+				"content": "## في الدرس التالي، سنلقي نظرة على مثال آخر للقيادة في الممارسة العملية.",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل عظيم!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "نحتاج إلى اتخاذ إجراء!",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b8f"
+}

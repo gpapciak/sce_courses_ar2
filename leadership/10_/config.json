@@ -1,0 +1,588 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "42b9392a-178f-495c-bdb0-f06abbc7f3f7",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "42b9392a-178f-495c-bdb0-f06abbc7f3f7"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/MEX_FGD_Participants_San_Juan_Cosala_UN_Women-Maria_Fernanda_Novelo_Duarte-1000_ofo1gj.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **الأفراد معًا**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4c4cad4f-8298-46f0-9e4c-598ccffd63e4",
+			"type": "image",
+			"subtype": "image",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Single image",
+			"templateDescription": "Display an image and optional caption",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4c4cad4f-8298-46f0-9e4c-598ccffd63e4"
+			},
+			"data": {
+				"url": "fit_content_assets/LE_Mod3_ART05V_d2pske.jpg",
+				"size": null,
+				"prompt": "حددي الصورة لمزيد من التفاصيل",
+				"lightbox": null,
+				"compose": true,
+				"autofocus": true,
+				"tapAnywhere": false,
+				"caption": {
+					"title": "",
+					"content": "<p>فيما يلي رسم توضيحي للاجتماع الأول لمنظمة نسائية تم تشكيلها حديثًا. إنها مجموعة من الشابات في أوائل العشرينات من العمر الذين يلتقين في السوق المحلية.</p>",
+					"background": null,
+					"textColor": null
+				},
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2796d12f-16f0-4142-8c0a-87e7943fdf1a",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2796d12f-16f0-4142-8c0a-87e7943fdf1a"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>على الرغم من اقترابهن في العمر، إلا أنهن في الواقع متنوعين تمامًا:  يأتين من بلدان مختلفة، ولديهن ديانات مختلفة، وبعضهن جزء من مجتمع الميم، وبعضهن يعانين من إعاقات، وعلى الرغم من أنهن جميعًا يتحدثن اللغة المحلية، إلا أنهن جميعًا لديهن لغات أصلية مختلفة.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<p>ترغب الشابات في إنشاء نادي لتبادل المعرفة والمهارات فيما بينهن.</p><h2>بعضهن جيد جدًا في الحياكة، والبعض الآخر في الخياطة، والبعض الآخر يعرف الكثير عن البناء، والبعض الآخر يبرع في الرسم، والبعض الآخر يستطيع الطبخ جيدًا وأخريات يعرفن كيفية إصلاح الهواتف المحمولة وكيفية تصميم الأشياء في الكمبيوتر.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>خلال هذا الاجتماع الأول، يتناوبن جميعًا لمشاركة أفكارهن. أثناء الاستماع للآخرين، يحاولن وضع أنفسهن مكانهن لفهم ظروف بعضهن البعض وتطلعاتهن.</h2><h2>إنهن يحاولن العثور على الاسم المثالي لمنظمتهن.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e9bbd5d1-2556-43da-8263-387edaebcd96",
+			"type": "carousel",
+			"subtype": "true-or-false",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Carousel",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "هؤلاء النساء مختلفات للغاية فيما بينهن، ما الذي يوحدهن برأيك؟",
+							"questionId": "7a1106fc-c225-4e32-bc51-ed0eea3a5e9a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>لديهن جميعًا هدف واحد في الاعتبار: الاتحاد لتبادل المعرفة واكتساب مهارات جديدة</p>",
+								"correct": true,
+								"answerId": "ad3e62a0-6bf7-455c-a357-3668a2694337",
+								"type": "text"
+							},
+							{
+								"content": "<p>كلهن أمهات</p>",
+								"correct": false,
+								"answerId": "4c5cb7fc-499b-4c92-9891-154f0ac6dbd4",
+								"type": "text"
+							},
+							{
+								"content": "<p>كلهن لديهن نفس الهوايات</p>",
+								"correct": false,
+								"answerId": "fbe236d0-4605-4780-a935-8effe486e34d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e9bbd5d1-2556-43da-8263-387edaebcd96"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": "6f9f8c2d-4b29-52e3-a637-676215f18319",
+						"content": "<p>لديهن جميعًا هدف واحد في الاعتبار: الاتحاد لتبادل المعرفة واكتساب مهارات جديدة</p>",
+						"correct": true
+					},
+					{
+						"id": "06d80fa8-b8ae-ed3d-8009-737b44964721",
+						"content": "<p>كلهن أمهات</p>",
+						"correct": false
+					},
+					{
+						"id": "0f239f18-ec63-64d4-aae1-20c1d358c051",
+						"content": "<p>كلهن لديهن نفس الهوايات</p>",
+						"correct": false
+					}
+				],
+				"randomize": false,
+				"carousel": null,
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>أحد العناصر الأساسية اللازمة لإدارة منظمة نسائية بنجاح هو وجود <strong>هدف مشترك</strong> والرغبة في <strong>التكاتف</strong> للعمل من أجل تحقيق ذلك. وتتطلع هذه المجموعة من النساء إلى مشاركة معارفهن ومهاراتهن مع بعضهن البعض.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي لتحديد إجابة</p>",
+				"title": "هؤلاء النساء مختلفات للغاية فيما بينهن، ما الذي يوحدهن برأيك؟",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "8101e237-d56f-4157-bf28-d7fc24988ef5",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>أي من الأساليب التالية يجب عليهن اتباعها لضمان اختيار أفضل اسم ممكن لمؤسستهن؟</h2>",
+							"questionId": "c50d31ac-bc8f-4cfa-90b8-7ffbb4d27f54",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>عليهن أن يطلبن من أقاربهن الذكور اختيار الاسم لهن.</p>",
+								"correct": false,
+								"answerId": "76b7b3da-3fbe-4e80-97a9-4c6a4ed8feda",
+								"type": "text"
+							},
+							{
+								"content": "<p>يجب عليهن السماح للعضو الأكبر سناً باختيار الاسم الذي تفضله.</p>",
+								"correct": false,
+								"answerId": "3ea795dd-e436-422e-8639-182387ab1451",
+								"type": "text"
+							},
+							{
+								"content": "<p>يجب أن يجدن اسمًا يعكس الوحدة بالإضافة إلى رؤيتهن وقيمهن المشتركة.</p>",
+								"correct": true,
+								"answerId": "f442860f-dc3e-499f-8cbe-f626c7816f71",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "8101e237-d56f-4157-bf28-d7fc24988ef5"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "<h2>أي من الأساليب التالية يجب عليهن اتباعها لضمان اختيار أفضل اسم ممكن لمؤسستهن؟</h2>"
+				},
+				"answers": {
+					"correct": "<p>يجب أن يجدن اسمًا يعكس الوحدة بالإضافة إلى رؤيتهن وقيمهن المشتركة.</p>",
+					"incorrect": [
+						"<p>عليهن أن يطلبن من أقاربهن الذكور اختيار الاسم لهن.</p>",
+						"<p>يجب عليهن السماح للعضو الأكبر سناً باختيار الاسم الذي تفضله.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>يجب أن يجدن اسمًا يعكس الوحدة بالإضافة إلى رؤيتهن وقيمهن المشتركة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6cc1ac54-5296-40fd-8735-ac5bcfb93d80",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>اختاري كل ما يمكن تطبيقه.</p>",
+							"content": "<p>ما هي المُثُل النسوية التي تعرفيها في هذا السيناريو؟</p>",
+							"questionId": "229be4a1-fdee-4411-ba0f-f35ec0e9d0c4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "تنوع",
+								"correct": true,
+								"answerId": "5fc5ed4f-2133-4c84-a527-14eba015d470",
+								"type": "text"
+							},
+							{
+								"content": "تضمين",
+								"correct": true,
+								"answerId": "5cf14387-333e-4a97-ad20-3b337a582e50",
+								"type": "text"
+							},
+							{
+								"content": "تمييز",
+								"correct": false,
+								"answerId": "706ac385-3590-47f5-bd05-3d2263594b84",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6cc1ac54-5296-40fd-8735-ac5bcfb93d80"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 6,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "f339ba59-f149-4e41-9402-328fda3372ff",
+						"content": "تنوع",
+						"correct": true
+					},
+					{
+						"id": "2c7852db-53de-442c-9983-4fe3b547a8c9",
+						"content": "تضمين",
+						"correct": true
+					},
+					{
+						"id": "b594df32-436e-4798-bf77-c906079d69e2",
+						"content": "تمييز",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>هذه المجموعة من النساء المتنوعات للغاية وذوات الخلفيات المختلفة تجلب الكثير من الثراء للمنظمة. <br><br>إنهن يعززن الشمول والتنوع من خلال قبول أي امرأة تريد الانضمام. لا يوجد تمييز!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>ما هي المُثُل النسوية التي تعرفيها في هذا السيناريو؟</p>",
+				"titleType": "text",
+				"subtitle": "<p>اختاري كل ما يمكن تطبيقه.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ec634b4d-d027-40e0-a4c8-e0a54c99a9d8",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ec634b4d-d027-40e0-a4c8-e0a54c99a9d8"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod3_ART05V_tkcy0j.jpg",
+						"caption": "<h2>معًا، يقمن ببناء مهارات بعضهن البعض وثقتهن - ويعملن على تمكين بعضهن البعض.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "250cafd3-a754-45e4-b80a-dff80698f984",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## هل تعتبرينهن مثالاً جيدًا للتنظيم النسوي؟",
+							"questionId": "d6280564-6aa2-4c27-b321-4ee47ce501c0",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## لا",
+								"correct": false,
+								"answerId": "c79b3850-0371-4194-9fca-dc4e7aa0e611",
+								"type": "text"
+							},
+							{
+								"content": "## نعم",
+								"correct": true,
+								"answerId": "e6f1fcea-0f8c-4f62-a3d6-99d709432ecb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "250cafd3-a754-45e4-b80a-dff80698f984"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "## هل تعتبرينهن مثالاً جيدًا للتنظيم النسوي؟"
+				},
+				"answers": {
+					"correct": "## نعم",
+					"incorrect": [
+						"## لا"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "نعم، هذا أيضًا مثال جيد للتنظيم النسوي.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "df5a0204-3a18-4a5c-a54a-086f7d650838",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "df5a0204-3a18-4a5c-a54a-086f7d650838"
+			},
+			"data": {
+				"content": "## في الدرس التالي سنلقي نظرة على مثال رائع للتنظيم النسوي.",
+				"buttonText": "الخروج من الدرس",
+				"title": "أحسنت!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "الأفراد معًا",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b90"
+}

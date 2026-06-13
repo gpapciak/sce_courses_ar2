@@ -1,0 +1,1060 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "4d63fea3-30f7-4d1a-95a2-4b6ebce1d437",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4d63fea3-30f7-4d1a-95a2-4b6ebce1d437"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Family_UN_Women_Ruhani_Kaur_3_-1000_fvvgv5_freb2y.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1 style=\";\"><strong>هل الزهر للبنات؟</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "57fdf1a7-1fa9-4182-aad7-9e0307896ced",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "57fdf1a7-1fa9-4182-aad7-9e0307896ced"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/DSC_0090-1000v2_belxxx.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">تعرفين الآن بالفعل الكثير عن الجنسانية.</h2><h2 style=\";\">لقد تعلمتي عن أدوار الجنسانية ومعاييرها والتوقعات المتعلقة بالجنسين.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">دعونا نتعلم بعض الكلمات الجديدة التي من شأنها أن تساعد في فهم أهمية الجنسانية في حياتنا اليومية.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">لنبدأ <strong>بالتنشئة الاجتماعية الجنسانية</strong> والتي ترتبط بالمجتمع، كما يوحي اسمها.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "68628b83-ff9b-4980-b1b8-df86533eada2",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "68628b83-ff9b-4980-b1b8-df86533eada2"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod2_ART01_Gender_Socialization_AR_cdtdu9.jpg",
+				"prompt": "استكشفي كل منطقة من الصورة",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">نتعلم جميعًا كيفية تأدية أدوارنا كفتيات أو أولاد في سن مبكر جدًا.</h2><h2 style=\";\">وتسمى عملية التعلم هذه <strong>التنشئة الاجتماعية الجنسانية</strong>.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.5449364217122395,
+							"xMax": 0.9515182374403212,
+							"yMin": 0.13836812337239585,
+							"xMin": 0.11038464782714848
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">من خلال تفاعلاتنا مع الآخرين، بما في ذلك العائلة والأصدقاء، نفهم الأدوار التي من المتوقع أن نلعبها وكيف من المفترض أن نتصرف.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9994502766927084,
+							"xMax": 0.5176329365370008,
+							"yMin": 0.5762874348958335,
+							"xMin": 0.013131247931586371
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">نتعلم أيضًا كيف نكون فتيات أو فتيان من الكتب والبرامج التلفزيونية والأفلام والألعاب.</h2><h2 style=\";\">هنا، نعرض أمثلة على الشكل الذي تبدو عليه \" <em>الفتيات الصالحات\"</em> وتصرفاتهن وطموحاتهن.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.999117431640625,
+							"xMax": 0.9940841228569879,
+							"yMin": 0.5696266682942709,
+							"xMin": 0.5125691013590494
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5752f77f-4d4f-4b2b-9268-c0978afa47c6",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5752f77f-4d4f-4b2b-9268-c0978afa47c6"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>هل سبق لك أن لاحظتي كيف يعامل الناس الأطفال أحيانًا بشكل مختلف اعتمادًا على ما إذا كانوا ذكورًا أو إناثًا؟</h2>",
+					"content": "fit_content_assets/UNW-L91_ro5ven.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2>على سبيل المثال، سيشتري أفراد العائلة والأصدقاء ملابس وأكسسوارات زرقاء لطفل رضيع ولن يجرؤوا أبدًا على شراء أي شيء زهري اللون له. فمن خلال شيء بسيط مثل اللون، فإننا نسلط الضوء بالفعل على الاختلافات بين الجنسين عند الأطفال.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "<p>الأزرق للصبي والزهر للفتاة</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c11e92ad-2454-441a-b5ac-570cf8c0d783",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c11e92ad-2454-441a-b5ac-570cf8c0d783"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2>أو هل لاحظتي عدد المرات التي يخبر فيها أفراد العائلة <strong>الفتيات الصغيرات</strong> عند مقابلتهن كم هن جميلات أو لطيفات؟</h2>",
+					"<h2>من المحتمل أن يخبر أفراد العائلة <strong>الفتيان </strong>الصغار عن مدى قوتهم أو ذكائهم عندما يلتقون بهم للمرة الأولى.</h2>",
+					"## **ماذا يحدث بعد حياة مليئة بالتجارب المماثلة؟**"
+				],
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c56f4453-2caf-484f-8dc5-fff83ad3ff1a",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c56f4453-2caf-484f-8dc5-fff83ad3ff1a"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/bladimir_lfg9eh.jpg",
+						"caption": "<h2 style=\";\">شاهدي الفيديو التالي لـ\"بلاديمير\"، الشاب الكولومبي الذي نشأ محاطًا بأفكار ضارة حول \"تفوق\" الرجال المفترض على النساء، لدرجة أنه أراد حقًا أن يكون له ابن بدلاً من ابنة.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>هل تعرفين أي شخص لديه نفس الشعور؟</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d8836ab0-5ad8-4b59-8d02-756ed4178d50",
+			"type": "video",
+			"subtype": "default",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d8836ab0-5ad8-4b59-8d02-756ed4178d50"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod2_VID01_AR_compressed_c7pbll.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 96.702676,
+				"doneText": "متابعة",
+				"title": "بلاديمير",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "96478bfa-0ea1-48e0-8589-bdec47b01725",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "96478bfa-0ea1-48e0-8589-bdec47b01725"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">اليوم، أنا هنا لأشارككن الحديث عن التحول في المنظور الجنساني. في السابق، كنت رجلًا ذا عقلية \"ذكورية\" جدًا. كنت أرى أن للمرأة دورًا محددًا وللرجل دور مختلف. ومع مرور الأيام، أصبحت صديقتي حبلى. وكنا ننتظر مولودًا. لطالما حلمت بإنجاب طفل، بشرط أن يكون صبيًا. فكانت عقليتي آنذاك أن الطفل لا بد وأن يكون صبيًا. كنت أتمنى بشدة أن يكون صبيًا. وكنت أناجي ربي أن يكون الطفل صبيًا. فمر الوقت واكتشفنا من خلال السونار أنها فتاة. للأسف، لم ترُق لي فكرة أن يكون الطفل فتاة. ولم أعرف ما الذي يتعيّن عليّ فعله. وكنت أفكر في الأمر، وأتصوّره، ولم أستطع أن أتخيل نفسي وأنا أب لفتاة. وكنت أتساءل: كيف؟ فالفتاة تختلف في كثير من الأوجه عني. كيف سأؤدي دوري كأب لها؟ واعتقدت أنني سأتواصل بصورة أفضل مع صبي. وبعد مرور الوقت وولادة ابنتي، بدأت أفهم أن هذه الاختلافات هي ما تقارب بيننا. بدأت أفهم شخصية النساء بصورة أفضل قليلًا عندما تعمقت أكثر في دوري كأب. فيمكنني تغيير الحفاضات من دون أي عناء. في الواقع لم يكن الأمر صعبًا إطلاقًا. شعرت بالحرية مع طفلتي. وأقدمت على عملية التحول في حياتي. فور أن أنجبت ابنة وأصبحت أقرب إلى النساء، فهمت وتصوّرت الدور التحويلي الذي تمارسه المرأة في هذا المجتمع.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod2_VID01_AR_hijl5u.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": ""
+				}
+			}
+		},
+		{
+			"id": "21086e48-0714-4cb6-9211-08f1e3a58912",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "21086e48-0714-4cb6-9211-08f1e3a58912"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "متابعة",
+				"title": "<h2 style=\";\">يوضح بلاديمير أنه من الممكن <strong>التخلص من</strong> الأفكار الضارة والتمييزية حول الجنسانية.</h2><h2 style=\";\">إنه يوضح أنه من الممكن دفع أنفسنا نحو الإيمان بالمساواة بين الرجل والمرأة - المساواة بين الجنسين.</h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cdf250d3-2d31-4ff1-a6a9-4652217f651a",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cdf250d3-2d31-4ff1-a6a9-4652217f651a"
+			},
+			"data": {
+				"before": {
+					"label": "",
+					"content": "fit_content_assets/GE__Mod2_GS2_l8pkiy.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "fit_content_assets/GE_Mod2_ART02_GENDER_EQUALITY_Ar_ltao1q.jpg",
+					"contentType": "image"
+				},
+				"canvasBackground": null,
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a13f0e7e-52b7-4d8a-89fe-231cc2df54f4",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a13f0e7e-52b7-4d8a-89fe-231cc2df54f4"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod2_ART02_GENDER_EQUALITY_Ar_j5oy2v.jpg",
+				"prompt": "استكشفي كل منطقة من الصورة",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">المساواة بين الجنسين تعني المساواة في الحقوق والمسؤوليات والفرص لجميع الأفراد بغض النظر عن جنسهم.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.41695597330729167,
+							"xMax": 0.4547448388671875,
+							"yMin": 0,
+							"xMin": 0.012855571289062472
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">المساواة بين الجنسين لا تعني أن جميع الأفراد متساوون، بل أن حقوقك ومسؤولياتك وفرصك لا تعتمد على جنسك.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.99315673828125,
+							"xMax": 0.9958513574218751,
+							"yMin": 0.0010272216796875,
+							"xMin": 0.6883586962890625
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">المساواة بين الجنسين هي قضية حقوق إنسان وهي مهمة لتحقيق مجتمع عادل.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 1,
+							"xMax": 0.680116982421875,
+							"yMin": 0.4546240234375,
+							"xMin": 0
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a251366f-ad9a-4207-845a-1e8cddd6282e",
+			"type": "title",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a251366f-ad9a-4207-845a-1e8cddd6282e"
+			},
+			"data": {
+				"buttonText": "<p>مشاهدة </p>",
+				"exitButton": false,
+				"title": "<p>شاهدي الآن مقاطع الفيديو التالية لترين كيف يمكن أن تبدو المساواة بين الجنسين في سياقات مختلفة.</p>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "aafc2a45-5027-49c6-92a7-9e9d9a91026c",
+			"type": "video",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "aafc2a45-5027-49c6-92a7-9e9d9a91026c"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod2_VID02_AR_compressed_uwpec4.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 55.870703,
+				"doneText": "متابعة",
+				"title": "كاسارا",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c4ff2638-95c5-4478-a6cf-343699cf564a",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c4ff2638-95c5-4478-a6cf-343699cf564a"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">عندما كنت أقيم في السودان، لم تتمتع النساء بأي حقوق. في أوغندا، هنا، تتمتع المرأة بحقوقها. على سبيل المثال، ترتاد النساء المدرسة مع الرجال. مثال آخر أن النساء تتحدثن عبر الهاتف. وأصبحت النساء قائدات وتطبخ النساء مع الرجال. والنساء تحفرن معًا. وتعمل النساء في الحفر مقابل المال لكسبه ودفع التزاماتهن، مثل المصاريف المدرسية. وهذا حقهن الذي يتمتعن به في أوغندا.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod2_VID02_AR_lti6zs.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6671bfe0-9923-47ba-9cf7-1ae0f91aeda8",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p style=\";\">وجدت \"كاسارا\" أن النساء قادرات على القيام بأشياء في أوغندا لا يستطعن القيام بها في بلدهن.</p>",
+							"content": "<p>هل الجملة التالية صحيحة ام خاطئة؟</p>",
+							"questionId": "62f21db1-118d-4d4b-a14c-e7fcce5fb7be",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": true,
+								"answerId": "742f32f3-5a32-469d-b538-6d346542f33a",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": false,
+								"answerId": "ff8bc818-a190-46a7-8485-99d861183bb8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6671bfe0-9923-47ba-9cf7-1ae0f91aeda8"
+			},
+			"data": {
+				"buttonText": "<p style=\";\">وجدت \"كاسارا\" أن النساء قادرات على القيام بأشياء في أوغندا لا يستطعن القيام بها في بلدهن.</p>",
+				"categories": [
+					{
+						"text": "صح",
+						"correct": true
+					},
+					{
+						"text": "خطأ",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">في أوغندا، المرأة قادرة على القيام بأشياء أكثر مما تستطيع في جنوب السودان. يمكن للفتيات الذهاب إلى المدرسة والنساء يطبخن ويحفرن مع الرجال.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "<p>هل الجملة التالية صحيحة ام خاطئة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4816ef88-a767-4fcd-b7ca-d818b6a8282c",
+			"type": "title",
+			"subtype": "default",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4816ef88-a767-4fcd-b7ca-d818b6a8282c"
+			},
+			"data": {
+				"buttonText": "<p>مشاهدة</p>",
+				"exitButton": false,
+				"title": "<p>شاهدي الآن نساء سوريات في مخيم لللاجئين في الأردن يتحدثن عن حياتهن وعلاقاتهن مع أزواجهن.</p>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c7a1edf6-85f4-4738-944b-ad4429759fc8",
+			"type": "video",
+			"subtype": "default",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c7a1edf6-85f4-4738-944b-ad4429759fc8"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod2_VID03_AR_compressed_tlrv0k.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 229.929342,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5e0cd630-96b9-4e07-bbfd-de88bc0f78d5",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5e0cd630-96b9-4e07-bbfd-de88bc0f78d5"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\"><strong>المرأة الأولى</strong>: زميلاتي هنا ولا واحدة زوجها معها حتى تحكي ما ظروفها. أما أنا زوجي معي بالمخيم، لكن الحمدالله رب العالمين، يعني هو يساندني وواقف معي جنب لجنب، عنده إعاقة، مبتورة رجله وفي كثير مشاكل بجسمه، ولكن ما شاء الله عليه هو زلمة قوي وجبار. فأنا واياه يد بيد بدنا نمشي أمورنا وأمور عائلتنا، الحمدالله رب العالمين، فهو ساندني يعني. وهو طبعاً مبسوط أنني امرأة تشتغل قادرة على العمل وصارت قوية شخصيتي. فشكرا، شكرا لجوزي. شكرا لكم.<br><br><strong>المرأة الثانية: </strong>أنا أول ما توظفت كان يشجعني جوزي، أول شي كان لي انه أكمل دراسي برا، فكان عندي الحي البعض منه رافض. كنت بالرغم من المنح التي حصلت عليها من الخارج، كنت أشتغل. \"أنه دراسة وشغل وكذا ومش منسقة وأين الاهتمام الزوجية وأين كذا.\" عانيت، ليس من زوجي، بل من خالة زوجي. بس الحمد لله كان زوجي مؤيد لي بهذا الشيء وأهلي كمان نفس الشيء.</h2><p></p><h2 style=\";\"><em>وكان في دعم من قبل الزوج؟</em><br>آه الحمدالله تمام يعني يدعمني كثير. وقت يكون عندي شوية مناقشات أو شوية أعمال، يشجعني عليها أكثر، ومرات إذا كنت بدي مساعدة فيساعدني.</h2><p></p><h2 style=\";\"><em>حسيتي نظرته إليك تغيرت؟ </em><br>أي، أكيد، أول شي عانات من بعض كلام الناس، حاولوا يأثرون عليه شوي صار سلبي معي وكذا، انت ما في تروحي انت كذا، تعرفي أنه يحطوا تفكير \"انت الزوج، انت المسؤول انت كذا\". فقلت له يعني أنا وأنت واحد حنكون وسنشترك على كل شيء،<br>يلي بتوفر له فرصة عمل، هو يشتغل. المهم أطفالنا ما يحتاجوا أي حد. </h2><h2 style=\";\"><br><em>يعني صار مساواة بينكم؟ </em><br>آه الحمدالله، أول شي قلت لك عانت، بس الحمد لله بعدين تمام صارت الأمور. <br><br><strong>المرأة الثالثة: </strong>بالنسبة لي، زوجي من أيام سوريا بالنسبة له هو من النوع اللي بدعم المرأة إنها تشتغل. ولكن اللي واجهته لما جيت على المخيم هي بأول وظيفة أنا توظفت فيها من ست سنين فأول ما اعطيت فكرة للعالم اللي حولي أن أنا رح اشتغل، واجهت ضغط، واجهة تحدّي، إنه لا ممنوع ما بصير هذا عيب. فزوجي دغري حكى لي إنه \"ما في عيب، أنا معك. لو نعمل شيء غلط، حق البشر إنها تحكي، لكن بالنسبة إلنا نحنا، لا، أنا معك وانت ما تعملي شيء غلط، والحياة متبادلة بين الرجل والمرأة. يعني ممكن تأتي لك أنتِ فرصة أنا ما تيجيني.\" فصرنا أنا واياه نتبادل الدور يعني مثلاً إذا هو اشتغل، أنا داير بالي على البيت. ففي حال أنا كمان يعني الحمدالله اتيسر العمل فهو كمان، في عندي أطفال بعمر الست سنين وسبع سنين، فبكون هو عينه عليهم. إيه فالحمدالله يعني علاقتي بي تغيرت، يعني قديماً، زوجي كان سلبي كثير ونظرته لي ما كانت هيديك النظرة. بس هلق الحمدالله في احترام وفي تقدير. في احترام لرأيي وفي احترام لوجودي، فلا أنا لاحظت إنه في كثير احترام لعملي.<br><br><strong>المرأة الرابعة:</strong> بالنسبة لي، ما عندي زوج، أنا أرملة. بس ما في رجل يصير لحاله من عدا امرأة. وما في امرأة تصير من عدا رجل. الزوجين لازم يكونوا متعاونين وينجبوا عائلة سليمة وبيت سليم وما في مشاكل، ويكونوا متفاهمين أمور بعض..</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c8f847db-bf18-40bc-b1d8-093e336b38aa",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c8f847db-bf18-40bc-b1d8-093e336b38aa"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S96_gusitr_1_rcezte.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">في أي مجالات تعتقدين أنه يمكن أن يكون هناك قدر أكبر من المساواة بين الجنسين في مجتمعك؟</h2><p style=\";\"></p><h2 style=\";\">فكرّي في التوظيف، والدخل، ورعاية الأطفال، والأعمال المنزلية، ووقت الفراغ، والسفر، والنقل، والفرص الاجتماعية والرياضة.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e9fd88d9-9ef2-41fc-b2a4-5308924c943a",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p style=\";\">صح أو خطأ؟ التنشئة الاجتماعية الجنسانية هي عملية تعلم كيفية لعب أدوارنا كفتيات أو أولاد منذ سنّ مبكر جدًا.</p>",
+							"questionId": "1dc2113e-c417-4b8c-8671-c5f712579993",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": true,
+								"answerId": "ad60bb89-fd3d-47df-b463-c51376bf41c4",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": false,
+								"answerId": "71d9692e-3026-40cd-99a5-d62270e19439",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e9fd88d9-9ef2-41fc-b2a4-5308924c943a"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "06f03de9-f332-4b0c-a97c-1a518d8e59e6",
+						"content": "صح",
+						"correct": true
+					},
+					{
+						"id": "390b5551-aaf5-4c13-9d22-cb1995bcd451",
+						"content": "خطأ",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">نتعلم جميعًا كيفية لعب دور الفتاة أو الصبي منذ سن مبكر جدًا. وتسمى عملية التعلم هذه التنشئة الاجتماعية الجنسانية.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p style=\";\">صح أو خطأ؟ التنشئة الاجتماعية الجنسانية هي عملية تعلم كيفية لعب أدوارنا كفتيات أو أولاد منذ سنّ مبكر جدًا.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "35883a8d-fa3f-400d-bb00-a92fa5b047f4",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 20,
+			"displayIndex": 21,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p style=\";\">صح أو خطأ؟ من المستحيل تغيير الأفكار الضارة حول الجنسانية كما تعلمناها منذ الصغر.</p>",
+							"questionId": "d297c6eb-9bb6-45a5-809f-a10a29b03384",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## صح",
+								"correct": false,
+								"answerId": "466e09df-b74d-4437-b601-f65172ee7d7e",
+								"type": "text"
+							},
+							{
+								"content": "## خطأ",
+								"correct": true,
+								"answerId": "78fbbe7b-8f99-40f6-9a14-af69a903560b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "35883a8d-fa3f-400d-bb00-a92fa5b047f4"
+			},
+			"data": {
+				"answers": {
+					"correct": "## خطأ",
+					"incorrect": [
+						"## صح"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "<p style=\";\">أجل، هذا باطل!</p>",
+					"text": "<p style=\";\">مثل \"بلاديمير\" في الفيديو، <strong>يمكننا</strong> تغيير الأفكار الضارة حول الجنسانية، حتى لو استوعبناها منذ الصغر. ويمكننا أن ننظر من جديد إلى افتراضاتك وتوقعاتك حول الرجال والنساء.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p style=\";\">صح أو خطأ؟ من المستحيل تغيير الأفكار الضارة حول الجنسانية كما تعلمناها منذ الصغر.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "72cb9dff-b3bc-4ee9-a38c-94b5d1ce1322",
+			"type": "exit",
+			"subtype": "default",
+			"name": 21,
+			"displayIndex": 22,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "72cb9dff-b3bc-4ee9-a38c-94b5d1ce1322"
+			},
+			"data": {
+				"content": "<h2 style=\";\">في الدرس التالي، سنستكشف كيف نفهم ونستوعب المعايير المتعلقة بالجنسين - وكيف نقبلها.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل جيد!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "هل الزهر للبنات؟",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61220824dadf227d061db"
+}

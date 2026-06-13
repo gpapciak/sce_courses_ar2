@@ -1,0 +1,581 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "7da126a5-4054-45f3-9ebe-56a07193640b",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7da126a5-4054-45f3-9ebe-56a07193640b"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/E79A3142-1000v2_brmedb.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **قوة الاهتمام**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "681a34bc-4b4a-48d5-92c4-c6335ef31202",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "681a34bc-4b4a-48d5-92c4-c6335ef31202"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>دعونا نلقي نظرة على بعض المفاهيم التي تعلمناها وكيفية تطبيقها في حياة القائدات النسويات.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1>تعرّفي على <strong>آنا روزا</strong>،<br>زعيمة نسوية نازحة داخليًا في كولومبيا.</h1>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">تعمل \"آنا روزا\" في قسم الجنسانية في منظمة محلية في إل شوكو في كولومبيا.</h2><h2 style=\";\">طموحات \"آنا روزا\" هي العمل من أجل نساء أخريات.</h2><h2 style=\";\">تعتبر نفسها امرأة قوية ومقاتلة.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## بينما تشاهديين الفيديو التالي، **ابحثي عن الطرق التي تدعم بها النساء الأخريات وما يحفزها.**",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "26f8128d-b5a8-4825-956c-2090010de65e",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "26f8128d-b5a8-4825-956c-2090010de65e"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/LE_Mod2_VID01_AR_Compressed_rojfdv.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 133.502676,
+				"doneText": "متابعة",
+				"title": "آنا روزا",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d5d04a1f-caf0-4662-b8e4-dd5fd7dfa33e",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d5d04a1f-caf0-4662-b8e4-dd5fd7dfa33e"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">أشكركم على دعوتي. أنا آنا روزا هيريديا كويستا. أنا من بلدية بوخايا، من داخل مجتمع يدعى سان خوسيه دي لاس كاليس. منذ تم تهجيري قسرًا، بدأت العمل في قسم الجنسانية داخل COCOMACIA، الذي يهتم بحقوق المرأة. فأنا امرأة قوية، ومقاتلة، وأطمح في العمل لمصلحة النساء الأخريات.<br></h2><h2 style=\";\">[كيف أثر النزاع المسلح والتهجير على معيشة النساء بمجتمعاتهن؟]<br></h2><h2 style=\";\">لقد أصبحن نازحات، مرة تلو الأخرى، وذلك لصعوبة الوضع في المجتمع نتيجة العنف. لذا، ماذا سنفعل حيال ذلك؟<br></h2><h2 style=\";\">بالنظر إلى وضع النساء بعد أن أصبحن نازحات، علينا أن نذهب وننتشلهن من ضفاف النهر ولكن لا يتوفر لدينا مكان لنأخذهن إليه، أو مأوى يمكننا نقلهن إليه. إن كانت توجد وكالة ترغب في الالتزام بالعمل معنا ومساعدتنا في توفير هذا المأوى وتمكين النساء من البقاء فيه، إن كان يوجد أي شخص يرغب في تقديم يد المساعدة لنا لتحقيق ذلك، فنحن نريد أن يتوفر لدينا منزل أو مأوى للنساء النازحات من نهر أتراتو في تشوكو؛ لنوفر لهن ملجأ يتمكنّ من الإقامة فيه كلما هجّرن من منازلهن. وبعد أن يتوفر لدينا منزل، ومأوى، نحتاج إلى قارب سريع. فبوجود القارب السريع، كلما حدثت أزمة داخل المجتمعات، يمكننا الوصول إليها بسرعة، وإحضار ذلك الشخص المريض أو تلك النساء وضمان إقامتهن الآمنة هنا. </h2><p></p><h2 style=\";\">[المحاورة] لأنه في النهاية، نحن جميعًا نساء وعلينا مساعدة بعضنا البعض.</h2><h2 style=\";\"><br>[آ.ن] علينا أن نستمر، فمعظم النساء فقدن أزواجهن لأنهم قُتلوا.<br></h2><h2 style=\";\">[المحاورة] والعديد منهن لديهن أزواج بالفعل، ولكن يبدو الأمر كما لو أنهن بدون أزواج لأن عليهن رعاية أطفالهن بمفردهن، حتى وإن كن يعشن مع أزواجهن.</h2><h2 style=\";\"><br>[آ.ن:] نعم، هذا ما يحدث.<br></h2><h2 style=\";\">[في أثناء الأزمات، كيف تستجيب نحوها لجنة الجنسانية في COCOMACIA؟]</h2><h2 style=\";\"><br>نبدأ بسؤالهن إن كانت لديهن عائلة، وهل يتوفر لديهن مكان للإقامة، أو أي سكن. فبالنسبة لمن لم يتوفر لديه مكان للإقامة منهن، اضطررت لإحضارهن إلى منزلي الخاص. فهن يستشعرن دعمنا ومرافقتنا لهن طوال الوقت. ومرافقتنا طوال الوقت.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_VID01_AR_ifikgy.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "26bfc199-5d9a-4d05-b070-1f76753b5ba1",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p><br>كيف تُظهر \"آنا روزا\" مدى اهتمامها بالنساء اللواتي تعمل معهن ومن أجلهن؟</p>",
+							"questionId": "66a3154b-40f4-4778-a48d-a8253fde2994",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تسطحب النساء من النهر.</p>",
+								"correct": true,
+								"answerId": "aed995ae-c1df-4a45-b1e2-d3dbfb727d8b",
+								"type": "text"
+							},
+							{
+								"content": "<p>تعيدهن إلى مجتمعاتهن في نفس اليوم.</p>",
+								"correct": false,
+								"answerId": "dff09a29-09c4-4187-8668-041f246dcdf5",
+								"type": "text"
+							},
+							{
+								"content": "<p>تجد لهن مكانًا آمنًا للمبيت فيه، حتى في منزلها.</p>",
+								"correct": true,
+								"answerId": "bba9fb54-9bdf-44e2-a13c-c45e3d18c26e",
+								"type": "text"
+							},
+							{
+								"content": "إنها تقدم دعمًا وثيقًا للنساء.",
+								"correct": true,
+								"answerId": "23167562-5b8e-4f54-ae1a-b4f9d1280ce9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "26bfc199-5d9a-4d05-b070-1f76753b5ba1"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "9acd9a5e-f6dd-4811-bfbf-247015ec1ea4",
+						"content": "<p>تسطحب النساء من النهر.</p>",
+						"correct": true
+					},
+					{
+						"id": "bb1688ca-3500-4669-88cb-fb5449a41cbc",
+						"content": "<p>تعيدهن إلى مجتمعاتهن في نفس اليوم.</p>",
+						"correct": false
+					},
+					{
+						"id": "57a4b871-7e3f-47ff-9245-07c759cfc4e5",
+						"content": "<p>تجد لهن مكانًا آمنًا للمبيت فيه، حتى في منزلها.</p>",
+						"correct": true
+					},
+					{
+						"id": "7a3e1ae9-a44b-4c18-8977-ce1f259b6645",
+						"content": "إنها تقدم دعمًا وثيقًا للنساء.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تنزل آنا روزا إلى النهر لاصطحاب النساء النازحات. لقد وجدت لهن مكانًا للإقامة، حتى أنها أحضرت بعض النساء إلى منزلها الخاص وجعلتهن يشعرن بالدعم. <br>يدعم القادة النسويون الآخرين بأي طريقة ممكنة، ويتجاوزون ما يمكن أن تفعله أنواع القادة الأخرى.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p><br>كيف تُظهر \"آنا روزا\" مدى اهتمامها بالنساء اللواتي تعمل معهن ومن أجلهن؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e9009f4e-c182-4145-8869-cb1202e3d90f",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>ما الذي يحفز \"آنا روزا\" للقيام بالعمل الذي تقوم به؟</h2>",
+							"questionId": "277f29d2-5b38-4a36-91c7-aa0fc9cb6bd4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إمكانية كسب المال.",
+								"correct": false,
+								"answerId": "91021f82-f150-4f54-9c70-0b74627500b2",
+								"type": "text"
+							},
+							{
+								"content": "<p>الرغبة في أن تحظى بإعجاب الآخرين.</p>",
+								"correct": false,
+								"answerId": "4d65a835-96e4-4f3d-9cf6-fe7fd3c91e93",
+								"type": "text"
+							},
+							{
+								"content": "<p>هي نفسها امرأة نازحة وتهتم بشدة بالنساء الأخريات.</p>",
+								"correct": true,
+								"answerId": "06f649ee-a7d3-4998-ada3-dd2e9a9c0398",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e9009f4e-c182-4145-8869-cb1202e3d90f"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "<h2>ما الذي يحفز \"آنا روزا\" للقيام بالعمل الذي تقوم به؟</h2>"
+				},
+				"answers": {
+					"correct": "<p>هي نفسها امرأة نازحة وتهتم بشدة بالنساء الأخريات.</p>",
+					"incorrect": [
+						"إمكانية كسب المال.",
+						"<p>الرغبة في أن تحظى بإعجاب الآخرين.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لقد نزحت \"آنا روزا\" نفسها. وتذكر مدى اهتمامها بالنساء الأخريات وطموحها لدعمهن. تلتزم القادة النسويات بتعزيز حقوق المرأة والمساواة بين الجنسين.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "930335f3-e376-4ca6-8b4c-a7bfa862bc7f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>تذكر \"آنا روزا\" أن النساء اللواتي تعمل معهن يشعرن بأنهن مدعومات ومُرافقات. <br><strong>ما هي سمات القيادة النسوية التي يعكسها ذلك؟</strong></p>",
+							"questionId": "e6931b9f-3326-4583-b510-6834a1adc271",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "تعاطف",
+								"correct": true,
+								"answerId": "ff02a17f-8176-4f19-ae73-4ffce33ba9d9",
+								"type": "text"
+							},
+							{
+								"content": "ردود فعل بناءة",
+								"correct": false,
+								"answerId": "5e0305ff-aedd-4abb-ac16-6779b59b7e2f",
+								"type": "text"
+							},
+							{
+								"content": "رعاية ذاتية",
+								"correct": false,
+								"answerId": "0d0af104-dc35-4458-b00d-2bdc2d731ee7",
+								"type": "text"
+							},
+							{
+								"content": "خلق مساحات آمنة",
+								"correct": false,
+								"answerId": "17411643-cdd9-488b-94b9-7ad87402d22b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "930335f3-e376-4ca6-8b4c-a7bfa862bc7f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "eea0aae9-c219-48ff-879b-ba06d143bfc7",
+						"content": "تعاطف",
+						"correct": true
+					},
+					{
+						"id": "6a47859f-f874-4329-8ce7-737e2493a931",
+						"content": "ردود فعل بناءة",
+						"correct": false
+					},
+					{
+						"id": "008bce8f-a946-4e11-a6fe-f743ca481b31",
+						"content": "رعاية ذاتية",
+						"correct": false
+					},
+					{
+						"id": "541b68b0-b81c-4277-b3ff-a4e502944ca5",
+						"content": "خلق مساحات آمنة",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تظهر \"آنا روزا\" مدى تعاطفها مع وضع النساء النازحات وتوفر لهن مساحة آمنة للوصول والهروب من العنف. <br><br><strong>القيادة النسوية مبنية على التعاطف</strong> والقائدة النسوية الناجحة تبني وتحمي المساحات الآمنة لمن حولها لتزدهر.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>تذكر \"آنا روزا\" أن النساء اللواتي تعمل معهن يشعرن بأنهن مدعومات ومُرافقات. <br><strong>ما هي سمات القيادة النسوية التي يعكسها ذلك؟</strong></p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "dda09ae5-690f-47f6-8cf6-d84ac8aea5b1",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dda09ae5-690f-47f6-8cf6-d84ac8aea5b1"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1><strong>لحظة للتأمّل:</strong></h1><h2>تخيلي أن لديك الفرصة للعمل مع \"آنا روزا\".</h2><h2>كيف تصفين نوع القيادة النسوية التي تظهرها؟ ما الذي يجعلها فريدة من نوعها؟</h2><h2><strong>دوّني أفكارك في مذكرة فرصة ثانية للتعليم الخاصة بك.</strong></h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f49f9bbb-4a56-49a7-83f7-241e1c52ab12",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "f49f9bbb-4a56-49a7-83f7-241e1c52ab12"
+			},
+			"data": {
+				"content": "<h2 style=\";\">في الدرس الأخير، سنلقي نظرة مرة أخرى على جميع النساء الملهمات اللواتي التقيت بهن في هذه الوحدة.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل عظيم!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "قوة الاهتمام",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b8e"
+}

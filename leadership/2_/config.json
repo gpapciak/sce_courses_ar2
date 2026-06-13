@@ -1,0 +1,1367 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "3b68eac5-26ec-4748-867e-a2c8b09f079e",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3b68eac5-26ec-4748-867e-a2c8b09f079e"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/_UN_Women_Christopher_Herwig_9_-1000_zuymjw.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **مقدمة**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c169a4c2-c252-4a28-b0f0-3c7d63da62c9",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c169a4c2-c252-4a28-b0f0-3c7d63da62c9"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Lessons_from_SEC_L1C.1_lle0py.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h1 style=\";\">مرحباً!</h1><h2 style=\";\">هذه الدورة التدريبية حول <strong>القيادة</strong> هي الثالثة في سلسلة دورات فرصة التعليم الثانية لهيئة الأمم المتحدة للمرأة.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Lessons_from_SEC_L2.4_q5r5w9.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## أولاً، سنلخص بعض الأفكار من الجلسة المباشرة. سترين أمثلة لكيفية تطبيق هذه الأفكار في مواقف مختلفة.",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/UNW-S58_dnsdvk.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## نأمل أن يجعلك تفكّري في **نفسك** كقائدة وعامل للتغيير.",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0c5f350e-bb56-499e-a26c-79fc08bf0994",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0c5f350e-bb56-499e-a26c-79fc08bf0994"
+			},
+			"data": {
+				"before": {
+					"label": "<h3>قد تعتقدين أن القائد هو شخص يتمتع بشخصية كاريزمية ومنفتح ومقنع، وهو شخص يلهم الآخرين لمشاركة رؤيتهم والعمل لتحقيق هدف مشترك.</h3>",
+					"content": "fit_content_assets/Lessons_from_SEC_L2.10_ppkyyl.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n\n",
+					"content": "<h2>ولكن في جوهر الأمر، كونك قائدة هو أمر أبسط من ذلك. يتعلق الأمر بكونك <strong>عامل التغيير، </strong>أي إحداث التغيير.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اخدشي للكشف عن المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "لماذا تعتبر القيادة مهمة؟",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7b99da2c-b75b-43bf-8149-8cc88f337cc3",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7b99da2c-b75b-43bf-8149-8cc88f337cc3"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "fit_content_assets/GE__Ancestras_w600_uaej7n.jpg",
+						"contentType": "image"
+					},
+					{
+						"content": "<h2 style=\";\">استمعي إلى هذا الملخص حول ماهية القيادة. انظري إذا كان بإمكانك اكتشاف كيفية وصف القيادة.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod1_AUD01_AR_ah0w5h.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "59f99cd9-6f7d-470b-b7d6-c4619c01d7f7",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "59f99cd9-6f7d-470b-b7d6-c4619c01d7f7"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2>ارفعي يدك وقولي: \"سأفعل ذلك، وسأشارك\".</h2>",
+					"## القدرة على رؤية المشكلة، ومعرفة كيفية حلها، وتنفيذها.",
+					"<h2><strong>فقط قومي بإجراء تغييرات بسيطة</strong>.</h2>"
+				],
+				"title": "إليك الأشياء التي برزت بالنسبة لنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f7f68035-f0d3-4450-b2fb-111c9bb31e5d",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f7f68035-f0d3-4450-b2fb-111c9bb31e5d"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L60_znwuvt_bibwu5.jpg",
+						"caption": "<h2>يتم التركيز على تحقيق شيء ما، لأن التغيير لا يحدث من تلقاء نفسه. والكثير من الناس يعانون من الظلم. ربما لا يتمكن أطفالك من الحصول على تعليم جيد؛ أو لا يمكنك الحصول على سكن لائق؛ أو لا تستطيعي شراء طعام صحي؛ أو أنك تفتقرين إلى الكهرباء.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L61_axyojs_zrr1o6.jpg",
+						"caption": "<h2>أي شخص يقوم بخطوات صغيرة لمحاولة إحداث تغيير لهذه الأسباب أو غيرها، في حياته أو حياة الآخرين، يكون قائد أو قائدة.</h2>"
+					},
+					{
+						"image": "fit_content_assets/CAM_Community_UN_Women_1_-600_vayxkf.jpg",
+						"caption": "<h2>وهو الأمر نفسه في العالم التجاري. النساء والرجال الذين يجربون أفكارًا جديدة لحل مشكلة ما، أو لسد فجوة تؤدي إلى منتجات جديدة وأعمال تجارية جديدة، مهما كانت صغيرة، هم القادة.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">دعونا نختبر بعض الأمثلة.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e9646188-be68-4411-82d6-3ef5b94a6f1e",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>اختاري إجابة واحدة.</p>",
+							"content": "<p class=\"text-sm\"><br>في أي من السيناريوهات أدناه تظهر المرأة القيادة؟</p>",
+							"questionId": "d88dd835-37b2-4378-8a06-d74e51c4e493",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>هي أم عازبة تربي أطفالها بمفردها.</p>",
+								"correct": false,
+								"answerId": "10f231ed-3838-4be3-a256-852503278dae",
+								"type": "text"
+							},
+							{
+								"content": "<p>قررت الاطمئنان بانتظام عن جيرانها المسنين.</p>",
+								"correct": false,
+								"answerId": "9c823cb1-2162-47b0-9476-6b9aede7c262",
+								"type": "text"
+							},
+							{
+								"content": "<p>ترافق أشخاص إلى المستشفى لأنهم خائفون جدًا من الذهاب بمفردهم.</p>",
+								"correct": false,
+								"answerId": "e9702ddd-906f-4b19-9754-b8996398ba3a",
+								"type": "text"
+							},
+							{
+								"content": "<p>هي متطوعة في المركز النسائي المحلي.</p>",
+								"correct": false,
+								"answerId": "1c5fd6e8-62fc-4d38-be4d-98cb14241773",
+								"type": "text"
+							},
+							{
+								"content": "تنظم مجموعة من النساء لزراعة الأشجار في قطعة أرض غير مستخدمة.",
+								"correct": false,
+								"answerId": "27d3617c-2a15-480a-99f0-be5ea03f7d8f",
+								"type": "text"
+							},
+							{
+								"content": "كل ما سبق.",
+								"correct": true,
+								"answerId": "c141462c-2865-4823-b0dd-033dd4f47614",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e9646188-be68-4411-82d6-3ef5b94a6f1e"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "e75431fd-6d07-4341-914a-ab1367a4b0bc",
+						"content": "<p>هي أم عازبة تربي أطفالها بمفردها.</p>",
+						"correct": false
+					},
+					{
+						"id": "fdbe5b07-718f-4c04-a461-ed81c61e0a58",
+						"content": "<p>قررت الاطمئنان بانتظام عن جيرانها المسنين.</p>",
+						"correct": false
+					},
+					{
+						"id": "c265d655-5013-4f6c-a597-968ffb3307cd",
+						"content": "<p>ترافق أشخاص إلى المستشفى لأنهم خائفون جدًا من الذهاب بمفردهم.</p>",
+						"correct": false
+					},
+					{
+						"id": "f2ad71d8-7f18-40d2-8ce0-ac0b87d34b4c",
+						"content": "<p>هي متطوعة في المركز النسائي المحلي.</p>",
+						"correct": false
+					},
+					{
+						"id": "69f09ab7-046f-4dc7-a07f-7d55ee15dba8",
+						"content": "تنظم مجموعة من النساء لزراعة الأشجار في قطعة أرض غير مستخدمة.",
+						"correct": false
+					},
+					{
+						"id": "eb791fbb-cfec-4b67-81ce-455d81edca0a",
+						"content": "كل ما سبق.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "**جميع** هذه الأمثلة تظهر قيادة النساء.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p class=\"text-sm\"><br>في أي من السيناريوهات أدناه تظهر المرأة القيادة؟</p>",
+				"titleType": "text",
+				"subtitle": "<p>اختاري إجابة واحدة.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ae0b9090-c40d-4ba6-a0e3-b54b5440eeae",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "الرجال هم بطبيعة الحال قادة أفضل.",
+							"content": "<p>صح أو خطأ؟</p>",
+							"questionId": "e2d02d5f-7bde-43b4-bd1b-f9457742ec78",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": false,
+								"answerId": "b0bbbe6c-5d17-482e-8405-557bfe01b32c",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": true,
+								"answerId": "be59122c-f241-4e98-b08f-aa1700a36b85",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ae0b9090-c40d-4ba6-a0e3-b54b5440eeae"
+			},
+			"data": {
+				"buttonText": "الرجال هم بطبيعة الحال قادة أفضل.",
+				"categories": [
+					{
+						"text": "صح",
+						"correct": false
+					},
+					{
+						"text": "خطأ",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">يمكن <strong>لكل من</strong> النساء والرجال أن يكونوا قادة ممتازين. قد يبدو أن هناك عددًا أكبر من القادة الرجال لأن الطريقة التي يتم بها تكوين المجتمع تجعل من الصعب على النساء الوصول إلى مناصب قيادية.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "<p>صح أو خطأ؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f315e91e-0afb-4d22-a7b6-91fc349cd403",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p style=\";\">عليك أن تكوني منفتحةً - منفتحةً جدًا - حتى تصبحي قائدة.</p>",
+							"questionId": "04db2bd3-1aeb-4f2e-9332-f681c4b65604",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": false,
+								"answerId": "1d697813-e26e-4844-abda-767da0b2da96",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": true,
+								"answerId": "08370507-f2f4-4c2c-b8d5-bd562501242a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f315e91e-0afb-4d22-a7b6-91fc349cd403"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "5e1e70f8-2bc5-47b3-b367-b3338bf0086a",
+						"content": "صح",
+						"correct": false
+					},
+					{
+						"id": "073ff892-c7a0-43fa-ba4b-52452403af49",
+						"content": "خطأ",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">ليس من الضروري أن تكوني منفتحةً لتكوني قائدة. العديد من القادة الممتازين هادئون ومدروسون.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p style=\";\">عليك أن تكوني منفتحةً - منفتحةً جدًا - حتى تصبحي قائدة.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "71a53b1f-fa45-4da0-a635-5f0e59dab44e",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "أن تكوني قائدة يعني أن تكوني عاملاً للتغيير.",
+							"questionId": "7fa08f76-ca63-44db-8df2-1aaef5be81a0",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## خطأ",
+								"correct": false,
+								"answerId": "76bee11e-ae9d-4eaf-b42d-40b69e24e7a8",
+								"type": "text"
+							},
+							{
+								"content": "## صح",
+								"correct": true,
+								"answerId": "a1b97e68-eebe-4042-9ed4-1e3849daaa0a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "71a53b1f-fa45-4da0-a635-5f0e59dab44e"
+			},
+			"data": {
+				"answers": {
+					"correct": "## صح",
+					"incorrect": [
+						"## خطأ"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا صحيح.</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">أن تكوني قائدة يعني أن تكوني عاملاً للتغيير – شخصاً يُحدث التغيير.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "أن تكوني قائدة يعني أن تكوني عاملاً للتغيير.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a17fcff8-b068-45ef-b5fc-75c346a1df1a",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>إن التعاطف وحسن الاستماع هما صفتان مهمتان في القيادة.</p>",
+							"questionId": "b8e1687b-fe1b-43ee-90cb-2cb398796fb7",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": true,
+								"answerId": "98b5f52e-ddc1-49e0-bb08-9973a6f7a2c3",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": false,
+								"answerId": "870511e0-c1b3-4346-adf8-7b0d17056ead",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a17fcff8-b068-45ef-b5fc-75c346a1df1a"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "c872c2e8-a748-443d-88d7-2452d499ac22",
+						"content": "صح",
+						"correct": true
+					},
+					{
+						"id": "4e5de8e3-9385-4f09-822c-02d652a09bb5",
+						"content": "خطأ",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">أفضل القادة يمكنهم رؤية الأشياء من وجهة نظر الآخرين. إنهم يستمعون حقًا.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>إن التعاطف وحسن الاستماع هما صفتان مهمتان في القيادة.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "db077a9c-d39b-4839-b69f-280367eff704",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## القيادة تدور حول إخبار الناس بما يجب عليهم فعله.",
+							"questionId": "f7ae320c-7968-40ab-855f-58b2475e407c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## صح",
+								"correct": false,
+								"answerId": "ac3c2e94-0827-4fb4-b933-6c4e3f25befd",
+								"type": "text"
+							},
+							{
+								"content": "## خطأ",
+								"correct": true,
+								"answerId": "dad2fa47-4fd8-4fd4-9245-68aa4feca736",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "db077a9c-d39b-4839-b69f-280367eff704"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "## القيادة تدور حول إخبار الناس بما يجب عليهم فعله."
+				},
+				"answers": {
+					"correct": "## خطأ",
+					"incorrect": [
+						"## صح"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">القيادة لا تعني إخبار الناس بما يجب عليهم فعله. <strong>يحفز القائدة ويلهم</strong> الآخرين من خلال قدوته ومن خلال إيصال رؤيتهم، وليس من خلال إصدار الأوامر.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cfec826a-6a0c-4fe8-a5dc-87732fd511c9",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p style=\";\"><br>اختاري <strong>جميع</strong> الإجابات التي تعتقدين أنها صحيحة.</p>",
+							"content": "<p class=\"text-sm\"><br>لماذا عدد القادة الرجال أكثر من القيادات النسائية في الحياة العامة؟</p>",
+							"questionId": "6d4b8dd0-ce5a-421f-94b3-9dc22667810b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "الرجال بطبيعة الحال أفضل بكثير في التواصل من النساء.",
+								"correct": false,
+								"answerId": "8f16a70e-dec3-45a6-b668-e72a833e9fd5",
+								"type": "text"
+							},
+							{
+								"content": "غالبًا ما تتم تربية الفتيات على التفكير في أنفسهن في أدوار الرعاية أو الدعم وليس كقادة.",
+								"correct": true,
+								"answerId": "8711b670-09c1-4d59-bb19-28a370cd00d5",
+								"type": "text"
+							},
+							{
+								"content": "من الصعب على النساء أن يصبحن قادة عندما يتم إنفاق وقتهن وطاقتهن على رعاية الأطفال والعمل المنزلي.",
+								"correct": true,
+								"answerId": "d1235d42-5b23-4dd8-835b-d0bd2eebfde2",
+								"type": "text"
+							},
+							{
+								"content": "<p>المرأة لا تريد أن تكون قائدة.</p>",
+								"correct": false,
+								"answerId": "0bf932b5-456e-4bc3-96ce-3225a7c50d60",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "cfec826a-6a0c-4fe8-a5dc-87732fd511c9"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "540a8514-96ec-4b58-a73c-c381337f906e",
+						"content": "الرجال بطبيعة الحال أفضل بكثير في التواصل من النساء.",
+						"correct": false
+					},
+					{
+						"id": "a21b7b7e-c872-46f4-a836-a302dc5de60c",
+						"content": "غالبًا ما تتم تربية الفتيات على التفكير في أنفسهن في أدوار الرعاية أو الدعم وليس كقادة.",
+						"correct": true
+					},
+					{
+						"id": "19a965f3-d47d-40ab-8d25-60d117764104",
+						"content": "من الصعب على النساء أن يصبحن قادة عندما يتم إنفاق وقتهن وطاقتهن على رعاية الأطفال والعمل المنزلي.",
+						"correct": true
+					},
+					{
+						"id": "b6afd86e-f9d0-4b9a-a1d1-13d70d5520e8",
+						"content": "<p>المرأة لا تريد أن تكون قائدة.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>ببساطة، ليس صحيحًا أن الرجال أفضل بطبيعتهم من النساء في التواصل، ولا أن النساء لا يرغبن في أن يصبحن قادة. <br><br>يمكن للعديد من النساء أن يصبحن قادة ممتازات، لكن كل وقتهن وطاقتهن يصرفن على رعاية الأطفال والعمل المنزلي. ويميل الفتيات والفتيان إلى أن ينشأوا بتوقعات مختلفة حول دورهم في المجتمع، كما نرى في دورة الجنسانية.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p class=\"text-sm\"><br>لماذا عدد القادة الرجال أكثر من القيادات النسائية في الحياة العامة؟</p>",
+				"titleType": "text",
+				"subtitle": "<p style=\";\"><br>اختاري <strong>جميع</strong> الإجابات التي تعتقدين أنها صحيحة.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7e9ea4fc-9131-44cd-9714-7d30e7fa85e3",
+			"type": "title",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7e9ea4fc-9131-44cd-9714-7d30e7fa85e3"
+			},
+			"data": {
+				"buttonText": "حسنًا، لنذهب!",
+				"exitButton": false,
+				"title": "الصفات الرئيسية للقيادة",
+				"titleType": "html",
+				"subtitle": "## هل الصفات الواردة في الشرائح التالية عادة ما تكون مفيدة أم غير مفيدة في القائدة؟",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "74195acb-c3bc-44ab-acac-45738c793183",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>السيطرة والتحكم</p>",
+							"content": "مفيدة أو غير مفيدة في القائدة؟",
+							"questionId": "7f56cf61-f3fb-40a0-8bdb-65d70c6b3d38",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>مفيدة</p>",
+								"correct": false,
+								"answerId": "18ffdbe7-bc10-4d8b-8d1b-5f573e2a30ef",
+								"type": "text"
+							},
+							{
+								"content": "<p>غير مفيدة</p>",
+								"correct": true,
+								"answerId": "cbfc54b8-5e86-476b-9cca-360bcb42238c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "74195acb-c3bc-44ab-acac-45738c793183"
+			},
+			"data": {
+				"buttonText": "<p>السيطرة والتحكم</p>",
+				"categories": [
+					{
+						"text": "<p>مفيدة</p>",
+						"correct": false
+					},
+					{
+						"text": "<p>غير مفيدة</p>",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>عادةً ما يكون <strong>غير مفيد</strong> للقائدة أن تكون مسيطرةً أو متحكمةً.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "مفيدة أو غير مفيدة في القائدة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0d7002b7-160b-4f24-9b16-5fb6600d52d5",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>التعاطف والدعم</p>",
+							"content": "مفيدة أو غير مفيدة في القائدة؟",
+							"questionId": "38f27931-db8d-41bf-911a-8dc9c34a93ad",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>مفيدة</p>",
+								"correct": true,
+								"answerId": "7fbf02cb-8097-4747-8c76-eef15ad3e8b8",
+								"type": "text"
+							},
+							{
+								"content": "<p>غير مفيدة</p>",
+								"correct": false,
+								"answerId": "fad5a9a4-5311-40e4-8d0e-b207a1234398",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0d7002b7-160b-4f24-9b16-5fb6600d52d5"
+			},
+			"data": {
+				"buttonText": "<p>التعاطف والدعم</p>",
+				"categories": [
+					{
+						"text": "<p>مفيدة</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>غير مفيدة</p>",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>من المفيد عادةً أن تكون القائدة متعاطفةً وداعمةً.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "مفيدة أو غير مفيدة في القائدة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cf37e8f7-ee02-45f7-8b3d-e07e2f512df3",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "ديكتاتورية، مهيمنة",
+							"content": "مفيدة أو غير مفيدة في القائدة؟",
+							"questionId": "e1e9a42b-ecc1-4104-b65a-cfeb88493aa7",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>مفيدة</p>",
+								"correct": false,
+								"answerId": "0c241be8-9156-45a3-b6d9-21efa4e032fb",
+								"type": "text"
+							},
+							{
+								"content": "<p>غير مفيدة</p>",
+								"correct": true,
+								"answerId": "60b2094a-ab39-4edc-bfc8-8573340e6f95",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "cf37e8f7-ee02-45f7-8b3d-e07e2f512df3"
+			},
+			"data": {
+				"buttonText": "ديكتاتورية، مهيمنة",
+				"categories": [
+					{
+						"text": "<p>مفيدة</p>",
+						"correct": false
+					},
+					{
+						"text": "<p>غير مفيدة</p>",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>عادةً ما يكون <strong>غير مفيد</strong> أن تكون القائدة ديكتاتوريةً ومسيطرةً.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "مفيدة أو غير مفيدة في القائدة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c4ceacef-4b98-4859-8465-fde250aba64f",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>حاسمة ومتحمسة</p>",
+							"content": "مفيدة أو غير مفيدة في القائدة؟",
+							"questionId": "28d05ba0-5426-4396-8350-c468eedb2220",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>مفيدة </p>",
+								"correct": true,
+								"answerId": "a03c4a78-ea1b-472c-b274-e6a693a08e27",
+								"type": "text"
+							},
+							{
+								"content": "<p>غير مفيدة </p>",
+								"correct": false,
+								"answerId": "c1c7a4b8-b430-4f74-882e-2007c2bf4197",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c4ceacef-4b98-4859-8465-fde250aba64f"
+			},
+			"data": {
+				"buttonText": "<p>حاسمة ومتحمسة</p>",
+				"categories": [
+					{
+						"text": "<p>مفيدة </p>",
+						"correct": true
+					},
+					{
+						"text": "<p>غير مفيدة </p>",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>من المفيد عادةً أن تكون القائدة حاسمةً ومتحمسةً.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "مفيدة أو غير مفيدة في القائدة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1d6b94c7-f4ed-4607-9222-451c37950aa0",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1d6b94c7-f4ed-4607-9222-451c37950aa0"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "<h2>ليس من المفيد عادةً أن تكون القائدة ديكتاتوريةً أو مهيمنةً أو مسيطرةً أو آمرةً أو متسلطةً.</h2><h2>هؤلاء القادة يجعلون الناس يتصرفون بسبب الخوف ولا يحصلون على أفضل النتائج منهم.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L63_gurjgm_np4uof.jpg",
+						"caption": "<h2>في المقابل، فإن القائدة الذي تتسم بالتعاطف والحماس والإقناع والحسم والدعم من المرجح أن تلهم الناس لبذل قصارى جهدهم.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "130c074d-2095-4a50-8d80-51996a81e9b4",
+			"type": "exit",
+			"subtype": "default",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "130c074d-2095-4a50-8d80-51996a81e9b4"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي، سنلتقي ببعض النساء الملهمات اللواتي يُحدثن التغيير.</h2>",
+				"buttonText": "<p style=\";\">الخروج من الدرس</p>",
+				"title": "عمل جيد!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "مقدمة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b88"
+}

@@ -1,0 +1,937 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "931ac323-0961-4055-bd93-647edcfb78b5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "931ac323-0961-4055-bd93-647edcfb78b5"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/JOR_Fotouh_UN_Women-1000_vakaoo.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>أن تكوني قائدةً</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "561ea263-05af-4673-be2d-49a7134c48ad",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "561ea263-05af-4673-be2d-49a7134c48ad"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "<p>يجب عليّ التصرف!</p><h2>بينما كانت \"نور\" عائدة من السوق إلى منزلها في أحد الأيام، رأت شخصًا ملقى على الأرض وسط حشد من الناس حوله.</h2>"
+					},
+					{
+						"image": "fit_content_assets/LE_Mod__crowd__aeoxuu.jpg",
+						"caption": "<h2>عند اقترابها، ترى أن هذه جارتها، وهي امرأة مسنة تدعى \"فريدة\". لا يقوم أي أحد بأي فعل للمساعدة.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6bdd2cef-287d-4a88-8928-5c9206c865f4",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>برأيك، ما الذي عليها فعله؟</p>",
+							"questionId": "8efbaaaa-6371-4f6a-80f0-3295c7b12327",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## تجاوزها لأنها تحتاج إلى العودة إلى المنزل.",
+								"correct": false,
+								"answerId": "dc2cfaf7-ac07-46eb-9d4e-44a8b82fdae9",
+								"type": "text"
+							},
+							{
+								"content": "<h2>تنضم إلى الأشخاص الذين يقفون حولها.</h2>",
+								"correct": false,
+								"answerId": "7f1ca97d-b37c-4484-936e-416713a2573d",
+								"type": "text"
+							},
+							{
+								"content": "<h2>التوقف والنظر ما يمكنها فعله للمساعدة.</h2>",
+								"correct": true,
+								"answerId": "f85cb016-de2b-4c0e-aaae-3066097d2dd1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6bdd2cef-287d-4a88-8928-5c9206c865f4"
+			},
+			"data": {
+				"answers": {
+					"correct": "<h2>التوقف والنظر ما يمكنها فعله للمساعدة.</h2>",
+					"incorrect": [
+						"## تجاوزها لأنها تحتاج إلى العودة إلى المنزل.",
+						"<h2>تنضم إلى الأشخاص الذين يقفون حولها.</h2>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>قد يكون من المغري تجاوزها إذا كانت في عجلة من أمرها للعودة إلى المنزل، ولكن من الواضح أن \"فريدة\" تحتاج إلى المساعدة. الانضمام إلى الحشد لن يفعل شيئًا لمساعدة \"فريدة\". <strong>تحتاج \"نور\" إلى معرفة ما يمكنها فعله للمساعدة.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p>برأيك، ما الذي عليها فعله؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "16a2e443-9fb8-4033-9269-83d7f1fcbcb7",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>من الواضح أن لا أحد يفعل أي شيء للمساعدة. من الواضح أن \"فريدة\" أصيبت بأذى. ماذا يجب أن تفعل \"نور\"؟</p>",
+							"questionId": "b3836079-4ef7-4c64-b3a7-1d85898c86f3",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الطلب من شخص ما أن يتصل بالإسعاف على الفور.</p>",
+								"correct": true,
+								"answerId": "bcd7824c-bfdb-4822-98e4-fc06da7de248",
+								"type": "text"
+							},
+							{
+								"content": "<p>أن تسأل كل من المتفرجين على حدة عما يجب القيام به.</p>",
+								"correct": false,
+								"answerId": "ffbf6034-806f-43e7-b09b-b0647ab62ddc",
+								"type": "text"
+							},
+							{
+								"content": "<p>الطلب من جميع المتفرجين الجلوس تحت شجرة قريبة ومناقشة ما يجب عليهم فعله.</p>",
+								"correct": false,
+								"answerId": "49fd5121-d84b-4180-a2b7-0d2cabaa4bcb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "16a2e443-9fb8-4033-9269-83d7f1fcbcb7"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "251dae92-a45e-4c89-bc41-7f59a4e696f9",
+						"content": "<p>الطلب من شخص ما أن يتصل بالإسعاف على الفور.</p>",
+						"correct": true
+					},
+					{
+						"id": "23812161-9879-498f-9263-08349595315a",
+						"content": "<p>أن تسأل كل من المتفرجين على حدة عما يجب القيام به.</p>",
+						"correct": false
+					},
+					{
+						"id": "ecb73b72-069d-45f1-ae75-b6a15def63fe",
+						"content": "<p>الطلب من جميع المتفرجين الجلوس تحت شجرة قريبة ومناقشة ما يجب عليهم فعله.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لا يوجد وقت هنا للمناقشة أو تبادل الآراء. فتحتاج \"فريدة\" إلى المساعدة الطبية على الفور، لذا <strong>يجب على \"إيزابيل\" أن تطلب من أحد الأشخاص الاتصال بالإسعاف.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>من الواضح أن لا أحد يفعل أي شيء للمساعدة. من الواضح أن \"فريدة\" أصيبت بأذى. ماذا يجب أن تفعل \"نور\"؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "2848fb10-833f-40c1-9d48-a3364016c11a",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## أثناء انتظار المساعدة الطبية، ماذا يجب على إيزابيل أن تفعل؟",
+							"questionId": "de285c05-55b0-4e60-880f-c958649f06e8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الذهاب إلى المنزل وطهي العشاء.</p>",
+								"correct": false,
+								"answerId": "dfa0e9dd-9b48-43dc-be2a-97f615e3f104",
+								"type": "text"
+							},
+							{
+								"content": "<p>إخبار \"كونستانس\" أنها يجب أن تنهض وتعود إلى المنزل.</p>",
+								"correct": false,
+								"answerId": "03681c7f-5e73-4973-b303-5e3a4e05b19d",
+								"type": "text"
+							},
+							{
+								"content": "<p>الطلب من أحد المتفرجين إحضار كوب من الماء أثناء بقائها مع \"كونستانس\".</p>",
+								"correct": true,
+								"answerId": "c957d49e-a2e8-4acd-870d-c394cc8ea13e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2848fb10-833f-40c1-9d48-a3364016c11a"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "## أثناء انتظار المساعدة الطبية، ماذا يجب على إيزابيل أن تفعل؟"
+				},
+				"answers": {
+					"correct": "<p>الطلب من أحد المتفرجين إحضار كوب من الماء أثناء بقائها مع \"كونستانس\".</p>",
+					"incorrect": [
+						"<p>الذهاب إلى المنزل وطهي العشاء.</p>",
+						"<p>إخبار \"كونستانس\" أنها يجب أن تنهض وتعود إلى المنزل.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لن ترغب \"نور\"في ترك \"فريدة\" بمفردها و\"فريدة\" ليست في حالة مناسبة للنهوض والعودة إلى المنزل. ينبغي على \"نور\" <strong>أن تطلب من أحد الأشخاص إحضار الماء، والبقاء معها، إن أمكن، حتى وصول المساعدة الطبية.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e896e675-477d-496d-aee7-47312be43fa2",
+			"type": "carousel",
+			"subtype": "true-or-false",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Carousel",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>ما هو نوع القيادة التي تعتقدين أن هذا السيناريو يتطلبها؟</p>",
+							"questionId": "fca14ea9-51c1-4c4a-a247-8e4cdd40f517",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>آمرة</p>",
+								"correct": true,
+								"answerId": "372188b5-6099-41c7-95cd-59571798000a",
+								"type": "text"
+							},
+							{
+								"content": "<p>ديمقراطية</p>",
+								"correct": false,
+								"answerId": "73d92eb6-6f2a-4766-b217-25110445d9ad",
+								"type": "text"
+							},
+							{
+								"content": "<p>الابتكار</p>",
+								"correct": false,
+								"answerId": "3450cbad-3ea5-4837-8e73-784e661a6e51",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e896e675-477d-496d-aee7-47312be43fa2"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": "5695b1b9-2cc8-5679-6a72-80df2fec308c",
+						"content": "<p>آمرة</p>",
+						"correct": true
+					},
+					{
+						"id": "24b4bb05-0b70-4c86-07cf-15fc5d1e6b59",
+						"content": "<p>ديمقراطية</p>",
+						"correct": false
+					},
+					{
+						"id": "5721f457-82dc-d17e-b7f8-92ef25d3288a",
+						"content": "<p>الابتكار</p>",
+						"correct": false
+					}
+				],
+				"randomize": true,
+				"carousel": null,
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>سيعمل أسلوب <strong>الأمر </strong>أكثر في هذا السيناريو. فتعرف \"نور\" أنها بحاجة إلى التصرف وما يجب القيام به. لذا فهي تصدر الأوامر. لا يزال من الممكن القيام بذلك بطريقة هادئة ومحترمة!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحب لتحديد إجابة",
+				"title": "<p>ما هو نوع القيادة التي تعتقدين أن هذا السيناريو يتطلبها؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d2bebe50-4eaa-4bb2-8e1c-520ee1e20d02",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d2bebe50-4eaa-4bb2-8e1c-520ee1e20d02"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/LE_Mod1_village__imlpax.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "# أستطيع التنظيم!\n ## توجد قطعة أرض صغيرة على أطراف القرية.",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>وافق المسنون على السماح لمجموعة نسائية محلية بأن تفعل شيئاً حيال ذلك. فتتفق معظم النساء مع فكرة \"نور\" بأن تكون مساحة لعب للأطفال. ولكن بعض النساء لا يوافقن على هذه الفكرة.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5290959f-87b7-406a-b6c3-d8bcdbf74e07",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>ماذا يجب أن تفعل \"نور\"؟</p>",
+							"questionId": "d5d46c8a-4110-4017-bf00-5d64ab3c114a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "استبعاد النساء المعارضات من الانخراط بأي شكل من الأشكال في المشروع.",
+								"correct": false,
+								"answerId": "db84d0fe-07df-4133-b385-0bc7f38727c1",
+								"type": "text"
+							},
+							{
+								"content": "<p>التخلي عن رؤيتها لأن الجميع لا يتفقون معها.</p>",
+								"correct": false,
+								"answerId": "f04ec398-791a-4ce4-add2-5d72c0ebef1b",
+								"type": "text"
+							},
+							{
+								"content": "<p>تتحدث إلى النساء المعارضات وتحاول فهم أسبابهن.</p>",
+								"correct": true,
+								"answerId": "e5cef02c-ff3b-4411-a860-96ac8acc3e15",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "5290959f-87b7-406a-b6c3-d8bcdbf74e07"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "fdd9f253-3826-448c-ac62-c481c8b0cb7e",
+						"content": "استبعاد النساء المعارضات من الانخراط بأي شكل من الأشكال في المشروع.",
+						"correct": false
+					},
+					{
+						"id": "0d4529ae-5504-46ad-a475-751413f8c247",
+						"content": "<p>التخلي عن رؤيتها لأن الجميع لا يتفقون معها.</p>",
+						"correct": false
+					},
+					{
+						"id": "915792dd-818b-46d9-924b-812a5de301d0",
+						"content": "<p>تتحدث إلى النساء المعارضات وتحاول فهم أسبابهن.</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>قد يبدو استبعاد النساء ببساطة هو الخيار الأسهل، لكن قد يكون لديهن الكثير ليساهمن به. <br><br>وقد تكون لديهم أيضًا أسباب وجيهة للاعتراض، وهو ما يجب على \"نور\" أن تفهمه. ومن المؤكد أنها لا ينبغي لها أن تتخلى عن الفكرة برمتها لمجرد أن بعض الناس يختلفون معها.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>ماذا يجب أن تفعل \"نور\"؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "57998aa1-542b-4a15-9ee8-70378dbcb3f1",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>ماذا يجب أن تقول \"نور\" للنساء المعارضات؟</h2>",
+							"questionId": "d63b7dfb-bfff-435b-8012-66e7d971c5bb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>أنا مستاءة جدًا لأنه لم تعجبك فكرتي. لا أفهم ما العيب في فكرتي؟</p>",
+								"correct": false,
+								"answerId": "765086ac-765d-4848-a56d-14b8c551f997",
+								"type": "text"
+							},
+							{
+								"content": "<p>ربما أنت على حق. أعتقد أنها فكرة شنيعة أيضًا.</p>",
+								"correct": false,
+								"answerId": "b605fc9c-c810-4b76-93c9-22cd2bccffd2",
+								"type": "text"
+							},
+							{
+								"content": "<p>أنا مهتمة بسماع رأيك. من فضلك عبّري لي ما هو رأيك.</p>",
+								"correct": true,
+								"answerId": "05b9e7a5-3e87-4145-8c1b-ef3843cfbb69",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "57998aa1-542b-4a15-9ee8-70378dbcb3f1"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "<h2>ماذا يجب أن تقول \"نور\" للنساء المعارضات؟</h2>"
+				},
+				"answers": {
+					"correct": "<p>أنا مهتمة بسماع رأيك. من فضلك عبّري لي ما هو رأيك.</p>",
+					"incorrect": [
+						"<p>أنا مستاءة جدًا لأنه لم تعجبك فكرتي. لا أفهم ما العيب في فكرتي؟</p>",
+						"<p>ربما أنت على حق. أعتقد أنها فكرة شنيعة أيضًا.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لا ينبغي لها أن تجعلهن يشعرن بالسوء بالقول إنهن أزعجوها. ولكن لا ينبغي لها أن تتفق معهن على الفور. فيجب عليها ببساطة أن تسأل عن رأيهن.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "60e542c1-47a1-475b-aa32-95fd18eec330",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p><br>كيف ينبغي لـ\"نور\" أن تتحدث لتكسب تأييد النساء المعارضات؟</p>",
+							"questionId": "fbf507ae-d92a-4ab2-aca6-d2e3491e1ff3",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>بتعاطف، بوضع نفسها في مكانهن</p>",
+								"correct": true,
+								"answerId": "9fa6d75a-9298-41a9-94d0-c140a949f06e",
+								"type": "text"
+							},
+							{
+								"content": "<p>مع حس الفكاهة</p>",
+								"correct": true,
+								"answerId": "aaff406f-ed20-4136-8339-7e638ba4d1be",
+								"type": "text"
+							},
+							{
+								"content": "<p>بعجرفة</p>",
+								"correct": false,
+								"answerId": "c9b2ff0c-e55c-4b18-91d4-8f8bdd676f67",
+								"type": "text"
+							},
+							{
+								"content": "بثقة بالنفس",
+								"correct": true,
+								"answerId": "f36dca33-e05a-4f2d-a443-5ea4e9373836",
+								"type": "text"
+							},
+							{
+								"content": "بخضوع",
+								"correct": false,
+								"answerId": "b545fd42-62d8-400d-9c54-47644cfbd4af",
+								"type": "text"
+							},
+							{
+								"content": "<p>بشكل إيجابي</p>",
+								"correct": true,
+								"answerId": "5f0ade68-83b3-4c96-952a-61b83b3fc76c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "60e542c1-47a1-475b-aa32-95fd18eec330"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 6,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "1f4a4916-9a4c-45b4-b669-aae01e30bae3",
+						"content": "<p>بتعاطف، بوضع نفسها في مكانهن</p>",
+						"correct": true
+					},
+					{
+						"id": "b04ec9a1-3dac-4e62-8920-febbc07bf8b2",
+						"content": "<p>مع حس الفكاهة</p>",
+						"correct": true
+					},
+					{
+						"id": "61d8b9e7-684e-4a0e-ad1f-49be351e0f0b",
+						"content": "<p>بعجرفة</p>",
+						"correct": false
+					},
+					{
+						"id": "68a6fab7-ba77-4cce-bd0c-d659f177c901",
+						"content": "بثقة بالنفس",
+						"correct": true
+					},
+					{
+						"id": "59557e9b-5758-4ca7-bdb4-06c64d6be3fd",
+						"content": "بخضوع",
+						"correct": false
+					},
+					{
+						"id": "1782110a-ccbf-4eb7-8a50-0af717d8891f",
+						"content": "<p>بشكل إيجابي</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إن التحدث بعجرفة، كما لو كانت لديها كل الإجابات، لن يكسبها. ولكن ليس من خلال الخضوع والموافقة على كل ما يقولونه. يجب أن تتحدث بثقة وإيجابية عن فكرتها، مع التعاطف أيضًا. عادةً ما يساعد إظهار حس الفكاهة أيضًا!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p><br>كيف ينبغي لـ\"نور\" أن تتحدث لتكسب تأييد النساء المعارضات؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1c6240ec-a3c1-490a-9846-571441b88143",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>ما هو نوع القيادة التي تعتقدين أنها لن تنجح في هذا السيناريو؟</p>",
+							"questionId": "241be9af-8c20-418b-a577-ad47b8f3ecad",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2>البصيرة</h2>",
+								"correct": false,
+								"answerId": "45cfcf99-9912-43ee-ab67-576fd44ac755",
+								"type": "text"
+							},
+							{
+								"content": "<p>الديمقراطية</p>",
+								"correct": false,
+								"answerId": "a05c2b90-3861-4ec3-b64e-748ce52d5e8a",
+								"type": "text"
+							},
+							{
+								"content": "## الأمر",
+								"correct": true,
+								"answerId": "5f423aac-f1a4-4ca6-a7be-afc2553add1c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1c6240ec-a3c1-490a-9846-571441b88143"
+			},
+			"data": {
+				"answers": {
+					"correct": "## الأمر",
+					"incorrect": [
+						"<h2>البصيرة</h2>",
+						"<p>الديمقراطية</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "من غير المرجح أن ينجح الأسلوب الديكتاتوري المسيطر هنا. تحتاج إيزابيل إلى إيصال رؤيتها - أسلوب رؤيوي - مع أن تكوني شاملة قدر الإمكان - أسلوب ديمقراطي.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p>ما هو نوع القيادة التي تعتقدين أنها لن تنجح في هذا السيناريو؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "64b13c00-584c-4352-83b8-614a1b674656",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "64b13c00-584c-4352-83b8-614a1b674656"
+			},
+			"data": {
+				"content": "<h2>في الدرس الأخير من هذه الوحدة، سنلقي نظرة على عوامل التغيير في فرصة ثانية للتعليم.</h2>",
+				"buttonText": "<p style=\";\">الخروج من الدرس</p>",
+				"title": "عمل عظيم!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "أن تكوني قائدةً",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b8b"
+}

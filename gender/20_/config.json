@@ -1,0 +1,612 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "bca7b534-a394-4d99-8c9a-1eb480cbfcd6",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bca7b534-a394-4d99-8c9a-1eb480cbfcd6"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Joe_Saade_4_-1000_rawixe.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1 style=\";\"><strong>تجارب توظيف المرأة</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b0a755fc-92f7-4fbe-ba91-ed61a8b5d69a",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b0a755fc-92f7-4fbe-ba91-ed61a8b5d69a"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/IND_Sarita_Mehra_and_SCE_Staff_UN_Women-Priya_Naresh_and_Aniket_Kolkar-600_g0et87.jpg",
+						"caption": "<h2 style=\";\">عندما تتاح للمرأة الفرصة لدخول المجال العام والمشاركة في الأنشطة التي تدر عليها دخلاً، فإن حياتها وحياة أفراد الأسرة تميل إلى التحسن بشكل كبير.</h2>"
+					},
+					{
+						"image": "fit_content_assets/gender-Oasis_hplnhq.jpg",
+						"caption": "## دعونا نستمع إلى نساء من مختلف البلدان يتحدثن عن كيفية تحسن حياتهن بعد أن بدأن العمل."
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "684425d8-3596-43ea-b9b2-3ce01dc8b4c6",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "684425d8-3596-43ea-b9b2-3ce01dc8b4c6"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod3_VID06_AR_compressed_t1yhba.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 89.022676,
+				"doneText": "متابعة",
+				"title": "مجموعة من النساء يتحدثن",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0a364d61-6e13-44ae-b05e-440335a01b2a",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0a364d61-6e13-44ae-b05e-440335a01b2a"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h3 style=\";\"><strong>المرأة الأولى:</strong> الحمدالله بعدين تطورت أمور المخيم يعني وعشنا حياتنا. صرت اشتغل وصار تطورات. يعني اشتغل وأربّي اشتغل وأربّي، يعني كل شيء. إلى هذه اللحظة كبروا وصاروا شباب وصاروا واعيين على نفسهم. درتهم، علّمتهم، وصار كل شي. وإلى هذه اللحظة اشتغلت وأمنت لهم شغل، والحمدالله لسّا أشتغل بالواحة.<br><br><strong>المرأة الثانية:</strong> حققت ذاتي. وضعت إثبات بالحياة إنّي أنا موجودة. يعني حسنت معيشتي ومعيشة ابنتي. اشتغلت واجتهدت وصرت ربّت نفسي. يعني صرت جيب لبيتي اللي بدي اياه. صرت جيب لبيتي يعني، حسنت من وضعي كثير.<br><br><strong>المرأة الثالثة:</strong> يعني طبعًا أنا قبل ما اشتغل كان عندي كثير وقت فراغ، ملل. </h3><h3 style=\";\">يعني كل يوم نفس الروتين، ما في شي مختلف ما حسّيت إنّي عم بصنع شي لبيتي ولمجتمعي بالمكان اللي أنا عايشة في. </h3><h3 style=\";\">لمّا اشتغلت تغيرت كل حياتي طبعًا. </h3><h3 style=\";\">يعني إنه في روتين معيّن: أصحى بكّير وبطلع على شغلي الحمدالله بطلع على شعلي مرتاحة. </h3><h3 style=\";\">كوني أنا حاهدت لوصلت إلى هذا الشغل، مش بسهولة أنا اشتغلت. </h3><h3 style=\";\">عانيت لوصلت لهذا الشغل. </h3><h3 style=\";\">الحمدالله مشي الحال وتوظفت وأشتغل وبحب شغلي وصار عندي قدرة فكرية أكثر، بقدر أنظّم بين بيتي وبين شغلي وبين عملي.</h3>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0784ea85-8d33-4177-a42a-967fb1a44079",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p style=\";\">قالت جميع النساء في الفيديو إن الخروج إلى العمل أدى إلى تحسين الأمور بالنسبة لهن ولعائلاتهن.</p>",
+							"content": "<p>هل الجملة التالية صحيحة ام خاطئة؟</p>",
+							"questionId": "afe307ca-466a-4077-9828-8d7123c1e62c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": true,
+								"answerId": "50c0c6e1-f909-407c-a334-f41be13d0175",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": false,
+								"answerId": "673a4db0-d2b1-4f99-86ef-d0d98a4007a6",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0784ea85-8d33-4177-a42a-967fb1a44079"
+			},
+			"data": {
+				"buttonText": "<p style=\";\">قالت جميع النساء في الفيديو إن الخروج إلى العمل أدى إلى تحسين الأمور بالنسبة لهن ولعائلاتهن.</p>",
+				"categories": [
+					{
+						"text": "صح",
+						"correct": true
+					},
+					{
+						"text": "خطأ",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">تحدثت جميع النساء في الفيديو عن كيفية تحسن حياتهن بعد أن بدأن العمل.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "<p>هل الجملة التالية صحيحة ام خاطئة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "2d21876c-86ec-40a0-ba50-fd225e8b17d9",
+			"type": "video",
+			"subtype": "default",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2d21876c-86ec-40a0-ba50-fd225e8b17d9"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod3_VID07_AR_compressed_zuts1b.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 55.636009,
+				"doneText": "متابعة",
+				"title": "امرأة في بورما",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "df0a26af-e336-4719-9ca1-bd093bb8fac3",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "df0a26af-e336-4719-9ca1-bd093bb8fac3"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">[سيدة 1] عزيزتي، أخبريني كيف تحسنت حياتك كامرأة بعد قدومك إلى هنا.\n\n[سيدة 2] بعد قدومي من بورما، كنت ألزم المنزل. فلم أكن أعرف أي شيء أو أي أحد. وبقدومي إلى بنغلاديش، أستطيع العمل كمتطوعة الآن. لم نتمكن من جني المال عندما كنا في ميانمار. لدي دخل بسيط الآن، وأستطيع شراء الأشياء. لم يعرفني الناس قبل ذلك، ولكن الآن بفضل عملي كمتطوعة، أصبحت مألوفة لديهم. قبل ذلك، عندما كنت أخرج للتنزه، كان الناس يقولون: \"لا أحد يعرف إلى أين تذهب.\" لكنهم الآن يقولون: \"إنها تذهب إلى العمل، لا داعي لقول أي شيء.\" إذا فكرت في زيارة شخص آخر في منزله، كانوا ينظرون لي بعدم احترام، ولكن الآن، أينما ذهبت، يقولون: \"إنها تعمل في منظمة غير حكومية. فإنها هنا لتقوم بأمور جيدة.\"</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod3_VID07_AR_s1qsk0.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1393f4ea-c828-415b-b6fd-953cfdf96cd2",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p style=\";\">بالنسبة للمرأة التي تظهر في الفيديو، ما هي الطريقة التي تغيرت بها حياتها نحو الأفضل عندما ذهبت إلى العمل؟</p>",
+							"questionId": "3b349456-c03b-45f8-98cd-6de53bb00b14",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## أموال أقل تنفقها على أسرتها.",
+								"correct": false,
+								"answerId": "c545bf4c-812c-44c4-9616-fd64d5115224",
+								"type": "text"
+							},
+							{
+								"content": "## قضت المزيد من الوقت معزولة في منزلها.",
+								"correct": false,
+								"answerId": "6d498419-e8bd-4cfc-8f89-a887060db154",
+								"type": "text"
+							},
+							{
+								"content": "## زيادة الاحترام والتقدير.",
+								"correct": true,
+								"answerId": "04bdcf74-61c5-4b36-88a5-29d172e4d608",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1393f4ea-c828-415b-b6fd-953cfdf96cd2"
+			},
+			"data": {
+				"answers": {
+					"correct": "## زيادة الاحترام والتقدير.",
+					"incorrect": [
+						"## أموال أقل تنفقها على أسرتها.",
+						"## قضت المزيد من الوقت معزولة في منزلها."
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">وجدت أن الناس يعاملونها باحترام وتقدير أكبر.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "<p style=\";\">بالنسبة للمرأة التي تظهر في الفيديو، ما هي الطريقة التي تغيرت بها حياتها نحو الأفضل عندما ذهبت إلى العمل؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "2ad9ca5a-2d65-4c1a-9666-828defa3f415",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p style=\";\">هل تصبح حياة النساء عمومًا أسوأ أم أفضل عندما يدخلن المجال العام ويعملن؟</p>",
+							"content": "<p style=\";\">أسوأ أم أفضل؟</p>",
+							"questionId": "62daf98a-382a-4f5d-8fa1-c071b5fd59f8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p style=\";\">أسوأ</p>",
+								"correct": false,
+								"answerId": "defeb88c-27d1-4bc0-b368-852ceef28842",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">أفضل</p>",
+								"correct": true,
+								"answerId": "1738fa0c-e285-4d46-a3dd-b0941cb3e308",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2ad9ca5a-2d65-4c1a-9666-828defa3f415"
+			},
+			"data": {
+				"buttonText": "<p style=\";\">هل تصبح حياة النساء عمومًا أسوأ أم أفضل عندما يدخلن المجال العام ويعملن؟</p>",
+				"categories": [
+					{
+						"text": "<p style=\";\">أسوأ</p>",
+						"correct": false
+					},
+					{
+						"text": "<p style=\";\">أفضل</p>",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، ليس تماما...</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">تميل حياة النساء عمومًا إلى التحسن، لأسباب عديدة، عندما يدخلن المجال العام للعمل.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "<p style=\";\">أسوأ أم أفضل؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c9584d35-e3d9-4ad2-adad-a9f33b9cea02",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c9584d35-e3d9-4ad2-adad-a9f33b9cea02"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"## يمكن أن يساعد العمل وجلب الدخل إلى المنزل النساء على التوصل إلى اتفاقيات أفضل مع شركاء حياتهن.",
+					"<h2>يمكن للمرأة أن تصبح أكثر وعيتاً بمساهمتها المباشرة في أسرتها ومجتمعها.</h2>",
+					"## العمل يمنح المرأة فرصة لإثبات نفسها والسيطرة على حياتها.",
+					"## العمل يساعد المرأة على اكتساب المزيد من الاحترام من الأشخاص المحيطين بها."
+				],
+				"title": "<p style=\";\">فيما يلي ملخص للطرق التي تتحسن بها حياة المرأة عند دخولها المجال العام وعملها:</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "addb65b6-4277-40fd-ad3e-0bb0dceee5f2",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "addb65b6-4277-40fd-ad3e-0bb0dceee5f2"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 class=\"text-lg\"><strong>الوحدة 3</strong></h2><h2 class=\"text-lg\">جميع الأعمال الفنية: هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي وسينتيا داود \n</h2><h2 class=\"text-lg\"><strong>الدرس 1</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>الدرس 2</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/أرييل سيلفا</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>الدرس 3</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/براشانث فيشواناثان</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور</h2><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>الدرس 4</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/جو سعادة هيئة الأمم المتحدة للمرأة/بريا ناريش وأنيكيت كولاركار</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>اختبار</strong> هيئة الأمم المتحدة للمرأة / منظمة المرأة العربية، صهيب خميسة</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<br>\nاعتمادات الصورة: الوحدة 3\n<br>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c508c29e-72b6-4947-9f49-501e7f7e46a4",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "c508c29e-72b6-4947-9f49-501e7f7e46a4"
+			},
+			"data": {
+				"content": "<h2 style=\";\">سنعود إلى قصة \"أسما\" بعد ذلك.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "لقد أكملت هذه الوحدة!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "تجارب توظيف المرأة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61220824dadf227d061de"
+}

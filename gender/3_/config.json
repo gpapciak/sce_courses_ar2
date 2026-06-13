@@ -1,0 +1,692 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "8cad07b7-06a1-44e8-977f-4297b1d489bc",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8cad07b7-06a1-44e8-977f-4297b1d489bc"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Community_UN_Women_Ruhani_Kaur_4_-1000_gsmql1.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>هل مكان المرأة خارج المنزل؟</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "afeb944b-979a-4918-8b2f-31823ce48118",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "afeb944b-979a-4918-8b2f-31823ce48118"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#19486A",
+						"caption": "<h2 style=\";\">تؤثر الأدوار والتنميط الجنساني أيضًا على المكان الذي يشعر فيه كل من النساء والرجال بأنهم \"ينتمون\" إليه.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Transparent Light Text"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a506a5bf-2557-43c2-a4f2-5fc16d2583d0",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a506a5bf-2557-43c2-a4f2-5fc16d2583d0"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod1_ART07_ogkl4g.jpg",
+				"prompt": "استكشفي كل منطقة من الصورة",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2>كمقدمات للرعاية، يُنظر إلى النساء تقليديًا على أنهن ينتمين إلى \"المجال الخاص\": المنزل ورعاية الأسرة وتحمل مسؤولية المهام المنزلية.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9999999999999998,
+							"xMax": 0.48433011922200514,
+							"yMin": -9.689219124001367e-17,
+							"xMin": 0.0064000244140625
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>في المقابل، يُنظر إلى الرجال على أنهم ينتمون إلى \"المجال العام\": خارج المنزل، والذهاب إلى العمل، والتواصل الاجتماعي، والمشاركة في الحياة العامة، وتحمل مسؤولية كسب الدخل.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9999999999999998,
+							"xMax": 1,
+							"yMin": -9.689219124001367e-17,
+							"xMin": 0.5171672956000435
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a30cd9c7-f871-456b-8d5a-61bea95a919f",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a30cd9c7-f871-456b-8d5a-61bea95a919f"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/SEC_Course_for_Facilitators_L3.1_hlxu02.jpg",
+						"caption": "<h2>خذي لحظة للتفكير في مجتمعك.</h2><h2><strong>هل تعتقدين أن المرأة تشعر بالراحة والأمان في المساحتين الخاصة والعامة؟</strong></h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "14d827f4-4e41-473c-8fc1-f5ee9c7ad32d",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "14d827f4-4e41-473c-8fc1-f5ee9c7ad32d"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Heydiz_Col_bbjemo.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>استمعي الآن إلى \"هيديز\" من كولومبيا تتحدث عن طفولتها.</h2><h2><strong>ما هو تأثير انغلاقها على المجال الخاص على والدتها؟</strong></h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d6c37fae-f9fd-48f6-a82c-607d4d89a3a2",
+			"type": "video",
+			"subtype": "default",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d6c37fae-f9fd-48f6-a82c-607d4d89a3a2"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod1_VID03_AR_compressed_fhyequ.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 37.972018,
+				"doneText": "متابعة",
+				"title": "هايدز",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "145a1026-4f22-4e0c-9c65-fc97c7e143f3",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "145a1026-4f22-4e0c-9c65-fc97c7e143f3"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">لقد نشأت في الريف في بيئة يسودها التوتر سواء في المنزل وفي الشوارع. لقد نشأت في منزل وفرت فيه أمي تعليمًا اتسم بالتحيز الشديد بسبب \"الذكورية\" [التحيز الجنسي]، ومنه اضطرارنا إلى البقاء في المنزل والاعتناء بالأطفال. منزل لم تملك فيه والدتي حق اتخاذ القرار بشأن جسدها، أو عدد الأطفال الذي تريده. واليوم، بلغ عددنا ستة عشر، ولم ترغب أمي في إنجاب أيًا منا. لكن هكذا عرفنا أبي؛ شخص مهيب وعنيف.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod1_VID03_AR_s4vov6.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a4a143e0-e009-4a85-a025-b3970e39307e",
+			"type": "drag-to-match",
+			"subtype": "classify-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p style=\";\">قومي بمطابقة كل صورة نمطية مع الوصف الخاص بها</p>",
+							"content": "fit_content_assets/GE_Mod1_ART07B_kuoce6.jpg",
+							"questionId": "5c4304bd-7548-43f8-b693-b80fb8c91625",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "المنزل ورعاية الأسرة وتحمل مسؤولية المهام المنزلية.",
+								"correct": false,
+								"answerId": "87eeeb13-2043-4c98-b1cb-cb8bd10dd219",
+								"type": "text"
+							},
+							{
+								"content": "خارج المنزل، الذهاب إلى العمل، والتواصل الاجتماعي، والمشاركة في الحياة العامة، وتحمل مسؤولية كسب الدخل.",
+								"correct": true,
+								"answerId": "21ea5f7b-14e9-411b-84eb-852593782412",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p style=\";\">قومي بمطابقة كل صورة نمطية مع الوصف الخاص بها</p>",
+							"content": "fit_content_assets/GE_Mod1_ART07a_ikmrmv.jpg",
+							"questionId": "692d9379-07da-4a2c-bbe1-051a0d10ee97",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "خارج المنزل، الذهاب إلى العمل، والتواصل الاجتماعي، والمشاركة في الحياة العامة، وتحمل مسؤولية كسب الدخل.",
+								"correct": false,
+								"answerId": "ea65f115-08cb-42c8-b829-683ce752baa6",
+								"type": "text"
+							},
+							{
+								"content": "المنزل ورعاية الأسرة وتحمل مسؤولية المهام المنزلية.",
+								"correct": true,
+								"answerId": "8b140b0b-1e4c-4f71-a889-822ba4e59e97",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a4a143e0-e009-4a85-a025-b3970e39307e"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "خارج المنزل، الذهاب إلى العمل، والتواصل الاجتماعي، والمشاركة في الحياة العامة، وتحمل مسؤولية كسب الدخل.",
+						"nameType": "text",
+						"image": "fit_content_assets/GE_Mod1_ART07B_kuoce6.jpg",
+						"imageType": "image"
+					},
+					{
+						"name": "المنزل ورعاية الأسرة وتحمل مسؤولية المهام المنزلية.",
+						"nameType": "text",
+						"image": "fit_content_assets/GE_Mod1_ART07a_ikmrmv.jpg",
+						"imageType": "image"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>المجال الخاص</strong> → المنزل، ورعاية الأسرة وتحمل مسؤولية المهام المنزلية.</p><p><strong>المجال  العام</strong> → خارج المنزل، والذهاب إلى العمل، والتواصل الاجتماعي، والمشاركة في الحياة العامة، وتحمل مسؤولية كسب الدخل.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي الصور إلى أوصافها",
+				"title": "<p style=\";\">قومي بمطابقة كل صورة نمطية مع الوصف الخاص بها</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d3f4e18c-ef49-4724-abb1-7c7c422cc917",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d3f4e18c-ef49-4724-abb1-7c7c422cc917"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "متابعة",
+				"title": "<h2 style=\";\"><strong>ملاحظة مهمة!</strong></h2><h2 style=\";\">بغض النظر عن مدى انتشار هذه المعتقدات، فليس صحيحًا أن مكان المرأة هو في المجال الخاص ومكان الرجل في المجال العام.</h2><h2 style=\";\"><strong>مكان المرأة هو أينما تريد أن تكون.</strong></h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "402d42bd-bebe-4d6b-aa5c-ef1fe7c67efd",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "402d42bd-bebe-4d6b-aa5c-ef1fe7c67efd"
+			},
+			"data": {
+				"before": {
+					"label": "<h2 style=\";\">إن التغييرات في معايير الجنسانية وأدوارها تعني أنه يمكن أن يصبح مقبولاً اجتماعياً أن تكون المرأة في الخارج في المساحة العامة، ولا تقتصر على المنزل.</h2>",
+					"content": "fit_content_assets/buthaina_scrf7p.png",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2 style=\";\">استمعي إلى تجربة بثينة، اللاجئة السورية في الأردن.</h2><h2 style=\";\"><strong>هل تعتقدين أنه يجب على المرأة البقاء في المنزل بالطريقة التقليدية؟</strong></h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "بثينة",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "fae35ddf-8283-49f1-91b6-9feb44177786",
+			"type": "video",
+			"subtype": "default",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "fae35ddf-8283-49f1-91b6-9feb44177786"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod1_VID04_AR_compressed_vu4foo.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 127.721361,
+				"doneText": "متابعة",
+				"title": "بثينة",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6d98898e-3308-40fe-90ab-732319ae68bd",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6d98898e-3308-40fe-90ab-732319ae68bd"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">عندما جئت إلى الأردن، كان لدي طفلان. ولكن عائلتي الآن أصبحت أكبر. الحياة أكثر صعوبة والتعاون مطلوب. لم تكن النساء السوريات معتادات على الخروج من المنزل، لأنهن اعتبرن ذلك أمراً مخجلاً. لكن الأمر أصبح طبيعياً الآن، ولأن الأسرة بدأت تكبر، أصبحت الحياة تتطلب خروج المرأة، لأنه في ظل هذه الظروف لا يستطيع الرجل أن يتحمل كافة احتياجات الأسرة بمفرده.</h2><h2>كل يوم جمعة خلال عطلة نهاية الأسبوع، نذهب جميعًا إلى التلة بالقرب من المبنى الذي نسكن فيه، ونجلس على بطانية ونتناول الإفطار معًا. صحيح أن عائلتي لا تزال في سوريا، لكن جيراني يساعدونني في التعويض عن ذلك. إنهم ثمينون جداً بالنسبة لي وهم أردنيون.</h2><h2>النساء اللاتي يبقين في المنزل لن يتعلمن عن الحياة إلا إذا خرجن من المنزل، سيكتشفن حياة جديدة. أوصي بتنظيم دورات للنساء في كل مركز. تساعد هذه الدورات النساء على إقامة علاقات جديدة لتمكينهن وزيادة المعرفة.</h2><h2>أعتقد أن كل امرأة يجب أن تكون فاعلة في المجتمع. فمثلاً إذا وجدتي المرأة عملاً مناسباً فعليها أن تقبله، لأنها إذا خافت لن تخرج أبداً. وأشجع كل امرأة على القيام بدور فعال في المجتمع. وكما يقول المثل: \"المرأة نصف المجتمع،\" فعليها أن تخرج.</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "70178cbf-8403-45d6-b2ce-a62647d4907a",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>صح أو خطأ؟ المرأة تنتمي إلى المجال الخاص والرجل ينتمي إلى المجال  العام.</p>",
+							"questionId": "ca9d6cf2-3efe-4129-aa59-ad0b711c9749",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": false,
+								"answerId": "9e2e4c4f-3735-4a35-8c77-139b461621a3",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": true,
+								"answerId": "2d11fc16-3500-4a87-96d6-dd7190623931",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "70178cbf-8403-45d6-b2ce-a62647d4907a"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "14aedfa0-b078-4dab-9480-aee3b2855fe9",
+						"content": "صح",
+						"correct": false
+					},
+					{
+						"id": "6d4099ca-61dc-4543-9641-c359b6dd3257",
+						"content": "خطأ",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">هذه صورة نمطية ضارة. تشارك المرأة بنجاح في الحياة العامة، كما يقوم الرجل بالأعمال المنزلية بنجاح في المنزل. النساء والرجال ينتمون إلى كلا المجالين!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>صح أو خطأ؟ المرأة تنتمي إلى المجال الخاص والرجل ينتمي إلى المجال  العام.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "76f619d0-a012-406a-81f5-c3f0c05d5631",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "76f619d0-a012-406a-81f5-c3f0c05d5631"
+			},
+			"data": {
+				"content": "<h2 style=\";\">في الدرس التالي، سنفكر في الرسائل المتعلقة بالجنسانية التي نرسلها إلى الأطفال.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل عظيم!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "هل مكان المرأة خارج المنزل؟",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61220824dadf227d061cd"
+}

@@ -1,0 +1,705 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "79bea163-451d-4e94-9e51-0cf068d67506",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "79bea163-451d-4e94-9e51-0cf068d67506"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Girls_Sports_UN_Women_Ruhani_Kaur_4_-1000_r4kuti.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>الأدوار والصور النمطية</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d5f4391b-0e6d-4cd0-b80b-4c1937dda815",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d5f4391b-0e6d-4cd0-b80b-4c1937dda815"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "متابعة",
+				"title": "<h1>تحكم معايير الجنسانية في الكثير من الأحيان الأدوار التي يلعبها الرجال والنساء في أسرهم ومجتمعهم.</h1>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "56a976e3-550e-483e-9445-58e90617210e",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "56a976e3-550e-483e-9445-58e90617210e"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod1_ART05_GENDER_ROLES_Ar_pq6q2p.jpg",
+				"prompt": "<p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">استكشفي كل منطقة من الصورة،</p><p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">بدءا من أعلى اليمين</p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2>الأدوار الجنسانية هي الأدوار التي من المفترض أن نلعبها اعتمادًا على الجنس.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.4286602783203125,
+							"xMax": 0.6108193565538195,
+							"yMin": 0,
+							"xMin": 0.06207485907660595
+						}
+					},
+					{
+						"image": "",
+						"caption": "## وهي المسؤوليات المنوطة بالمرأة والرجل.",
+						"narration": null,
+						"region": {
+							"yMax": 0.4306857299804687,
+							"xMax": 0.9681789501953125,
+							"yMin": 0,
+							"xMin": 0.6086165043131511
+						}
+					},
+					{
+						"image": "",
+						"caption": "## للعب هذه الأدوار، قد نحتاج إلى الاستفادة من سلوكيات أو مواقف معينة.",
+						"narration": null,
+						"region": {
+							"yMax": 1,
+							"xMax": 0.4345841799587674,
+							"yMin": 0.44490152994791665,
+							"xMin": 0
+						}
+					},
+					{
+						"image": "",
+						"caption": "## تتغير أدوار الجنسين حسب عمر الفرد أو عرقه أو عوامل أخرى مماثلة.",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0.44515340169270834,
+							"xMin": 0.44244097785102
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d69eb2ed-6e2c-4f34-a88a-6e0fd32c3472",
+			"type": "title",
+			"subtype": "default",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d69eb2ed-6e2c-4f34-a88a-6e0fd32c3472"
+			},
+			"data": {
+				"buttonText": "<p>مشاهدة</p>",
+				"exitButton": false,
+				"title": "<p>شاهدي بعد ذلك مقطعًا قصيرًا لـ\"لوبيتا\" من المكسيك تشرح فيه كيف تنعكس أدوار الجنسين في ألعاب الأطفال.</p>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "87f28acb-fdef-4839-85e8-677fb82c5287",
+			"type": "video",
+			"subtype": "default",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "87f28acb-fdef-4839-85e8-677fb82c5287"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/GE_Mod1_VID02_AR_compressed_t767ow.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 16.723991,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5ee52dc7-d52a-4e10-b4e9-9098fb85d30e",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5ee52dc7-d52a-4e10-b4e9-9098fb85d30e"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">فمثلًا، يقولون لك: \"أنتِ فتاة، ولهذا السبب لا يمكنكِ اللعب بالسيارات، عليكِ اللعب بالدمى خاصتك.\" فهم يجهزوننا لا شعوريًا لنصبح أمهات المستقبل بدلاً من العثور على الوظائف. </h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod1_VID02_Ar_qv59sy.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "fcc86494-872d-495b-9d1b-187721b5ed60",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "fcc86494-872d-495b-9d1b-187721b5ed60"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L85_mylnxf_qsnqea.jpg",
+						"caption": "<h1 style=\";\">هل تعتقدين أن لديك دورًا خاصًا لتلعبيه لأنك امرأة؟</h1>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8fa16a34-cc03-41e5-b344-4b7345c46afc",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8fa16a34-cc03-41e5-b344-4b7345c46afc"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>عندما تؤدي المعايير المتعلقة بالجنسانية إلى تعميمات مبسطة وخاطئة عادةً حول الرجال والنساء وما يمكنهم فعله، يُطلق عليها اسم <strong>التنميط الجنساني</strong>.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "14b3c04e-8715-4135-9034-8a5b220e580d",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "14b3c04e-8715-4135-9034-8a5b220e580d"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod1_ART06_GENDER_STEREOTYPES_Ar_zijgqq.jpg",
+				"prompt": "<p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">استكشفي كل منطقة من الصورة،</p><p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">بدءاً من الأعلى</p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">التنميط الجنساني هو مجموعة معتقدات أو تعميمات منتشرة على نطاق واسع حول طبيعة النساء والرجال وما هم قادرون عليه.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.4507523600260417,
+							"xMax": 0.9808524906412762,
+							"yMin": 0.0380352783203125,
+							"xMin": 0.07181572184244785
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">ويُعتقد أن هذه الأفكار تنطبق على جميع النساء وجميع الرجال.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9276765950520833,
+							"xMax": 0.5409495926920573,
+							"yMin": 0.45827545166015626,
+							"xMin": 0.010684531080457959
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">تميل هذه الصور النمطية إلى أن تكون ضارة لأنها تحد مما يعتقد النساء والرجال أنهم يستطيعون القيام به.</h2><h2 style=\";\"> إنهم يحدون من تطلعاتهم.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9803096516927083,
+							"xMax": 0.9963057107883031,
+							"yMin": 0.505679931640625,
+							"xMin": 0.5446254857720269
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "bbfc573f-c400-4b59-bb62-a9e45bd080e4",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bbfc573f-c400-4b59-bb62-a9e45bd080e4"
+			},
+			"data": {
+				"content": null,
+				"prompt": "حددي عنصرًا لرؤية المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"list": [
+					{
+						"content": "<ul style=\";\"><li style=\";\"><p style=\";\">يُتوقع من الفتيات أن يتصرفن بشكل جيد بينما يتم التسامح مع الفتيان المزعجين.</p></li><li style=\";\"><p style=\";\">الفتيات أفضل في القراءة والفتيان أفضل في الرياضيات والعلوم.</p></li><li style=\";\"><p style=\";\">يجب أن يكون الفتيان رياضيين وغير مهتمين بالخياطة أو الحياكة أو الأعمال اليدوية الإبداعية.</p></li></ul>",
+						"title": "سلوك الأطفال"
+					},
+					{
+						"content": "<ul style=\";\"><li style=\";\"><p style=\";\">تقوم المرأة بالرعاية (لذلك يجب أن تكون مقدمة الرعاية الرئيسية).</p></li><li style=\";\"><p style=\";\">المرأة غير عقلانية.</p></li><li style=\";\"><p style=\";\">المرأة عاطفية.</p></li><li style=\";\"><p style=\";\">إن سمات المرأة تجعلها أكثر ملاءمة لتقديم الرعاية مقارنة بأنواع العمل الأخرى.</p></li></ul>",
+						"title": "شخصية"
+					},
+					{
+						"content": "<ul style=\";\"><li style=\";\"><p style=\";\">الرجال يحبون اللعب ومشاهدة الرياضة أكثر من النساء.</p></li><li style=\";\"><p style=\";\">من المتوقع أن تكون النساء أكثر هشاشة وأقل قدرة في الرياضة من الرجال.</p></li></ul>",
+						"title": "رياضة"
+					}
+				],
+				"title": "<p style=\";\">فيما يلي الصور النمطية الجنسانية <strong>غير الصحيحة</strong> <strong>والضارة</strong> :</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5295e9c8-da11-49f3-b94f-91f1c1f9859f",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5295e9c8-da11-49f3-b94f-91f1c1f9859f"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L86_ue8f9n_lioy60.jpg",
+						"caption": "<h2 style=\";\">إن التنميط الجنساني ضار لأنه يحد مما يشعر النساء والرجال بالحرية في القيام به. ويمكن أن يؤدي أيضًا إلى التمييز المباشر.</h2><p style=\";\"></p><h2 style=\";\">على سبيل المثال، قد لا تتاح للفتيات نفس الفرص الرياضية المتاحة للفتيان.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2c6a6ad4-9ab3-4e31-86f3-2122d26fc9dd",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "الصور النمطية بين الجنسين هي:",
+							"questionId": "8a9129cb-6d9d-4438-bb85-c220ad5abca2",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## حقائق عن طبيعة النساء والرجال وما هم قادرون عليه.",
+								"correct": false,
+								"answerId": "c75f4298-0ed9-4fa3-a04e-0ec08bf8bc68",
+								"type": "text"
+							},
+							{
+								"content": "## المعتقدات أو التعميمات السائدة على نطاق واسع حول طبيعة النساء والرجال وما هم قادرون عليه.",
+								"correct": true,
+								"answerId": "b50cfc91-55fb-46be-8b0c-50378eb9ac1c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2c6a6ad4-9ab3-4e31-86f3-2122d26fc9dd"
+			},
+			"data": {
+				"answers": {
+					"correct": "## المعتقدات أو التعميمات السائدة على نطاق واسع حول طبيعة النساء والرجال وما هم قادرون عليه.",
+					"incorrect": [
+						"## حقائق عن طبيعة النساء والرجال وما هم قادرون عليه."
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">الصور النمطية هي معتقدات أو تعميمات. فإنها ليست حقائق. وتميل القوالب النمطية الجنسانية إلى أن تكون ضارة لأنها تحد من قدرات وتطلعات النساء أو الرجال.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضعي دائرة حول الإجابة الصحيحة",
+				"title": "الصور النمطية بين الجنسين هي:",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "670ca603-ac9a-4e25-8d99-314ae3b2ae8b",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>صح أو خطأ؟ </h2><h2>تقوم النساء بالرعاية لذا يجب أن يكنّ مقدمات الرعاية الرئيسيات.</h2>",
+							"questionId": "5a1defa9-1752-469e-a78d-13356ce67ee0",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": false,
+								"answerId": "258fddde-a32d-45ca-9390-892a6488c8b6",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": true,
+								"answerId": "daec1231-79df-4030-9732-2de4076a5fed",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "670ca603-ac9a-4e25-8d99-314ae3b2ae8b"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "<p style=\";\">تسأل صديقتك</p>",
+					"content": "<h2>صح أو خطأ؟ </h2><h2>تقوم النساء بالرعاية لذا يجب أن يكنّ مقدمات الرعاية الرئيسيات.</h2>"
+				},
+				"answers": {
+					"correct": "خطأ",
+					"incorrect": [
+						"صح"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p style=\";\">لا، هذا غير صحيح!</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">وهذا مثال على الصورة النمطية الضارة. النساء والرجال قادرون على قدم المساواة على أن يكونوا مقدمي الرعاية الرئيسيين.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "928a3941-f383-4cc3-a0e8-29fe57334efe",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "928a3941-f383-4cc3-a0e8-29fe57334efe"
+			},
+			"data": {
+				"content": "<h2 style=\";\">وفي الدرس القادم سنسأل: هل المرأة مكانها خارج البيت؟</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>أحسنت!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "الأدوار والصور النمطية",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61220824dadf227d061cc"
+}

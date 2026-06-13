@@ -1,0 +1,579 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "e7ecd8aa-be33-446b-95bf-6fd261b12765",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e7ecd8aa-be33-446b-95bf-6fd261b12765"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership-Rohingya-group-screencapture_k3xduc.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **البحث عن العدالة معًا**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "72416061-d3a1-4fc7-bd51-42dd552d314c",
+			"type": "title",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "72416061-d3a1-4fc7-bd51-42dd552d314c"
+			},
+			"data": {
+				"buttonText": "<p>مشاهدة</p>",
+				"exitButton": false,
+				"title": "<h2 style=\";\">قامت مجموعة من اللاجئين الروهينجا بتصوير فيلمهن الخاص ليحكي قصة منظمتهن النسائية ويصف ما أنجزننه معًا.</h2><h2 style=\";\">وبعد معاناة هائلة بسبب النزاع في بلدهن الأصلي، أصبحن الآن نازحات في مخيم كوتوبالونغ في بنغلاديش.</h2>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ef938539-d987-4c45-985a-ff6ecf1fde57",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ef938539-d987-4c45-985a-ff6ecf1fde57"
+			},
+			"data": {
+				"prompt": "شاهدي الفيديو للمتابعة",
+				"url": "fit_content_assets/LE_Mod3_VID02_AR_Compressed_vbvlbj.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 209.683991,
+				"doneText": "متابعة",
+				"title": "شانتي موهيلا – نساء الروهينجا في بنغلاديش",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "961a5d3c-dacf-4291-8bc5-d90a4cf0a03f",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "961a5d3c-dacf-4291-8bc5-d90a4cf0a03f"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">نُدعى شانتي موهيلا (أي نساء السلام)، ونعيش في المعسكر 4، في كوتوبالونغ، وهذه قصتنا. لقد مررنا بالكثير من المآسي والمتاعب، ولهذا السبب أتينا من ميانمار إلى بنغلاديش. وبعد استقرارنا فيها قمنا ببناء منازلنا من الخيزران وبعض البولي إيثيلين، وبدأنا في التجمع والتعارف للمؤازة والتغلب على أحزاننا، والبكاء للتخلص من الحزن والبحث عن السعادة معًا.</h2><p></p><h2 style=\";\"> ففور وصولنا، كنا نبكي أغلب الوقت. لم نكن نملك منزلًا. فكنا نبكي ونحن نجول الشوارع، كنا نتحدث مع بعضنا في محاولة لتقديم المواساة فيما بيننا. في ذلك الوقت، جاءت سيدة إيفا [محامية] إلى هنا وأحضرت لنا جهاز حاسوب محمول. وعرضت لنا على الحاسوب نساءً يقدن الطائرات، ونساءً يقدن السيارات. كما رأينا امرأة تدعى تامي [دوكورث]. لقد رأيناها تشارك في القضايا السياسية.</h2><p></p><h2 style=\";\"> تامي لديها إعاقة، ولكنها أنجبت طفلاً وتعول أسرة، بل إنها تقود أمة بأكملها. وبعد تشجيع إيفا لنا، اشتدت عزيمتنا. كنا نفكر أننا: \"فقدنا أهلنا، وبيوتنا، وممتلكاتنا، لكن البكاء لن يعيدها إلينا\". لذا انضممنا إلى مجموعة شانتي خانا في البداية، وبعدها أسسنا مجموعتنا، شانتي موهيلا. فعددنا جميعًا بلغ 400 امرأة. توجد محكمة تُعرف بالمحكمة الجنائية الدولية، حيث تُطبق العدالة بصورة متساوية على الجميع. لذلك قمنا بجمع بصمات أصابع نسائنا وعددهن 400، وأرسلناها إلى المحكمة الجنائية الدولية طلبًا للعدالة. وقمنا برفع دعوى. ومن ضمن مجموعتنا المكونة من 30 امرأة من شانتي موهيلا، ذهبت حميدة إلى جنيف لتمثل دعوتنا. بالنيابة عن مجموعتنا النسائية، قدمت أنا طلبًا يحتوي على 400 بصمة نسائية، وأرسلته إلى المحكمة الجنائية الدولية. </h2><p></p><h2 style=\";\">وباعتباري واحدة من نساء شانتي موهيلا، ذهبت إلى جنيف للتحدث نيابة عن إخواننا وأخواتنا الروهينجا. لنضمن تحقيق العدالة لنا. الآن يمكنك قولها. ففي شانتي موهيلا، نذهب من مبنى إلى مبنى، ونطرق كل باب، لتشجيع الناس في المخيم لدعم مطلبنا بالعدالة. علينا أن نتكلم ونطالب بحقوقنا. ونحتاج إلى دعمهم. إذا لم نتحدث عن حقوقنا، فلن نعود إلى ميانمار بها. إن أردتن جميعًا العودة إلى وطنكن، فعلينا التكاتف وعرض قضيتنا معًا. بلغ عددنا الآن أكثر من 2000 امرأة، ولأننا لا نملك المساحة الكافية، لا يمكننا الدعوة لإجراء اجتماع عام. وتلزمنا بالفعل مساحة للاجتماع بالآخرين. نحن نزور مخيمًا تلو الآخر ونطرق الباب تلو الباب. كما نحتاج إلى وجود مكتب صغير في ثايكالي/جامتولي.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_VID02_AR_ch23sc.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e0dccab4-4970-481c-8a77-a728346a2def",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<br>أي من الخيارات التالية يصف بشكل أفضل الدعم الذي تقدمه هؤلاء النساء لبعضهن البعض؟",
+							"questionId": "d4de66ac-665c-4e90-a37e-2ea9661a5a42",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>بدأن بالالتقاء وتبادلن الحزن والمشاعر السلبية التي شعرن بها بعد النزوح.</p>",
+								"correct": true,
+								"answerId": "bfe8eccb-1c49-4f6b-9929-5c6d752756f1",
+								"type": "text"
+							},
+							{
+								"content": "<p>لقد أنشأن مساحة آمنة للتواصل فيما بينهن.</p>",
+								"correct": true,
+								"answerId": "2057e21c-e2c6-4f96-b4ee-393cd5b87793",
+								"type": "text"
+							},
+							{
+								"content": "<p>قمن بتنظيم أنفسهن لرفع مستوى الوعي حول وضعي شعب الروهينجا في المنظمات الدولية.</p>",
+								"correct": true,
+								"answerId": "d9a0fae4-56f3-4e38-a530-33cc474fe72a",
+								"type": "text"
+							},
+							{
+								"content": "<p>لقد بدأن حديقة المجتمع.</p>",
+								"correct": false,
+								"answerId": "7bf0ba80-debd-42ce-afd1-2203b5260236",
+								"type": "text"
+							},
+							{
+								"content": "<p>لقد ذهبن من باب إلى باب في مجتمعهن للحصول على دعم مجتمعهن.</p>",
+								"correct": true,
+								"answerId": "cb260f97-5414-4c5a-b3ec-62ca93c1b8b5",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e0dccab4-4970-481c-8a77-a728346a2def"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "5509eec1-8e91-4b9e-9aed-52aea781c42f",
+						"content": "<p>بدأن بالالتقاء وتبادلن الحزن والمشاعر السلبية التي شعرن بها بعد النزوح.</p>",
+						"correct": true
+					},
+					{
+						"id": "4028f8eb-6923-4526-b342-475be4b21b97",
+						"content": "<p>لقد أنشأن مساحة آمنة للتواصل فيما بينهن.</p>",
+						"correct": true
+					},
+					{
+						"id": "fab47ff5-24ba-45ae-a6cc-d9bd83e25c2c",
+						"content": "<p>قمن بتنظيم أنفسهن لرفع مستوى الوعي حول وضعي شعب الروهينجا في المنظمات الدولية.</p>",
+						"correct": true
+					},
+					{
+						"id": "ef13e5fc-8903-4dc7-87e3-04e090335dd5",
+						"content": "<p>لقد بدأن حديقة المجتمع.</p>",
+						"correct": false
+					},
+					{
+						"id": "18d32223-7b41-4e70-b037-93b90294ee3e",
+						"content": "<p>لقد ذهبن من باب إلى باب في مجتمعهن للحصول على دعم مجتمعهن.</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>قدمت أعضاء هذه المجموعة من النساء لبعضهن البعض الدعم النفسي والاجتماعي بعد أن واجهن تحديات وأوضاع صعبة متشابهة للغاية قبل وأثناء نزوحهن.<br><br>لقد تمكنّ من تنظيم أنفسهن مع مئات الأعضاء وبدأن يدركن أن النساء قادرات على فعل الكثير لتحسين ظروف مجتمعاتهن.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<br>أي من الخيارات التالية يصف بشكل أفضل الدعم الذي تقدمه هؤلاء النساء لبعضهن البعض؟",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9e007a2d-c392-42b1-b16b-9c35277799db",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>ما هي بعض التحديات التي تواجهها عضوات \"شانتي موهيلا\"؟</p>",
+							"questionId": "5a3693e7-3886-4032-bed1-68372987cdcb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "جميع الاحتمالات صحيحة.",
+								"correct": true,
+								"answerId": "439b75ec-1671-4553-b033-8c0d6ee0fb03",
+								"type": "text"
+							},
+							{
+								"content": "<p>لقد نزحن واضطررن إلى بناء منازلهن بالمواد المتاحة مثل الخيزران.</p>",
+								"correct": false,
+								"answerId": "32dc2527-8101-450f-b777-fe15c053d756",
+								"type": "text"
+							},
+							{
+								"content": "<p>ليس لديهن مساحة كبيرة بما يكفي لتناسب جميع أعضاء المجموعة حتى يتمكنّ من الاجتماع معًا.</p>",
+								"correct": false,
+								"answerId": "c4577ad4-f30f-40b8-a13c-5ca22929b2dd",
+								"type": "text"
+							},
+							{
+								"content": "<p>لم يكنّ على دراية كاملة بحقوقهن كنساء.</p>",
+								"correct": false,
+								"answerId": "123ba39a-d758-4088-be6a-1d89d1615f98",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "9e007a2d-c392-42b1-b16b-9c35277799db"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "aa15fdde-c00c-41d9-9931-1be977b0e7f1",
+						"content": "جميع الاحتمالات صحيحة.",
+						"correct": true
+					},
+					{
+						"id": "937b89ae-6588-40d2-a881-5affd96b0c39",
+						"content": "<p>لقد نزحن واضطررن إلى بناء منازلهن بالمواد المتاحة مثل الخيزران.</p>",
+						"correct": false
+					},
+					{
+						"id": "011b94f9-9b9c-44b6-94e8-573e3fbfd0ad",
+						"content": "<p>ليس لديهن مساحة كبيرة بما يكفي لتناسب جميع أعضاء المجموعة حتى يتمكنّ من الاجتماع معًا.</p>",
+						"correct": false
+					},
+					{
+						"id": "38909bbb-45f7-4f66-853e-df9d2f623117",
+						"content": "<p>لم يكنّ على دراية كاملة بحقوقهن كنساء.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "كل ما سبق صحيح.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>ما هي بعض التحديات التي تواجهها عضوات \"شانتي موهيلا\"؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "89dc0ed1-7a08-4195-8f63-b3a84bf57ff9",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "89dc0ed1-7a08-4195-8f63-b3a84bf57ff9"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Leadership-Rohingya-screencapture-sitting_nptxfa.jpg",
+						"caption": "<h2 style=\";\">لم تحصل هذه المجموعة من النساء على التعليم، ولا يستطعن القراءة أو الكتابة بشكل جيد.</h2><h2 style=\";\">لكنهن تمكنّ من الاجتماع معًا ولفت انتباه المحكمة الجنائية الدولية إلى وضع مجتمعهن واحتياجاته.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-Rohingya-screencapture_z1s7ql.jpg",
+						"caption": "<h2 style=\";\">هذا مثال على النساء العاديات في الحياة اليومية، في ظروف صعبة للغاية، حيث يتعين عليهن إعادة بناء حياتهن من الصفر، ومع ذلك ما زلن قادرات على القيام بأشياء رائعة ومؤثرة.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "849d1ad3-26e7-4dee-a0ee-59ad7b80ce96",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "849d1ad3-26e7-4dee-a0ee-59ad7b80ce96"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "",
+						"caption": "<h2 style=\";\">بعد أن شاهدتي مقطعي الفيديو لنساء ينظمن أنفسهن في مجموعات، تخيلي أنك ستبدئي منظمة مثلهن تمامًا:</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Leadership-ScreenCapture-EVE2_igcsku.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "## EVE، مجموعة الطلاب الشباب في مخيم الزعتري للاجئين في الأردن. أو",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Leadership-Rohingya-group-screencapture_k3xduc.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2 style=\";\">مجموعة نساء \"الروهينجا شانتي موهيلا\" في كوكس بازار في بنغلاديش.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_ART06_ppl6gu.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2 style=\";\">فكّري في ما ستركز عليه مؤسستك.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ad9aa85a-699d-405b-9a4b-4f02c2244843",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ad9aa85a-699d-405b-9a4b-4f02c2244843"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1 style=\";\"><strong>لحظة للتأمل:</strong></h1><h2 style=\";\">ما هي الأولويات التي <strong>تختارينها</strong> لمؤسستك للتركيز عليها؟</h2><h2 style=\";\"><strong>يمكنك رسم نفسك كقائدة لمؤسستك في مذكرة فرصة ثانية للتعليم الخاصة بك أو كتابة قائمة بأولوياتك هناك.</strong></h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c47cf978-b93d-44c7-886c-40b1d99cff28",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "c47cf978-b93d-44c7-886c-40b1d99cff28"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي، سنتعلم المزيد عن التوجيه.</h2>",
+				"buttonText": "<p style=\";\">الخروج من الدرس</p>",
+				"title": "تقدم رائع!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "نسعى لتحقيق العدالة معا",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b91"
+}

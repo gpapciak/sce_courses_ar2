@@ -1,0 +1,518 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "bd77679b-bc60-4d61-8e3e-219e82c7fc09",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bd77679b-bc60-4d61-8e3e-219e82c7fc09"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/leadership-LE_NEW_Mod4_Asta-neighbour_ofs14h.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>أسما وجارتها</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1d531ebd-2a9b-4250-a7ae-6e6f0ddf4eec",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1d531ebd-2a9b-4250-a7ae-6e6f0ddf4eec"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod4_ART15_hbrydi.jpg",
+						"caption": "<h2 style=\";\">المحادثة التي أجرتها \"أسما\" مع جارتها الأسبوع الماضي تزعجها.<br>جارتها لا تستطيع أن ترسل ابنتها إلى المدرسة الثانوية.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">ربما تتذكري من دورة الجنسانية أنه في العديد من الأماكن، ترسل الأسر أبنائها إلى المدرسة بدلاً من بناتهم - ربما بسبب ممارسات الزواج، أو لأنهم يفتقرون إلى المال، أو يعتقدون أن الأولاد استثمار أفضل، أو ببساطة لأن هذا هو ما لقد فعل الناس دائمًا في مجتمعهم.</h2>"
+					},
+					{
+						"image": "fit_content_assets/leadership-LE_NEW_Mod4_Asta-neighbour_ofs14h.jpg",
+						"caption": "<h2 style=\";\">تريد \"أسما\" أن تفعل شيئًا حيال ذلك.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1b62a9d5-0290-4f7b-9f05-85fe60aa810e",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1b62a9d5-0290-4f7b-9f05-85fe60aa810e"
+			},
+			"data": {
+				"before": {
+					"contentType": "text",
+					"content": "# إنها تعلم أن النساء سينفقن أي أموال يكسبنها على تعليم أطفالهن.",
+					"label": ""
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/Leadership-garden-sm-LE_Mod4_IMG07_o0uk7i_u9d8yw.jpg",
+					"label": "<h2 style=\";\">إنها تعتقد أنه سيكون من الرائع تطوير حديقة مجتمعية لزراعة الخضروات للبيع. لكنها تشعر بالخوف وهي غير مؤهلة.<br>وتحاول أن تتذكر الدروس التي تعلمتها من قبل.</h2>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي لمقارنة المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "<br>هل يمكن للنساء أن يجتمعن معًا لكسب بعض المال الخاص بهن؟",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "10563962-91b1-47f8-8282-464ba58dc790",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "10563962-91b1-47f8-8282-464ba58dc790"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "العمل مع نساء أخريات",
+						"description": "<p>تصبح الأمور أسهل بكثير عندما لا تقومي بذلك بمفردك. يجب التحدث مع نساء أخريات لتبادل الأفكار ودعم بعضهن البعض.</p>"
+					},
+					{
+						"title": "<p>الإقناع</p>",
+						"description": "<p>إذا كان بعض الناس بحاجة إلى الإقناع، يجب تطوير حجة مقنعة. يجب شرح الفوائد لهم، وليس فقط للأشخاص الآخرين.</p>"
+					},
+					{
+						"title": "<p>البحث عن دور للرجال</p>",
+						"description": "<p>البحثعن دور للرجال حتى لا يشعروا بالاستبعاد. ربما يمكن أن يشعروا بالفائدة من خلال القيام ببعض أعمال الحفر الصعبة.</p>"
+					},
+					{
+						"title": "<p>الشمول</p>",
+						"description": "<p>تضمين أكبر عدد ممكن من الأشخاص في العمل قدر الإمكان! لذلك سيكونون جميعا على متن هذه الفكّرية.</p>"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "<p>تعتقد \"أسما\" أنه ينبغي عليها:</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9e41f4f1-ae87-493f-8514-714062df0e89",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9e41f4f1-ae87-493f-8514-714062df0e89"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Leadership-group-LE_Mod4_IMG13_lhhtai.jpg",
+						"caption": "<h2 style=\";\">بالتعاون مع النساء اللواتي التقت بهن في مركز فرصة ثانية للتعليم، تنظم \"أسما\" اجتماعًا لبدء المبادرة.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">تشعر \"أسما\" بثقة أكبر مما كانت عليه من قبل وتحظى بالكثير من الدعم من أقرانها. لكنها لا تزال تشعر بأنها لا تعرف ما يكفي عن كيفية القيام بذلك وتحتاج إلى التوجيه من شخص قام بشيء مماثل.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-fistbump-LE_Mod4_IMG01_f80kk6.jpg",
+						"caption": "<h2 style=\";\">لذلك، من خلال فرصة ثانية للتعليم، تم تعيينها كمرشدة.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a8ef845a-602f-42eb-80bf-33e64816e530",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+							"questionId": "b45178dc-d4ce-4654-b4b3-8a63339e5aba",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>إن طلب المساعدة من المرشدة هو علامة قوة وليس ضعف. يدرك القادة الجيدون أين يحتاجون إلى مهارات وخبرات الآخرين.</p>",
+								"correct": true,
+								"answerId": "4db37ced-d2df-415c-a374-ef35b03abc92",
+								"type": "text"
+							},
+							{
+								"content": "<p>إن طلب المساعدة من أحد المرشدات يُظهر أنها ليست على مستوى الوظيفة. إنها ليست مستعدة لتنظيم مشروع مثل هذا.</p>",
+								"correct": false,
+								"answerId": "db160f86-b7c4-40fc-b1de-7fea0c03d9d7",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a8ef845a-602f-42eb-80bf-33e64816e530"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "0b9c6c71-8eba-4cc7-802c-fce650598cf0",
+						"content": "<p>إن طلب المساعدة من المرشدة هو علامة قوة وليس ضعف. يدرك القادة الجيدون أين يحتاجون إلى مهارات وخبرات الآخرين.</p>",
+						"correct": true
+					},
+					{
+						"id": "102056b0-cf1c-4503-94a0-8ddd3ab35d0f",
+						"content": "<p>إن طلب المساعدة من أحد المرشدات يُظهر أنها ليست على مستوى الوظيفة. إنها ليست مستعدة لتنظيم مشروع مثل هذا.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إن طلب المساعدة من المرشدة هو علامة قوة وليس ضعف. يدرك القادة الجيدون أين يحتاجون إلى مهارات وخبرات الآخرين.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "02c3e639-456f-4ec7-8fc9-3320abd01a2f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>كيف تعتقدين أن \"أسما\" قد تستفيد من وجود مرشدة؟</p>",
+							"questionId": "1fc07720-f35c-499d-8cf1-514111849946",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>سوف تتخذ المرشد قرارات صعبة لها.</p>",
+								"correct": false,
+								"answerId": "ee66f310-bd96-4524-84c5-7e379730a3f8",
+								"type": "text"
+							},
+							{
+								"content": "<p>ستقدم المرشدة المشورة المهنية عندما تصبح الأمور أكثر من اللازم.</p>",
+								"correct": false,
+								"answerId": "972cbf74-c108-4cf1-8be5-bef450116396",
+								"type": "text"
+							},
+							{
+								"content": "<p>ستوفر المرشدة لوحة صوتية لأفكار \"أسما\".</p>",
+								"correct": true,
+								"answerId": "43959a41-ccb8-491d-bc90-435a352b2d56",
+								"type": "text"
+							},
+							{
+								"content": "<p>سوف تشجعها المرشدة وتقدم لها الدعم المعنوي.</p>",
+								"correct": true,
+								"answerId": "012f4be8-4d3b-4f27-91e2-5b65241360b2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "02c3e639-456f-4ec7-8fc9-3320abd01a2f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "10a94e11-e0c6-4cf3-8d01-05627190facd",
+						"content": "<p>سوف تتخذ المرشد قرارات صعبة لها.</p>",
+						"correct": false
+					},
+					{
+						"id": "871bee23-7809-4e20-a8a1-3ea012809ea9",
+						"content": "<p>ستقدم المرشدة المشورة المهنية عندما تصبح الأمور أكثر من اللازم.</p>",
+						"correct": false
+					},
+					{
+						"id": "714bcbbe-6d30-4fb7-a504-97d98ea8ced5",
+						"content": "<p>ستوفر المرشدة لوحة صوتية لأفكار \"أسما\".</p>",
+						"correct": true
+					},
+					{
+						"id": "b8102f95-2416-42e8-848c-c9c564506b64",
+						"content": "<p>سوف تشجعها المرشدة وتقدم لها الدعم المعنوي.</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لن تتخذ المرشدة القرارات نيابة عنها - يجب على \"أسما\" أن تفعل ذلك بنفسها.<br><br>ولا يمكن للمرشدة تقديم المشورة المهنية، لأن هذه ليست وظيفتها وهي عادة غير مؤهلة للقيام بذلك.<br><br>لكن يمكنها توفير أذن صاغية لها وتقديم الدعم والتشجيع لها، بالاعتماد على تجربتها الخاصة.<br><br>هذا يمكن أن يحدث فرقًا كبيرًا لشخص مثل \"أسما\".</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>كيف تعتقدين أن \"أسما\" قد تستفيد من وجود مرشدة؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ec40bf84-07dc-47ea-aa81-a6866a5c8d99",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ec40bf84-07dc-47ea-aa81-a6866a5c8d99"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2 style=\";\">إن وجود مرشدة يحدث فرقًا كبيرًا بالنسبة لـ\"أسما\".</h2>",
+					"<h2 style=\";\">على مدار الأسابيع، تساعد \"أسما\" على الاستمرار عندما يشعر \"أسما\" بالإحباط.</h2>",
+					"<h2 style=\";\">إنها تقدم نصيحة لـ\"أسما\" من تجربتها الخاصة.</h2>",
+					"<h2 style=\";\">قررت \"أسما\" أن تصبح مرشدة في فرصة ثانية للتعليم بنفسها حتى تتمكن من مساعدة النساء مثلها ومشاركة ما تعلمته بنفسها.</h2>"
+				],
+				"title": "<p>وجود مرشدة يُحدث فرقًا! <br><br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1d3f8246-6e09-4e6a-952d-2a29676bc5a3",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "1d3f8246-6e09-4e6a-952d-2a29676bc5a3"
+			},
+			"data": {
+				"content": "## سنرى ما سيحدث مع حديقة المجتمع بعد ذلك.",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل عظيم حتى الآن!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "أسما وجارتها",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b94"
+}

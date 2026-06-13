@@ -1,0 +1,430 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "4c3da71c-5f53-40c3-9044-753988383aa4",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4c3da71c-5f53-40c3-9044-753988383aa4"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/JOR_Tasneem_UN_Women-1000_tcvexr.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>أن تصبحي قائدة نسوية</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "",
+						"caption": "<h2 style=\";\">لقد التقيت ببعض النساء الملهمات في الدورة حتى الآن. دعونا نذكر أنفسنا بهن.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a8254e0f-4d62-411b-aec1-f2a19820700e",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a8254e0f-4d62-411b-aec1-f2a19820700e"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/buthaina_ttpdxk.png",
+						"caption": "<h2 style=\";\"><strong>\"بثينة</strong>\"، لاجئة سورية في الأردن، هي نفسها قائدة، حيث تقوم بتربية أسرتها في ظروف صعبة للغاية.</h2><h2 style=\";\">كما أظهر جيرانها دوراً قيادياً في تقديم الدعم العملي والاجتماعي لـ\"بثينة\" وعائلتها.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Yasmeen_ogsalq.png",
+						"caption": "<h2 style=\";\">أصبحت \"<strong>ياسمين\"</strong> في الهند رائدة على الرغم من اضطرارها إلى ترك المدرسة كفتاة.</h2><h2 style=\";\">أكملت تعليمها، وقامت بالعديد من الدورات التدريبية، وهي الآن تشجع النساء الأخريات على استئناف تعليمهن.</h2>"
+					},
+					{
+						"image": "fit_content_assets/ana_rosa_600x400_ratio_uhos2f.jpg",
+						"caption": "<h2 style=\";\">تقدم \"آنا روزا\" في كولومبيا الدعم العملي والمعنوي للنساء في منطقتها اللواتي نزحن بسبب العنف والصراع.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a578901f-8a6d-4ce8-be4f-ce61def44255",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a578901f-8a6d-4ce8-be4f-ce61def44255"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">حددي كل صورة للمزيد من التفاصيل</p>",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<ul><li><p>كوني متعاطفةً</p></li><li><p>رحّبي بالأفكار الجديدة</p></li><li><p>قومي بإنشاء مساحات آمنة حيث يمكن للأخريات تعلم القيادة بها</p></li><li><p>قومي بتضمين أشخاص مختلفين عنك</p></li><li><p>شجعي الناس على التصرف بلطف</p></li></ul>",
+						"image": "fit_content_assets/UNW-S80_kxvs2k.jpg",
+						"narration": null
+					},
+					{
+						"content": "<ul><li><p>اعتني بنفسك وبالآخرين</p><p></p></li><li><p>فكّري في سلوكك</p><p></p></li><li><p>كوني على دراية بالطرق التي قد تكونين بها أكثر امتيازًا من الآخرين</p><p></p></li><li><p>قيّمي المساهمات الفردية للجميع</p></li></ul>",
+						"image": "fit_content_assets/UNW-S81_bgmodi.jpg",
+						"narration": null
+					},
+					{
+						"content": "<ul><li><p>فكّري في من يملك \"السلطة\" وكيفية استخدامها</p><p></p></li><li><p>لا تجعلي الناس يخافون من ارتكاب الأخطاء</p><p></p></li><li><p>اجعلي الأخريات على دراية بوكالتهن الخاصة</p><p></p></li><li><p>تجنبي الأحكام المسبقة والتحيزات السائدة في المجتمع</p></li></ul>",
+						"image": "fit_content_assets/UNW-S82_ulv6ez.jpg",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<h2 style=\";\"><strong>سنلخص الخصائص التي تنتمي إلى القادة النسويين. وسوف تتعرفين على الكثير من هؤلاء في روايات النساء الأربع الرائعات.</strong></h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8ed9c42b-011a-4767-b0bf-87738a32a87e",
+			"type": "quadrant-survey",
+			"subtype": "quadrant",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Quadrant",
+			"templateDescription": "Quadrant input for user feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8ed9c42b-011a-4767-b0bf-87738a32a87e"
+			},
+			"data": {
+				"zones": [
+					{
+						"xAxis": "🤩",
+						"yAxis": "اجل بالتأكيد!"
+					},
+					{
+						"xAxis": "😃",
+						"yAxis": "نعم أعتقد ذلك"
+					},
+					{
+						"xAxis": "🙂",
+						"yAxis": "القليل منها"
+					},
+					{
+						"xAxis": "😕",
+						"yAxis": "لست متأكدة"
+					}
+				],
+				"words": [
+					{
+						"name": "<p>متعاطفة</p>",
+						"short": "<p>متعاطفة</p>"
+					},
+					{
+						"name": "<p>داعمة</p>",
+						"short": "<p>داعمة</p>"
+					},
+					{
+						"name": "<p>ملهمة</p>",
+						"short": "<p>ملهمة</p>"
+					},
+					{
+						"name": "<p>منفتحة</p>",
+						"short": "<p>منفتحة</p>"
+					},
+					{
+						"name": "<p>متواضعة</p>",
+						"short": "<p>متواضعة</p>"
+					},
+					{
+						"name": "<p>واثقة</p>",
+						"short": "<p>واثقة</p>"
+					}
+				],
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي الكلمات إلى المنطقة المناسبة</p>",
+				"question": {
+					"min": null,
+					"content": "<p>تميل القادة النسويات إلى وصفهن باستخدام الخصائص التالية.<br><br><strong>هل تمتلكين هذه الصفات؟</strong></p>",
+					"contentType": "html",
+					"id": "e3e70e1f-449f-1e67-f51a-32054a9d8b6a"
+				},
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "0e7e5e7b-970e-48cd-8822-e963db42fb10",
+			"type": "quadrant-survey",
+			"subtype": "quadrant",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Quadrant",
+			"templateDescription": "Quadrant input for user feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0e7e5e7b-970e-48cd-8822-e963db42fb10"
+			},
+			"data": {
+				"zones": [
+					{
+						"xAxis": "🤩",
+						"yAxis": "اجل بالتأكيد!"
+					},
+					{
+						"xAxis": "😃",
+						"yAxis": "نعم أعتقد ذلك"
+					},
+					{
+						"xAxis": "🙂",
+						"yAxis": "القليل منها"
+					},
+					{
+						"xAxis": "😕",
+						"yAxis": "لست متأكدة"
+					}
+				],
+				"words": [
+					{
+						"name": "<p>عطوفة</p>",
+						"short": "<p>عطوفة</p>"
+					},
+					{
+						"name": "<p>ذكية عاطفيًا</p>",
+						"short": "<p>ذكية عاطفيًا</p>"
+					},
+					{
+						"name": "<p>مطلعة</p>",
+						"short": "<p>مطلعة</p>"
+					},
+					{
+						"name": "<p>شجاعة</p>",
+						"short": "<p>شجاعة</p>"
+					},
+					{
+						"name": "<p>فضولية</p>",
+						"short": "<p>فضولية</p>"
+					}
+				],
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي الكلمات إلى المنطقة المناسبة</p>",
+				"question": {
+					"min": null,
+					"content": "وماذا عن هذه الخصائص؟",
+					"contentType": "html",
+					"id": "d4998eea-d796-ffda-3b46-ce516662e6e8"
+				},
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "5d9329e5-10b3-4c48-bbf5-431c6f2d9cb4",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5d9329e5-10b3-4c48-bbf5-431c6f2d9cb4"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Joe_Saade_4_-1000_v04kdn.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h1>أنت بالفعل في طريقك لتصبحين قائدة نسوية!</h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>في <strong>مذكرة فرصة ثانية للتعليم</strong>، اكتبي بعض الأفكار حول كيفية التحول إلى قائدة نسوية أو ارسمي نفسك كقائدة نسوية.</h2><h2><strong>أحضري ما دونتينه أو رسمتينه إلى الجلسة المباشرة التالية.</strong></h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1a32c9a4-b6d0-4f76-a50f-f0059a435142",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1a32c9a4-b6d0-4f76-a50f-f0059a435142"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg\">جميع الأعمال الفنية: هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي وسينتيا داود \n</p><p class=\"text-lg\"><strong>الدرس 1</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/بابلو سانهويزا</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\"></p><p class=\"text-lg\"><strong>الدرس 2</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة / سونالي هيديتش</p><p class=\"text-lg\"></p><p class=\"text-lg\"><strong>الدرس 3</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة/بابلو سانهويزا <br></p><p class=\"text-lg\"><strong>الدرس 4</strong></p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة</p><p class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة/جو سعادة</p>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "قومي بالتمرير لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p><br>اعتمادات الصو: الوحدة 2 <br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "df5dd66a-a024-4458-9e63-3e99dfe48004",
+			"type": "exit",
+			"subtype": "default",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "df5dd66a-a024-4458-9e63-3e99dfe48004"
+			},
+			"data": {
+				"content": "## لقد أكملتي هذه الوحدة! في الوحدة 3 سنلقي نظرة على القيادة في الممارسة العملية.",
+				"buttonText": "الخروج من الدرس",
+				"title": "تهانينا!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "أن تصبحي قائدة نسوية",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b98"
+}

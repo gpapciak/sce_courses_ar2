@@ -1,0 +1,651 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "39479dcd-bdf6-46d5-a287-fd77c9f42294",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "39479dcd-bdf6-46d5-a287-fd77c9f42294"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/LE_Mod4_ART01_wktn0h.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>أسما والمدربة</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2a4c2090-f54c-477d-9526-e2b3af7af676",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2a4c2090-f54c-477d-9526-e2b3af7af676"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1>دعونا نلخص ما حدث لـ\"أسما\" منذ دورة الجنسانية.</h1>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Halima_-_harassment_ytxzwu.jpg",
+						"caption": "<h2>كانت \"أسما\" على وشك الاجتماع مع قادة المجتمع لمناقشة مشكلة \"حليمة\" والفتيات الأخريات اللواتي يتعرضن للتحرش في طريقهن إلى المدرسة.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Asta-question_marks_facbmd.jpg",
+						"caption": "<h2>كانت \"أسما\" تشعر بالحماس والتوتر. وكانت تعلم أن عليها أن تعدّ ما ستقوله وكيف تقوله.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e50d010b-b1de-43aa-b39c-b8fc064d88d8",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e50d010b-b1de-43aa-b39c-b8fc064d88d8"
+			},
+			"data": {
+				"prompt": "اقرئي المزيد",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2>تفكّر في الاجتماع وكل الاستعدادات التي قامت بها.</h2>",
+					"## لقد أعدت وتدربت على خطاب قصير.",
+					"<h2>تمكنت من التحكم بأعصابها وقلقها من خلال تمارين التنفس ومعرفة ما ستقوله بالضبط.</h2>",
+					"## كان لديها حلول عملية لتقترحها لأنها تحدثت مع نساء أخريات وقدمت أفضل أفكارهن.",
+					"<p>شعرت بقوة بالموضوع وآمنت بالحل الذي قدمته مما منحها الثقة بالنفس.</p>",
+					"<h2>لقد تأكدت من حصولها على دعم اثنين من الأصدقاء الذين ذهبا إلى الاجتماع معها.</h2>",
+					"## اقترحت دورًا للرجال، وقد استجابوا له بحماس - لقد أرادوا القيام بشيء ما بأنفسهم، وليس ترك الأمر كله للنساء.",
+					"<h2><strong>وخمني ماذا حصل أيضًا؟ </strong></h2><h2><strong>وافق القادة على فكرتها المتمثلة في تنظيم دوريات لمرافقة الفتيات من وإلى المدرسة.</strong></h2>"
+				],
+				"title": "الآن لقد عقدت الاجتماع!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "536924f8-613a-456c-954a-73b02c6a22b7",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "536924f8-613a-456c-954a-73b02c6a22b7"
+			},
+			"data": {
+				"prompt": "حددي كل صورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">طوال حياتها، اعتقدت أن آراءها لا تهم، وأن الأشخاص الآخرين هم من يملكون الأفكار ويصنعون الأشياء.<br><br>والآن استمع إليها الناس. إنها تحرك شيئًا ما وتغير الأشياء نحو الأفضل.</h2>",
+						"image": "fit_content_assets/Leadership-LE_Mod4_IMG05_usdga0.jpg",
+						"narration": null
+					},
+					{
+						"content": "",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<br>إنها تشعر بالارتياح!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e87cacd2-9dee-45dd-bf85-2bf58948222d",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e87cacd2-9dee-45dd-bf85-2bf58948222d"
+			},
+			"data": {
+				"prompt": "حددي كل صورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">وتتذكر أنه في البداية، كان بعض الرجال يتساءلون عن سبب وجودها هناك، عندما كان الاجتماع يقتصر عادةً على الرجال فقط.\n<br><br> **حسنًا، تعتقد أن لديهم الآن إجابتهم. **",
+						"image": "fit_content_assets/LE_Mod4_ART05_dzamun.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<br>إنها فخورة حقًا بما فعلته.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c8a07884-9a10-4e31-a4c3-4fa42a892452",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c8a07884-9a10-4e31-a4c3-4fa42a892452"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LeadershipLE_Mod4_teenage-coach_upvq4v.jpg",
+						"caption": "<h2>في أحد الأيام، تظهر فتاة مراهقة في منزل \"أسما\".</h2><h2>تخبر \"أسما\" أنها شاهدت \"فاطمة\" تلعب كرة القدم مع الأولاد وتريد تجنيدها لفريقها للعب في بطولة صغيرة.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Asta-question_marks_facbmd.jpg",
+						"caption": "<h2>\"أسما\" متفاجئ ومتشككة بعض الشيء: هل تستطتيع هذه المراهقة حقًا قيادة الفريق؟</h2><h2>بالتأكيد هي صغيرة جدًا؟</h2>"
+					},
+					{
+						"image": "fit_content_assets/leadership-LE_NEW_Mod4_AS2_w4lc74.jpg",
+						"caption": "<p>لكن \"فاطمة\" تنضم للفريق وتحبه. إنها تحب المدربة الشابة.</p>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "477de888-eb7d-4ff6-8875-e0a613b04d26",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "477de888-eb7d-4ff6-8875-e0a613b04d26"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/LE_Mod4_ART09_qhmqgp.jpg",
+					"label": "<h2 style=\";\">المدربة المراهقة: تشجع وتدعم. ويحب الأطفال التواجد بالقرب منها والاستماع إليها. فتتواصل بهدوء وتستمع. تلهم الأطفال للعب أفضل ما لديهم. نموذجًا جيدًا.</h2>"
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+					"label": "<h2 style=\";\">المدربة الصاخبة: تأمر وتهيمن. تجعل الأطفال خائفين. وتبدو غاضبةً. لا تلاحظ تأثيرها على الآخرين؛ لديها القليل من التعاطف. والأطفال يريدون أن يكونوا بعيدين عنها قدر الإمكان.</h2>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي لمقارنة المحتوى</p>",
+				"doneText": "متابعة",
+				"title": "<p><br>تلاحظ \"أسما\" الاختلافات بين المدربة الشابة ومدربة فريق آخر.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4881caa7-5dcb-4edc-a629-5571124e53f0",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4881caa7-5dcb-4edc-a629-5571124e53f0"
+			},
+			"data": {
+				"prompt": "حددي كل صورة لمزيد من التفاصيل",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">تقوم المدربة المراهق بتشجيع الفتيات ودعمهن، مما سيجعلهن يرغبن في اللعب بشكل جيد.<br>من المحتمل أنها تكون القائدة الأكثر فعالية، إذا جعلتهن يلعبن بشكل جيد كفريق وساعدت كل منهن على الازدهار كأفراد.<br><br><strong>قائدة تحويلية!</strong></h2>",
+						"image": "fit_content_assets/LeadershipLE_Mod4_teenage-coach_upvq4v.jpg",
+						"narration": null
+					},
+					{
+						"content": "<h2 style=\";\">يبدو أن المدربة الصاخبة تعمل من خلال إصدار الأوامر والصراخ على الفتيات.<br><br>يبدو من غير المرجح أن يلعبن بشكل جيد عندما يكون خائفات جدًا من مدربهتن.<br><br>يبدو أنها ليست مهتمة جدًا باللاعبات كأفراد، بل بالفوز فقط. هذا ليس أسلوب قيادة فعال!</h2>",
+						"image": "fit_content_assets/Leadership-LE_Mod4_shouty_coach_bo47g5.jpg",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<br>من برأيك أكثر فعالية كقائدة؟",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9e034d1d-ad43-43f7-94ec-5597d6b719b8",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9e034d1d-ad43-43f7-94ec-5597d6b719b8"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod4_ART01_jkies6.jpg",
+						"caption": "<h2 style=\";\">تتأمل \"أسما\" في تصوراتها الأولية عن المدربة المراهقة.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">لقد أدركت أنها كانت تصدر أحكامًا بناءً على العمر فقط.<br><br>تقول لنفسها، في المستقبل تحكم على القادة وفقًا لسلوكهم وتأثيرهم على الناس، وليس على أعمارهم أو مناصبهم!</h2>"
+					},
+					{
+						"image": "fit_content_assets/PersGrowth-portrait-NEW_PG_Mod4_fatima_xdl35t.jpg",
+						"caption": "<h2 style=\";\">إنها سعيدة بكرة القدم التي تلعبها \"فاطمة\" لأنها تزيد ثقة \"فاطمة\" بنفسها.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c931b284-5ea2-46c0-b06d-19e9d0ff4833",
+			"type": "drag-to-match",
+			"subtype": "classify-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>أي مما يلي ينطبق على أي مدربة؟</p>",
+							"content": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+							"questionId": "e59f4dd2-8780-485f-baa7-2bb902545b5e",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "<ul><li><p>تشجع وتدعم</p></li><li><p>تتواصل بهدوء وتستمع</p></li></ul>",
+								"correct": false,
+								"answerId": "22df26e4-a1bc-49e8-a391-f32c53265991",
+								"type": "text"
+							},
+							{
+								"content": "<ul><li><p>آمرة ومهيمنة</p></li><li><p> تجعل الأطفال خائفين</p></li></ul>",
+								"correct": true,
+								"answerId": "543728c7-fdaf-4ca0-af94-6e1127ae96be",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>أي مما يلي ينطبق على أي مدربة؟</p>",
+							"content": "fit_content_assets/LE_Mod4_ART09_cfwus2.jpg",
+							"questionId": "a465abdc-6613-4d03-a719-a34a1738c1ab",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "<ul><li><p>آمرة ومهيمنة</p></li><li><p> تجعل الأطفال خائفين</p></li></ul>",
+								"correct": false,
+								"answerId": "a16913b2-19dc-41da-8bb8-ca446e5984a9",
+								"type": "text"
+							},
+							{
+								"content": "<ul><li><p>تشجع وتدعم</p></li><li><p>تتواصل بهدوء وتستمع</p></li></ul>",
+								"correct": true,
+								"answerId": "5b07d1b4-aa7e-47c8-a6b6-d685c9205f88",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c931b284-5ea2-46c0-b06d-19e9d0ff4833"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "<ul><li><p>آمرة ومهيمنة</p></li><li><p> تجعل الأطفال خائفين</p></li></ul>",
+						"nameType": "text",
+						"image": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+						"imageType": "image"
+					},
+					{
+						"name": "<ul><li><p>تشجع وتدعم</p></li><li><p>تتواصل بهدوء وتستمع</p></li></ul>",
+						"nameType": "text",
+						"image": "fit_content_assets/LE_Mod4_ART09_cfwus2.jpg",
+						"imageType": "image"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "\n",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>المدربة الصاخبة:</p><ul><li><p>آمرة ومهيمنة</p></li><li><p>تجعل الأطفال خائفين</p></li></ul><p>المدرب المراهق:</p><ul><li><p>تشجع وتدعم</p></li><li><p>تتواصل بهدوء وتستمع</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحب الصور إلى أوصافها",
+				"title": "<p><br>أي مما يلي ينطبق على أي مدربة؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "47ba2614-e46d-4d73-93c4-0a3449cf379b",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>المراهقات ليست قادة جيدات أبدًا.</p>",
+							"content": "هل الجملة التالية صحيحة أو خاطئة؟",
+							"questionId": "c658307b-c475-4487-88c4-1919d3cf5899",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "صح",
+								"correct": false,
+								"answerId": "8a102e25-569f-4afa-a31b-4607bf1d022e",
+								"type": "text"
+							},
+							{
+								"content": "خطأ",
+								"correct": true,
+								"answerId": "b99fc4d8-4d29-46dc-8876-b9f2cc4ee663",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "47ba2614-e46d-4d73-93c4-0a3449cf379b"
+			},
+			"data": {
+				"buttonText": "<p>المراهقات ليست قادة جيدات أبدًا.</p>",
+				"categories": [
+					{
+						"text": "صح",
+						"correct": false
+					},
+					{
+						"text": "خطأ",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تماما...",
+					"correct": "هذا صحيح!",
+					"text": "<p>هذا غير صحيح. وكما تعلم \"أسما\" من مدربة \"فاطمة\"، فإن الأمر يتعلق بكيفية تصرف القادة وتأثيرهم على الأشخاص، وليس على أعمارهم أو مناصبهم!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "هل الجملة التالية صحيحة أو خاطئة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a72365c6-ce69-498f-916b-c23cdbb88ba3",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "a72365c6-ce69-498f-916b-c23cdbb88ba3"
+			},
+			"data": {
+				"content": "<h2>سنرى قصة أخرى لـ\"أسما\" بعد ذلك.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل رائع!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "أسما والمدربة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61221824dadf227d06b93"
+}
